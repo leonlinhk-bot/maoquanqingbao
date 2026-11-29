@@ -31,12 +31,14 @@ def light(it):
 
 feat = [i for i in items if i.get('featured')][:20]
 # ↑ 旧逻辑：只取手动打 featured 标记的条目，取前 20。
-#   问题：2026-07-28 之后没人再打标，导致 featured.json 四个月内容没变，
-#   agent / RSS 订阅者拿到的全是 5-7 月旧闻。
-#   改为：近 14 天 score≥70（新鲜优先）→ 不足则补历史 score≥88（背景资料）。
+#   问题一：2026-07-28 之后没人再打标，featured.json 四个月内容没变。
+#   问题二：纯按分数排，当天新增的低分条目（如 66/70 分的现场新闻）永远进不来，
+#           结果「精选」全是高分的旧分析，agent 与 RSS 订阅者看不到「今天发生了什么」。
+#   改为：最新 10 条（保时效）+ 近 14 天高价值（保质量）+ 手动置顶 + 历史高分兜底。
 from datetime import datetime as _dt, timedelta as _td, timezone as _tz
 _HKT = _tz(_td(hours=8))
 _cut14 = (_dt.now(_HKT) - _td(days=14)).isoformat()
+_latest = sorted(items, key=lambda x: x.get('publishedAt') or '', reverse=True)[:10]
 _recent_hi = sorted(
     [i for i in items if (i.get('publishedAt') or '') >= _cut14 and (i.get('score') or 0) >= 70],
     key=lambda x: (-(x.get('score') or 0), x.get('publishedAt') or ''))
@@ -45,7 +47,7 @@ _hist_hi = sorted(
     key=lambda x: (x.get('publishedAt') or ''), reverse=True)
 _manual = [i for i in items if i.get('featured')]
 _seen, feat = set(), []
-for _i in _recent_hi + _manual + _hist_hi:
+for _i in _latest + _recent_hi + _manual + _hist_hi:
     if _i.get('id') in _seen:
         continue
     _seen.add(_i.get('id'))
