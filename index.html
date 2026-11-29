@@ -16,7 +16,85 @@
 <meta name="twitter:title" content="猫圈儿港险情报站" />
 <meta name="twitter:description" content="港险市场数据仪表板——只搬运公开数据，不加工不添油。" />
 <meta name="twitter:image" content="https://hkmaoquanqingbao.com/assets/logo-cat-256.jpg" />
-<link rel="stylesheet" href="styles.css?v=1830.1795780393" />
+<link rel="stylesheet" href="styles.css?v=1833.1795964482" />
+<link rel="alternate" type="application/rss+xml" title="猫圈儿港险情报站 · 精选" href="https://hkmaoquanqingbao.com/feed/featured.xml" />
+<link rel="alternate" type="text/markdown" title="llms.txt — Agent 接入说明" href="https://hkmaoquanqingbao.com/llms.txt" />
+<!-- 结构化数据：告诉搜索引擎与 AI 这是什么站、有什么数据、怎么取 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hkmaoquanqingbao.com/#org",
+      "name": "猫圈儿港险情报站",
+      "alternateName": ["维港猫圈儿", "Maquanqingbao HK Insurance Intel"],
+      "url": "https://hkmaoquanqingbao.com",
+      "logo": "https://hkmaoquanqingbao.com/assets/logo-cat-256.jpg",
+      "description": "香港保险监管与行业资讯聚合导读站。每天抓取 30+ 个公开信源，做成可追溯的中文条目，每条都能回到官方原文。",
+      "areaServed": { "@type": "Place", "name": "香港" },
+      "knowsLanguage": ["zh-Hans", "zh-Hant", "en"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hkmaoquanqingbao.com/#site",
+      "url": "https://hkmaoquanqingbao.com",
+      "name": "猫圈儿港险情报站",
+      "inLanguage": "zh-Hans",
+      "publisher": { "@id": "https://hkmaoquanqingbao.com/#org" }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://hkmaoquanqingbao.com/#dataset",
+      "name": "香港保险监管情报数据集",
+      "alternateName": "HK Insurance Regulatory Intelligence Dataset",
+      "description": "香港保险监管与行业动态的结构化数据集：新闻流（每日更新，含信源层级、质量分、四类角色影响强度）+ 监管文档库（保监局通函与 GL 指引、金管局通函、私隐公署指引，含「要做什么」摘要、适用场景、半衰期、取代关系）。每条记录均附权威原文链接。免费、匿名、无需 API Key。",
+      "url": "https://hkmaoquanqingbao.com/llms.txt",
+      "creator": { "@id": "https://hkmaoquanqingbao.com/#org" },
+      "publisher": { "@id": "https://hkmaoquanqingbao.com/#org" },
+      "inLanguage": ["zh-Hans", "zh-Hant", "en"],
+      "isAccessibleForFree": true,
+      "license": "https://hkmaoquanqingbao.com/api.md",
+      "keywords": ["香港保险", "保险监管", "保监局", "金管局", "保险中介", "合规", "家族办公室", "港险"],
+      "spatialCoverage": { "@type": "Place", "name": "香港" },
+      "temporalCoverage": "2024-07/..",
+      "variableMeasured": ["保险监管动态", "监管通函要求", "市场数据", "执法个案", "产品变动"],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "brief.json — Agent 首屏摘要（约 10KB）",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://hkmaoquanqingbao.com/feed/brief.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "featured.json — 精选 20 条含摘要",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://hkmaoquanqingbao.com/feed/featured.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "all.json — 全量索引",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://hkmaoquanqingbao.com/feed/all.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "docs.json — 监管文档库",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://hkmaoquanqingbao.com/data/docs.json"
+        },
+        {
+          "@type": "DataFeed",
+          "name": "RSS 精选",
+          "encodingFormat": "application/rss+xml",
+          "contentUrl": "https://hkmaoquanqingbao.com/feed/featured.xml"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="app">
@@ -118,7 +196,7 @@
 <script>
   window.HKII_USAGE_ENDPOINT = window.HKII_USAGE_ENDPOINT || "https://stats.hkmaoquanqingbao.com"; // 使用度 Worker（自定义域名）
   window.HKII_CF_BEACON = window.HKII_CF_BEACON || "396d4235d9aa4f5c9918aa56d6ec808a"; // Cloudflare Web Analytics
-  window.HKII_VER = "1830.1795780393"; // 数据版本（rebuild 自动更新，用于 core/items 缓存失效）
+  window.HKII_VER = "1833.1795964482"; // 数据版本（rebuild 自动更新，用于 core/items 缓存失效）
   // 首屏数据与主脚本并行拉取（不等其下载完才开始，缩短首屏时间）
   window.HKII_corePromise = fetch('data/core.json?v=' + window.HKII_VER)
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -127,7 +205,7 @@
                calendar: [], feedFacets: {}, __loadError: String((e && e.message) || e) };
     });
 </script>
-<script src="app.js?v=1830.1795780393"></script>
+<script src="app.js?v=1833.1795964482"></script>
 <!-- Cloudflare Web Analytics（有 token 才加载；免费、无 cookie） -->
 <script>
 (function(){

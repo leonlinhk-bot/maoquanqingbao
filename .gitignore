@@ -45,3 +45,7 @@ data/.publish-approved
 data/_gate-approvals.log
 data/_ia_pdfs/
 data/_ia_docs/
+
+# 抓取残留（随机 hex 命名的临时 html，曾被误提交并公开成站点页面）
+????????.html
+_ia_jina_*.txt

@@ -1,0 +1,49 @@
+# 猫圈儿港险情报站 · hkmaoquanqingbao.com
+# 本站数据免费公开、无需 API Key、无需注册。欢迎 AI 与搜索引擎抓取。
+# Agent 接入说明（含字段契约与示例）：https://hkmaoquanqingbao.com/llms.txt
+
+User-agent: *
+Allow: /
+
+# ── AI 爬虫：显式允许 ──
+# 不少 AI 爬虫只认「显式声明」，笼统的 * 不够。
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://hkmaoquanqingbao.com/sitemap.xml

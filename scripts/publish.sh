@@ -11,6 +11,10 @@ python3 scripts/enrich-items.py --apply
 # 1b. 重建 feed + 同步 app.js DATA
 python3 scripts/rebuild-feeds.py
 
+# 1c. 生成 Agent 首屏摘要（必须排在 rebuild-feeds 之后，它读 featured.json）
+#     brief.json 是 AI 抓站的第一站，忘了生成会让 agent 拿到过期的摘要
+python3 scripts/build-brief.py
+
 # 2. 验证外链数据与 live-items.json 条数一致（漏 rebuild 会在此报错）
 python3 - <<'PY'
 import json

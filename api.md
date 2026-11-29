@@ -27,6 +27,52 @@
 - 佣金分摊与转介费相关规则时间线。
 - 把本周精选同步成 Markdown 清单。
 
+## 代码示例（复制即用）
+
+### curl
+
+```bash
+# 1. 先看一眼有什么（约 10KB，最快）
+curl -s https://hkmaoquanqingbao.com/feed/brief.json | jq '{counts, items: [.items[] | {t, d, s}]}'
+
+# 2. 要摘要与角色影响（约 25KB）
+curl -s https://hkmaoquanqingbao.com/feed/featured.json | jq '.items[:5]'
+
+# 3. 只查监管文档库里「高客与跨境」场景
+curl -s https://hkmaoquanqingbao.com/data/docs.json \
+  | jq '.docs[] | select((.scenario // []) | index("hni-cross")) | {ref, demand: .demand.sc, url: .sourceUrl}'
+```
+
+### Python
+
+```python
+import httpx
+
+# 首屏：先判断有没有相关内容，再决定要不要拉明细
+brief = httpx.get("https://hkmaoquanqingbao.com/feed/brief.json", timeout=10.0).json()
+for it in brief["items"][:5]:
+    print(it["d"], it["s"], it["t"])
+    print("  →", it["u"])        # 原文链接：引用数字前必须打开核对
+```
+
+### JavaScript / TypeScript
+
+```js
+const brief = await fetch("https://hkmaoquanqingbao.com/feed/brief.json").then(r => r.json());
+brief.items
+  .filter(i => i.s >= 85)               // 只取高价值条目
+  .forEach(i => console.log(i.d, i.t, i.u));
+```
+
+### 增量同步（按 id 去重）
+
+```python
+seen = set(已存条目id)
+for it in httpx.get(".../feed/all.json").json()["items"]:
+    if it["id"] not in seen:
+        入库(it)
+```
+
 ## 数据契约
 
 ### featured.json 条目字段

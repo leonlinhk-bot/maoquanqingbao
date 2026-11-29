@@ -1,21 +1,95 @@
 # 猫圈儿港险情报站
-> 香港保险监管与行业资讯聚合导读平台 · 持牌人情报台
 
-## 定位
-专注港险相关官方/一手资讯的高效汇聚与可追溯导读。每条可回追原文。
-不做分红实现率数仓。数据来源：保监局(IA)、金管局(HKMA)、保司官网、国际机构研究与媒体。
+> 香港保险监管与行业资讯的聚合导读站。每天抓取 30+ 个公开信源（保监局、金管局、
+> 私隐公署、保司官网、行业媒体），做成可追溯的中文条目，每条都能回到官方原文。
+> 面向香港持牌保险中介与合规人员。免费、匿名、无需 API Key。
+
+## 一句话
+
+想知道「香港保险监管这周变了什么」，读这里；每条数字都有原文链接可核。
+
+## 给 Agent 的最短路径
+
+| 目的 | 端点 | 体积 |
+|---|---|---|
+| 先看一眼（推荐首次调用） | `https://hkmaoquanqingbao.com/feed/brief.json` | ~4 KB |
+| 精选 20 条（含摘要与角色影响） | `https://hkmaoquanqingbao.com/feed/featured.json` | ~25 KB |
+| 全量索引（1800+ 条） | `https://hkmaoquanqingbao.com/feed/all.json` | ~1 MB |
+| 监管文档库（通函 + 指引） | `https://hkmaoquanqingbao.com/data/docs.json` | ~60 KB |
+| RSS | `https://hkmaoquanqingbao.com/feed/featured.xml` | ~17 KB |
+
+**建议调用顺序**：先 `brief.json` 判断有没有相关条目，需要细节再拉 `featured.json`，
+只有做全量检索才动 `all.json`。全部支持匿名 GET，无 Key、无注册。
+
+## 更新频率（决定你该多久抓一次）
+
+| 数据 | 更新节奏 | 建议抓取间隔 |
+|---|---|---|
+| `brief.json` / `featured.json` / `featured.xml` | 每天 18:08 与 21:08（香港时间） | ≥ 30 分钟 |
+| `all.json` | 同上 | ≥ 60 分钟 |
+| `docs.json`（监管文档库） | 有新增通函/指引时 | ≥ 12 小时 |
+
+内容单调递增，不删除既有条目；按 `id` 去重即可增量。
+
+## 数据里有什么
+
+两类资产，寿命不同：
+
+1. **新闻流**（`all.json`）——1 至 3 天就过去的事：新规发布、执法、产品变动、人事、市场数据。
+2. **监管文档库**（`docs.json`）——管两三年到十年的事：保监局通函、指引（GL 系列）、
+   金管局通函、私隐公署指引。每条标注「要做什么」（`demand`）、适用场景、半衰期、
+   是否已被取代。这是本站与普通新闻聚合站最大的区别。
+
+## 条目字段（featured.json / all.json）
+
+| 字段 | 说明 |
+|---|---|
+| `id` | 唯一标识，可用于去重与增量 |
+| `title` / `summary` / `why` | 标题、摘要（120–200 字）、为什么值得看 |
+| `sourceLabel` / `sourceTier` | 信源名称；层级 `official` / `insurer` / `pro` / `media` |
+| `publishedAt` / `effectiveAt` | 发布时间 / 生效日期（ISO 8601） |
+| `score` | 质量分 60–99，≥70 为当日重点，≥80 为历史高价值 |
+| `originalUrl` | **权威原文链接**——引用数字前务必打开核对 |
+| `canonicalUrl` | 本站阅读页 |
+| `verifyStatus` | `verified`（已核原文）/ `pending`（待核） |
+| `rolesImpact` | `{front, midback, lead, cross}` 四类角色的影响强度 0–3 |
+| `themes` | 主题码（监管、产品、市场、科技等） |
+
+## 文档库字段（docs.json）
+
+`demand`（要做什么）、`scenario`（适用场景）、`halflife`（半衰期）、`status`
+（`active` / `superseded`）、`replaces`、`org`（`ia` / `hkma` / `pcpd`）、`sourceUrl`（PDF 直链）。
 
 ## 角色视图
-- 前线 IFA：产品窗口、优惠、异议、宏观利率
-- 中后台合规：条款、核保、分红、培训 + IA/SFC、转介佣金、AML、执法
-- 团队管理：渠道份额、竞品、政策冲击、激励与编制
-- 跨境架构：信托家办、CRS、身份计划、美元
 
-## API
-- 精选 JSON：https://hkmaoquanqingbao.com/feed/featured.json
-- 全量索引：https://hkmaoquanqingbao.com/feed/all.json
-- RSS：https://hkmaoquanqingbao.com/feed/featured.xml
-- 接入说明：https://hkmaoquanqingbao.com/api.md
+同一批条目，按使用者切排序与动作建议：
+
+- **前线 IFA**：产品窗口、优惠、异议、宏观利率
+- **中后台合规**：条款、核保、分红、培训 + IA/SFC、转介佣金、AML、执法
+- **团队管理**：渠道份额、竞品、政策冲击、激励与编制
+- **跨境架构**：信托家办、CRS、身份计划、美元
+
+## 示例问法（自然语言，直接问你的 AI）
+
+- 过去 24 小时港险监管最重要的 5 件事？
+- 只给我中后台合规视角，忽略促销。
+- 保监局最近有没有关于网络安全的通函？要求做什么？
+- 佣金与转介费相关规则的时间线。
+- 高客跨境这块有哪些监管文件要遵守？
+
+## 我们不做的事
+
+- 不做分红实现率数据仓库
+- 不加工、不推断、不添加观点——只搬运与结构化公开信息
+- 不提供销售建议、投资建议或法律意见
 
 ## 免责
-内容供香港持牌保险中介及专业人士参考，不构成销售建议、投资建议或法律意见。请以监管与保司原文为准。
+
+内容供香港持牌保险中介及专业人士参考，不构成销售建议、投资建议或法律意见。
+摘要由人工与 AI 二次整理，**引用数字与政策条文前请打开原文核对**，以监管与保司原文为准。
+
+## 更多
+
+- 接入文档与示例代码：`https://hkmaoquanqingbao.com/api.md`
+- 监管文档库页面：`https://hkmaoquanqingbao.com/docs.html`
+- 站点地图：`https://hkmaoquanqingbao.com/sitemap.xml`

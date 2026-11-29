@@ -30,6 +30,28 @@ def light(it):
             'verifyStatus':it.get('verifyStatus','pending'),'rolesImpact':it.get('rolesImpact',{})}
 
 feat = [i for i in items if i.get('featured')][:20]
+# ↑ 旧逻辑：只取手动打 featured 标记的条目，取前 20。
+#   问题：2026-07-28 之后没人再打标，导致 featured.json 四个月内容没变，
+#   agent / RSS 订阅者拿到的全是 5-7 月旧闻。
+#   改为：近 14 天 score≥70（新鲜优先）→ 不足则补历史 score≥88（背景资料）。
+from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+_HKT = _tz(_td(hours=8))
+_cut14 = (_dt.now(_HKT) - _td(days=14)).isoformat()
+_recent_hi = sorted(
+    [i for i in items if (i.get('publishedAt') or '') >= _cut14 and (i.get('score') or 0) >= 70],
+    key=lambda x: (-(x.get('score') or 0), x.get('publishedAt') or ''))
+_hist_hi = sorted(
+    [i for i in items if (i.get('score') or 0) >= 88],
+    key=lambda x: (x.get('publishedAt') or ''), reverse=True)
+_manual = [i for i in items if i.get('featured')]
+_seen, feat = set(), []
+for _i in _recent_hi + _manual + _hist_hi:
+    if _i.get('id') in _seen:
+        continue
+    _seen.add(_i.get('id'))
+    feat.append(_i)
+    if len(feat) >= 20:
+        break
 FEED.joinpath('featured.json').write_text(json.dumps({
     'feed':'featured','title':'猫圈儿港险情报站 · 精选','generatedAt':now,'itemCount':len(feat),'items':[light(i) for i in feat]
 },ensure_ascii=False,indent=2),encoding='utf-8')
