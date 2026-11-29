@@ -12,7 +12,7 @@
 
 | 目的 | 端点 | 体积 |
 |---|---|---|
-| 先看一眼（推荐首次调用） | `https://hkmaoquanqingbao.com/feed/brief.json` | ~4 KB |
+| 先看一眼（推荐首次调用） | `https://hkmaoquanqingbao.com/feed/brief.json` | ~15 KB |
 | 精选 20 条（含摘要与角色影响） | `https://hkmaoquanqingbao.com/feed/featured.json` | ~25 KB |
 | 全量索引（1800+ 条） | `https://hkmaoquanqingbao.com/feed/all.json` | ~1 MB |
 | 监管文档库（通函 + 指引） | `https://hkmaoquanqingbao.com/data/docs.json` | ~60 KB |

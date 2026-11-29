@@ -107,8 +107,13 @@ def main():
             {
                 "id": d.get("id"),
                 "t": (d.get("title") or {}).get("sc"),
-                "ref": d.get("ref"),
+                # ref 常为 null（通函不一定有编号），退用类型+日期，别让 agent 拿到 None
+                "ref": d.get("ref") or (
+                    ("通函" if d.get("type") == "circular" else "指引")
+                    + " " + (d.get("publishedAt") or "")[:10]
+                ),
                 "org": d.get("org"),
+                "type": d.get("type"),
                 "d": (d.get("publishedAt") or "")[:10],
                 "status": d.get("status"),
                 "what": (d.get("demand") or {}).get("sc", "")[:90],
