@@ -32,6 +32,22 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);margin:0;pad
 .migration-banner strong{color:var(--warn)}
 
 /* Tabs */
+.agent-why,.agent-ask{margin:26px 0 4px}
+.agent-why h2,.agent-ask h2{font-size:17px;margin:0 0 14px;color:var(--text);font-weight:600}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.why-card{background:var(--bg-elev);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.why-h{font-size:13px;font-weight:600;color:var(--accent);margin-bottom:7px}
+.why-card p{margin:0;font-size:12.5px;line-height:1.62;color:var(--text-muted)}
+.why-card code{font-family:var(--mono);font-size:11.5px;background:var(--bg-soft);padding:1px 5px;border-radius:4px;color:var(--accent-2)}
+.why-note{margin:12px 0 0;font-size:12.5px;line-height:1.65;color:var(--text-muted);
+  background:var(--bg-soft);border-left:2px solid var(--accent);padding:10px 14px;border-radius:0 6px 6px 0}
+.why-note code{font-family:var(--mono);font-size:11.5px;color:var(--accent-2)}
+.ask-list{display:flex;flex-direction:column;gap:9px}
+.ask-item{background:var(--bg-elev);border:1px solid var(--border);border-radius:9px;padding:12px 15px}
+.ask-q{font-size:13px;color:var(--text);margin-bottom:5px}
+.ask-a{font-size:12px;line-height:1.6;color:var(--text-muted);padding-left:13px;border-left:2px solid var(--border-soft)}
+.ask-a code,.ask-q code{font-family:var(--mono);font-size:11px;color:var(--accent-2);background:var(--bg-soft);padding:1px 4px;border-radius:3px}
+@media(max-width:640px){.why-grid{grid-template-columns:1fr}}
 .agent-tabs{display:flex;gap:0;margin-bottom:0}
 .agent-tab{padding:10px 20px;border:1px solid var(--border-soft);border-bottom:0;border-radius:8px 8px 0 0;background:var(--bg-soft);color:var(--text-muted);cursor:pointer;font-size:14px;font-weight:500}
 .agent-tab.active{background:var(--bg-elev);color:var(--accent);font-weight:650;border-color:var(--border)}
@@ -102,7 +118,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);margin:0;pad
 <!-- Hero -->
 <section class="agent-hero">
   <h1>让 Agent 直接使用猫圈儿情报站</h1>
-  <p class="sub">四条路径都是匿名只读、无需 API Key：JSON Feed · RSS · 网页 · llms.txt</p>
+  <p class="sub">香港保险监管的<b>可溯源情报源</b>：每条都带原文链接、信源层级与核验状态，已结构化到 Agent 可一次读懂的粒度。匿名只读、无需 API Key。</p>
   <div class="agent-badges">
     <span class="b-status">● 服务正常</span>
     <span class="b-version">API v1</span>
@@ -113,11 +129,60 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);margin:0;pad
 
 <!-- Resources -->
 <div class="resources-row">
-  <a class="res-item" href="llms.txt" style="border-color:color-mix(in srgb,var(--accent) 50%,var(--border));background:var(--accent-dim)"><span class="res-ico">📄</span> llms.txt <button onclick="navigator.clipboard.writeText('https://hkmaoquanqingbao.com/llms.txt');this.textContent='已复制';setTimeout(()=>this.textContent='llms.txt',1500)" style="font-size:10px;padding:2px 6px;border:1px solid var(--border);border-radius:4px;background:0;color:var(--text-dim);cursor:pointer;margin-left:4px">复制链接</button></a>
+  <a class="res-item" href="feed/brief.json" style="border-color:color-mix(in srgb,var(--accent) 50%,var(--border));background:var(--accent-dim)"><span class="res-ico">{}</span> brief.json <small style="color:var(--text-dim)">· 先看这个</small></a>
+  <a class="res-item" href="llms.txt"><span class="res-ico">📄</span> llms.txt</a>
   <a class="res-item" href="feed/featured.json"><span class="res-ico">{}</span> featured.json</a>
+  <a class="res-item" href="data/doc/index.json"><span class="res-ico">📚</span> 监管文档端点</a>
   <a class="res-item" href="feed/featured.xml"><span class="res-ico">⊞</span> RSS Feed</a>
   <a class="res-item" href="api.md"><span class="res-ico">📖</span> 接入文档</a>
 </div>
+
+<!-- Why here -->
+<section class="agent-why">
+  <h2>为什么用这里的数据，而不是自己去抓监管网站</h2>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-h">原站会挡住你</div>
+      <p>保监局站点有 Cloudflare 挑战，程序化抓取常被拦（我们实测 403 整周）。这里的抓取链路已解决并通过每日跑批验证。</p>
+    </div>
+    <div class="why-card">
+      <div class="why-h">原文要解析才能用</div>
+      <p>监管通函是 PDF，且正文常不在主文件而藏在 Annex 附件（一份查察通函的实质内容有 1,776 行）。这里已提取并结构化。</p>
+    </div>
+    <div class="why-card">
+      <div class="why-h">只有这里标了「要做什么」</div>
+      <p>文档库每条带 <code>demand</code>（要做什么）、适用场景、半衰期、是否已被取代、四类角色影响强度。<b>这几项原站没有</b>，是我们做的导读。</p>
+    </div>
+    <div class="why-card">
+      <div class="why-h">你可以随时验证我们</div>
+      <p>每条都保留 <code>originalUrl</code>（权威原文）+ <code>sourceTier</code>（official/insurer/pro/media）+ <code>verifyStatus</code>（verified/pending）。三个字段配合就能判断该不该引。</p>
+    </div>
+  </div>
+  <p class="why-note"><b>溯源规则</b>：<code>official</code> + <code>verified</code> 可直接引用；<code>media</code> 或 <code>pending</code> 只能当线索，须回原文核实。<code>demand</code> 与中文标题是我们的导读，非监管原文——引用时请注明这一层。</p>
+</section>
+
+<!-- What to ask -->
+<section class="agent-ask">
+  <h2>可以这样问（附预期返回）</h2>
+  <div class="ask-list">
+    <div class="ask-item">
+      <div class="ask-q">「保监局最近有没有关于网络安全的通函？要求做什么？」</div>
+      <div class="ask-a">→ 返回 <code>ia-cir-cir-dd-20-11-2026</code>：六项内控清单、对照 GL20、CISP 情报平台、原文 PDF 链接</div>
+    </div>
+    <div class="ask-item">
+      <div class="ask-q">「高客跨境这块有哪些监管文件要遵守？」</div>
+      <div class="ask-a">→ 返回 4 份：IUL 联合通函、金管局开户管控、私隐公署跨境转移指引、大湾区标准合同</div>
+    </div>
+    <div class="ask-item">
+      <div class="ask-q">「过去 24 小时港险监管最重要的 5 件事？」</div>
+      <div class="ask-a">→ 读 <code>brief.json</code>，按 <code>score</code> ≥ 70 筛，附信源层级与原文链接</div>
+    </div>
+    <div class="ask-item">
+      <div class="ask-q">「佣金与转介费相关规则的时间线」</div>
+      <div class="ask-a">→ 全量检索 <code>data/doc/index.json</code>，按 <code>publishedAt</code> 排序；已取代的会标 <code>status: superseded</code></div>
+    </div>
+  </div>
+</section>
 
 <!-- Migration -->
 <div class="migration-banner">

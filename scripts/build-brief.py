@@ -19,6 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HKT = timezone(timedelta(hours=8))
 OUT = os.path.join(ROOT, "feed", "brief.json")
 FEATURED = os.path.join(ROOT, "feed", "featured.json")
+LIVE = os.path.join(ROOT, "data", "live-items.json")
 DOCS = os.path.join(ROOT, "data", "docs.json")
 
 
@@ -38,6 +39,42 @@ def brief_line(it):
             v = v.split("。")[0].replace("\n", " ")
             return (v[:42] + "…") if len(v) > 42 else v
     return (it.get("title") or "")[:42]
+
+
+def build_trust():
+    """把「专业可靠可溯源」变成可验证的数字，而不是形容词。
+
+    Agent 判断要不要引用一个站，能查的是：有没有原文链接、核过多少、
+    官方源占几成、多少个独立信源。这些能算的就不该只写成承诺。
+    """
+    live = load(LIVE) or {}
+    items = live.get("items") if isinstance(live, dict) else live
+    if not items:
+        return None
+    by_tier, verified, pending, no_url, sources = {}, 0, 0, 0, set()
+    for it in items:
+        t = it.get("sourceTier") or "unknown"
+        by_tier[t] = by_tier.get(t, 0) + 1
+        v = (it.get("verifyStatus") or "").lower()
+        if v in ("verified", "ok"):
+            verified += 1
+        elif v in ("pending", "unverified"):
+            pending += 1
+        if not (it.get("originalUrl") or "").strip():
+            no_url += 1
+        if it.get("sourceKey"):
+            sources.add(it["sourceKey"])
+    total = len(items)
+    return {
+        "total": total,
+        "everyItemHasOriginalUrl": no_url == 0,
+        "verified": verified,
+        "pending": pending,
+        "verifiedShare": round(verified / total, 3) if total else 0,
+        "byTier": by_tier,
+        "distinctSources": len(sources),
+        "policy": "official+verified 可直接引用；pro/media 或 pending 只当线索，须回 originalUrl 核实。demand 与中文标题是本站导读，非监管原文。",
+    }
 
 
 def main():
@@ -78,6 +115,7 @@ def main():
             "newsInThisFile": len(slim),
             "docs": docs.get("meta", {}).get("total") or len(doc_list),
         },
+        "trust": build_trust(),
         "endpoints": {
             "brief": "https://hkmaoquanqingbao.com/feed/brief.json",
             "featured": "https://hkmaoquanqingbao.com/feed/featured.json",

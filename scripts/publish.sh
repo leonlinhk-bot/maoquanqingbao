@@ -15,6 +15,10 @@ python3 scripts/rebuild-feeds.py
 #     brief.json 是 AI 抓站的第一站，忘了生成会让 agent 拿到过期的摘要
 python3 scripts/build-brief.py
 
+# 1d. 生成监管文档的单份 JSON 端点（data/doc/<id>.json + index.json）
+#     有据可依的 docs.json 才拆；若 docs.json 缺失或条数异常，脚本自己会报错
+python3 scripts/build-doc-endpoints.py
+
 # 2. 验证外链数据与 live-items.json 条数一致（漏 rebuild 会在此报错）
 python3 - <<'PY'
 import json

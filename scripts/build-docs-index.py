@@ -14,6 +14,7 @@
 import json
 import os
 import re
+import sys
 
 try:
     import opencc
@@ -192,7 +193,7 @@ GUIDELINES = {
 # 所以按「已知文档」维护，新增时手工添一条。
 EXTERNAL_DOCS = [
     dict(
-        org="pcpd", type="guideline", ref="跨境轉移指引", date="2014-12-01",
+        org="pcpd", type="guideline", slug="cross-border-transfer", ref="跨境轉移指引", date="2014-12-01",
         title_sc="保障个人资料：跨境资料转移指引（含建议合约条文范本）",
         title_tc="保障個人資料：跨境資料轉移指引（含建議合約條文範本）",
         demand="客户资料只要离开香港（含集团海外系统、云端、内地合作方），须先确认符合《私隐条例》第 33 条例外；实务上以书面同意＋建议合约条文范本为准，并保留跨境资料清单",
@@ -201,7 +202,7 @@ EXTERNAL_DOCS = [
         url="https://www.pcpd.org.hk/tc_chi/resources_centre/publications/guidance/files/GN_crossborder_c.pdf",
     ),
     dict(
-        org="pcpd", type="guideline", ref="大灣區標準合同", date="2023-12-01",
+        org="pcpd", type="guideline", slug="gba-standard-contract", ref="大灣區標準合同", date="2023-12-01",
         title_sc="跨境资料转移指引：《粤港澳大湾区（内地、香港）个人信息跨境流动标准合同》",
         title_tc="跨境資料轉移指引：《粵港澳大灣區（內地、香港）個人信息跨境流動標準合同》",
         demand="客户资料转往大湾区内地城市时，可用《大湾区标准合同》替代逐份书面同意；须签署标准合同并完成合规备案与个人信息保护影响评估",
@@ -245,16 +246,54 @@ def clean_title(s):
 
 
 def main():
-    src = json.load(open("data/_ia_docs/latest.json"))
+    # latest.json 是 ia-doc-watch.py 的抓取产物（.gitignore 内，属瞬态文件）。
+    # 它不在时旧代码会静默只生成 EXTERNAL_DOCS + 指引，通函全丢——文档库从 71 条
+    # 掉到 35 条还是「成功」退出，差点把半份库发布上线。所以这里必须硬失败。
+    latest = "data/_ia_docs/latest.json"
+    if not os.path.exists(latest):
+        sys.exit(
+            f"[fatal] 缺少 {latest}（ia-doc-watch.py 的抓取产物）。\n"
+            f"  直接继续会静默丢掉全部通函，只剩指引 + 外部文档。\n"
+            f"  修法：python3 scripts/ia-doc-watch.py 重新抓一次；\n"
+            f"  若 IA 被 Cloudflare 拦住，先用 git checkout HEAD -- data/docs.json 保住现有库，别重建。"
+        )
+    src = json.load(open(latest))
+    if not isinstance(src, list) or not src:
+        sys.exit(f"[fatal] {latest} 内容为空或格式不对，拒绝生成会把库清空的 docs.json")
+    n_circ = sum(1 for d in src if d.get("kind") == "circular")
+    if n_circ < 20:
+        sys.exit(f"[fatal] {latest} 里只有 {n_circ} 条通函（应约 36），疑似抓取残缺，拒绝重建")
     out = []
 
     # 通函
+    # 注意：latest.json 的 pdf 字段可能是空串——ia-doc-watch.py 改用 DeepSeek Fetch
+    # 兜底抓取后，返回的是纯文本表格、超链接被吞，pdf 就丢了（2026-11-29 实测 36 条通函
+    # 全部 pdf=""，导致这里匹配不上、文档库从 71 条掉到 35 条）。
+    # 所以 pdf 为空时回退到 circular_digests.json（它有完整 PDF 路径），
+    # 再回退到 date+subject 匹配。三重兜底，任一成立即可。
+    digests_by_file = {}
+    digests_by_date = {}
+    _dg_path = "data/_ia_docs/circular_digests.json"
+    if os.path.exists(_dg_path):
+        for dg in json.load(open(_dg_path, encoding="utf-8")):
+            p = dg.get("pdf") or ""
+            if p:
+                digests_by_file[norm(p.split("/")[-1])] = p
+            # 用 date 作主键：subject 在 latest.json 里可能被 clean_title 清过，
+            # 和 digests 的原始 subject 对不上（实测只能匹配到 11/36）。
+            if dg.get("date"):
+                digests_by_date.setdefault(dg["date"], p)
+
     circ_map = {}
     for d in src:
         if d["kind"] != "circular":
             continue
-        fn = d["pdf"].split("/")[-1]
-        circ_map[norm(fn)] = d
+        fn = (d.get("pdf") or "").split("/")[-1]
+        if not fn:
+            p = digests_by_date.get(d.get("date"), "")
+            fn = p.split("/")[-1] if p else ""
+        if fn:
+            circ_map[norm(fn)] = d
 
     used = set()
     for root, demand, scen, topics, half, roles in CIRCULARS:
@@ -321,7 +360,11 @@ def main():
     # 跨机构文档（HKMA / PCPD）
     for e in EXTERNAL_DOCS:
         out.append({
-            "id": f"{e['org']}-{e['type']}-" + re.sub(r"[^a-z0-9]+", "-", e["ref"].lower()).strip("-"),
+            # ref 可能是中文（PCPD 的指引名），正则清洗会得到空串 → 必须用显式 slug 兜底，
+            # 否则两条会都变成 "pcpd-guideline-"，单份端点互相覆盖。
+            "id": f"{e['org']}-{e['type']}-" + (
+                e.get("slug") or re.sub(r"[^a-z0-9]+", "-", e["ref"].lower()).strip("-") or "item"
+            ),
             "org": e["org"],
             "type": e["type"],
             "ref": e["ref"],
