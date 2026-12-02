@@ -630,19 +630,19 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1833 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1833 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1860 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1860 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1833,
+    "totalItems": 1860,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 377,
+        "count": 382,
         "label": "监管一手"
       },
       {
         "tier": "insurer",
-        "count": 194,
+        "count": 195,
         "label": "保司公告"
       },
       {
@@ -652,12 +652,12 @@
       },
       {
         "tier": "media",
-        "count": 701,
+        "count": 713,
         "label": "媒体报道"
       },
       {
         "tier": "pro",
-        "count": 517,
+        "count": 526,
         "label": "专业解读"
       },
       {
@@ -731,32 +731,32 @@
     "topThemes": [
       {
         "theme": "market",
-        "count": 275,
+        "count": 276,
         "label": "市场"
       },
       {
         "theme": "reg",
-        "count": 180,
+        "count": 181,
         "label": "监管"
       },
       {
         "theme": "reinsurance",
-        "count": 159,
+        "count": 161,
         "label": "再保险"
       },
       {
         "theme": "product",
-        "count": 123,
+        "count": 124,
         "label": "产品"
       },
       {
         "theme": "compliance",
-        "count": 118,
+        "count": 123,
         "label": "合规"
       },
       {
         "theme": "cross-border",
-        "count": 112,
+        "count": 114,
         "label": "跨境"
       },
       {
@@ -766,23 +766,23 @@
       },
       {
         "theme": "ils",
-        "count": 106,
+        "count": 108,
         "label": "保险相连证券"
       },
       {
         "theme": "ai",
-        "count": 100,
+        "count": 106,
         "label": "人工智能"
       },
       {
         "theme": "capital",
-        "count": 98,
+        "count": 100,
         "label": "capital"
       }
     ],
     "dateRange": {
-      "sc": "2013-03-05 ~ 2026-11-29",
-      "tc": "2013-03-05 ~ 2026-11-29"
+      "sc": "2013-03-05 ~ 2026-12-02",
+      "tc": "2013-03-05 ~ 2026-12-02"
     }
   },
   "marketData": {

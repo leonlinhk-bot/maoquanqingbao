@@ -1,9 +1,373 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-11-29T15:31:07Z",
-  "itemCount": 1833,
+  "generatedAt": "2026-12-02T13:12:48Z",
+  "itemCount": 1860,
   "items": [
+    {
+      "id": "sunlife-20261202-info-security-incident",
+      "title": "永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅",
+      "sourceTier": "insurer",
+      "themes": [
+        "cyber",
+        "data-privacy",
+        "insurer-risk"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261202-info-security-incident",
+      "originalUrl": "https://www.sunlife.com.hk/zh-hant/client-support/information-security-message/"
+    },
+    {
+      "id": "rthk-20261202-redomiciliation-100-applications",
+      "title": "许正宇：公司迁册制度累计收到逾百宗申请　已处理过半、包括宏利与安盛",
+      "sourceTier": "media",
+      "themes": [
+        "redomiciliation",
+        "risk-management-hub",
+        "policy"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261202-redomiciliation-100-applications",
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880018-20261202.htm"
+    },
+    {
+      "id": "govhk-20261202-tax-incentive-bill-gazette",
+      "title": "优惠税制条例草案 12 月 4 日刊宪：合资格企业最长五年 5% 或半税　12 月 9 日立法会首读",
+      "sourceTier": "official",
+      "themes": [
+        "tax",
+        "family-office",
+        "policy"
+      ],
+      "publishedAt": "2026-12-02T16:30:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261202-tax-incentive-bill-gazette",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/02/P2026120200455.htm"
+    },
+    {
+      "id": "ibm-20261202-markel-ai-marine-war-breach-agent",
+      "title": "Markel 推海事战争破例 AI 代理：自动备料、核保人仍拍板　战争险比价转向比答复速度",
+      "sourceTier": "media",
+      "themes": [
+        "ai",
+        "underwriting",
+        "marine"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261202-markel-ai-marine-war-breach-agent",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/marine/markel-launches-ai-agent-to-speed-marine-war-breach-decisions-599541.aspx"
+    },
+    {
+      "id": "artemis-20261202-selective-high-point-re-350m",
+      "title": "Selective 巨灾债券加码至 3.5 亿美元、定价指引下调　发行人正吃投资者胃纳",
+      "sourceTier": "media",
+      "themes": [
+        "ils",
+        "cat-bond",
+        "reinsurance"
+      ],
+      "publishedAt": "2026-12-02T19:30:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261202-selective-high-point-re-350m",
+      "originalUrl": "https://www.artemis.bm/news/selective-now-targeting-upsized-350m-high-point-re-2027-1-cat-bond/"
+    },
+    {
+      "id": "ia-20261202-four-regulators-scam-warning",
+      "title": "金管局、证监会、保监局、积金局联合发稿：资料外泄后严防精准诈骗　六项自保提醒",
+      "sourceTier": "official",
+      "themes": [
+        "cyber",
+        "compliance",
+        "client-protection"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261202-four-regulators-scam-warning",
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261202.html"
+    },
+    {
+      "id": "rthk-20261202-ia-seven-insurers-breach",
+      "title": "张云正：至少 7 家保险公司资料外泄　要求全行自查、两三日內出初步结果",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "supervision",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 82,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261202-ia-seven-insurers-breach",
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880033-20261202.htm"
+    },
+    {
+      "id": "govhk-20261130-18-cyber-measures",
+      "title": "港府公布 18 项强化网络安全措施　拟修例引入强制外泄通报与行政罚款",
+      "sourceTier": "official",
+      "themes": [
+        "cyber",
+        "policy",
+        "privacy"
+      ],
+      "publishedAt": "2026-11-30",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261130-18-cyber-measures",
+      "originalUrl": "https://news.gov.hk/chi/2026/11/20261130/20261130_123735_684.html"
+    },
+    {
+      "id": "jrj-20261202-hui-infrastructure-capital-ils",
+      "title": "许正宇：合资格基建投资优惠资本待遇月底生效　ILS 资助延至 2028、正研 PCC 架构",
+      "sourceTier": "media",
+      "themes": [
+        "policy",
+        "capital",
+        "ils"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=jrj-20261202-hui-infrastructure-capital-ils",
+      "originalUrl": "https://finance.jrj.com.cn/2026/12/02112859354509.shtml"
+    },
+    {
+      "id": "insuranceasia-20261202-aon-q3-pricing",
+      "title": "怡安第三季报告：亚洲商险价格跌 1–10%　香港责任险与 D&O 跌 11–20%",
+      "sourceTier": "pro",
+      "themes": [
+        "pricing",
+        "commercial",
+        "asia"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261202-aon-q3-pricing",
+      "originalUrl": "https://insuranceasia.com/insurance/news/asia-insurance-prices-fall-10-in-q3-aon"
+    },
+    {
+      "id": "insuranceasia-20261202-zurich-ai-correlation",
+      "title": "苏黎世报告：AI 风险的相关性比集中度更难看见　可保性成为管理能力的试纸",
+      "sourceTier": "pro",
+      "themes": [
+        "ai",
+        "risk",
+        "underwriting"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261202-zurich-ai-correlation",
+      "originalUrl": "https://insuranceasia.com/insurance/news/ai-correlation-risks-threaten-insurability-zurich-report"
+    },
+    {
+      "id": "insuranceasia-20261202-novartis-protection-gap",
+      "title": "诺华调查：亚洲近八成已投保者仍须额外筹措治疗费　72% 会因此重看保单",
+      "sourceTier": "pro",
+      "themes": [
+        "health",
+        "protection-gap",
+        "client-education"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261202-novartis-protection-gap",
+      "originalUrl": "https://insuranceasia.com/insurance/news/two-in-five-asias-insured-need-extra-funding-costly-treatments"
+    },
+    {
+      "id": "insurancebusinessmag-20261202-buffett-dies",
+      "title": "「保险浮存金」模型的奠基者巴菲特逝世　享年 96 岁",
+      "sourceTier": "media",
+      "themes": [
+        "capital",
+        "underwriting",
+        "people"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insurancebusinessmag-20261202-buffett-dies",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/breaking-news/warren-buffett-who-built-berkshire-hathaway-on-insurance-float-dies-at-96-599515.aspx"
+    },
+    {
+      "id": "insuranceasia-20261202-philippines-disaster-pool",
+      "title": "菲律宾推出全国性巨灾保险　以「受影响人数」为赔付触发、盖三年期",
+      "sourceTier": "pro",
+      "themes": [
+        "cat-risk",
+        "parametric",
+        "asia"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261202-philippines-disaster-pool",
+      "originalUrl": "https://insuranceasia.com/insurance/news/philippines-launches-nationwide-disaster-insurance-policy"
+    },
+    {
+      "id": "sunlife-hk-legacy-gap-survey-20261201",
+      "title": "永明调查：85% 港人有意传承、仅 10% 已与继承人谈妥　缺口在「准备度」不在意愿",
+      "sourceTier": "media",
+      "themes": [
+        "wealth-transfer",
+        "succession",
+        "hni"
+      ],
+      "publishedAt": "2026-12-01T11:30:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-hk-legacy-gap-survey-20261201",
+      "originalUrl": "https://insuranceasia.com/insurance/expert-opinion/how-can-hong-kong-insurers-turn-wealth-transfers-growth"
+    },
+    {
+      "id": "aon-asia-data-centre-facility-20261201",
+      "title": "怡安推亚洲数据中心专属承保安排　预先锁定最高 10 亿美元容量、由建造期接至营运首年",
+      "sourceTier": "pro",
+      "themes": [
+        "data-centre",
+        "commercial",
+        "capacity"
+      ],
+      "publishedAt": "2026-12-01T10:53:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aon-asia-data-centre-facility-20261201",
+      "originalUrl": "https://insuranceasianews.com/aon-launches-asia-data-centre-facility-with-up-to-us1bn-of-pre-agreed-capacity/"
+    },
+    {
+      "id": "insuranceasia-philippines-bfsi-ransomware-20261201",
+      "title": "菲律宾金融保险业成勒索软件首要目标　2026 年 7 宗、全国 42 宗较去年翻倍 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "ai",
+        "asia"
+      ],
+      "publishedAt": "2026-12-01T10:41:00+08:00",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-philippines-bfsi-ransomware-20261201",
+      "originalUrl": "https://insuranceasia.com/news/ransomware-hits-philippine-financial-sector-hardest"
+    },
+    {
+      "id": "axaxl-asia-cyber-ai-frequency-20261201",
+      "title": "安盛 XL：亚洲网络险未来 6 至 12 个月或现「纠偏」　代理式 AI 推高攻击频率、严重度仍滞后",
+      "sourceTier": "pro",
+      "themes": [
+        "cyber",
+        "ai",
+        "asia"
+      ],
+      "publishedAt": "2026-12-01T07:30:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axaxl-asia-cyber-ai-frequency-20261201",
+      "originalUrl": "https://insuranceasianews.com/asia-cyber-frequency-surges-on-ai-experiments-though-severity-lags-axa-xls-sam-bye/"
+    },
+    {
+      "id": "swissre-sigma-outlook-2027-2028-20261201",
+      "title": "瑞再 sigma：2027 年非寿险保费实增仅 1%、ROE 由 12.7% 回落至 10.3%　价格战开始吃掉承保利润",
+      "sourceTier": "media",
+      "themes": [
+        "pricing",
+        "outlook",
+        "reinsurance"
+      ],
+      "publishedAt": "2026-12-01T05:15:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=swissre-sigma-outlook-2027-2028-20261201",
+      "originalUrl": "https://insuranceasia.com/insurance/news/non-life-insurance-profitability-weaken-pricing-falls-swiss-re"
+    },
+    {
+      "id": "ndrc-order49-outbound-investment-effective-20261201",
+      "title": "发改委 49 号令今日生效　居民个人纳入对外投资口径、境外再投资报告取消 3 亿美元门槛",
+      "sourceTier": "official",
+      "themes": [
+        "cross-border",
+        "compliance",
+        "china"
+      ],
+      "publishedAt": "2026-12-01",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ndrc-order49-outbound-investment-effective-20261201",
+      "originalUrl": "https://ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261022_1408298.html"
+    },
+    {
+      "id": "anthropic-mlkem-break-cyber-insurance-20261201",
+      "title": "Anthropic 据报攻破后量子加密标准 ML-KEM　网络险的「先窃取后解密」条款要重写",
+      "sourceTier": "media",
+      "themes": [
+        "ai",
+        "cyber",
+        "risk"
+      ],
+      "publishedAt": "2026-12-01",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=anthropic-mlkem-break-cyber-insurance-20261201",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/cyber/anthropic-reportedly-breaks-heavy-duty-encryption-standard-raising-new-questions-for-cyber-insurers-599360.aspx"
+    },
+    {
+      "id": "munichre-apac-typhoon-losses-20261130",
+      "title": "慕再：2026 年亚太占全球热带气旋损失近 70%　台风「海豚」损失逾 48 亿美元、仅五分之一有保险",
+      "sourceTier": "pro",
+      "themes": [
+        "cat-risk",
+        "typhoon",
+        "asia"
+      ],
+      "publishedAt": "2026-11-30T22:55:00+08:00",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=munichre-apac-typhoon-losses-20261130",
+      "originalUrl": "https://insuranceasianews.com/asia-pacific-accounted-for-nearly-70-of-2026-tropical-cyclone-losses-munich-re-says/"
+    },
+    {
+      "id": "govhk-2025-insurance-sector-receipts-20261130",
+      "title": "2025 年保险业总收益破万亿　达 10,054 亿元、按年升 38%　六大行业之首",
+      "sourceTier": "official",
+      "themes": [
+        "hong-kong",
+        "statistics",
+        "market"
+      ],
+      "publishedAt": "2026-11-30T16:30:00+08:00",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-2025-insurance-sector-receipts-20261130",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202611/30/P2026113000279.htm"
+    },
+    {
+      "id": "insuranceasia-singapore-ilp-highlights-sheet-20261130",
+      "title": "新加坡收紧投连险披露　2027 年 6 月起须提供「产品重点说明书」 [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "reg",
+        "product",
+        "disclosure"
+      ],
+      "publishedAt": "2026-11-30T15:32:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-singapore-ilp-highlights-sheet-20261130",
+      "originalUrl": "https://insuranceasia.com/insurance/news/singapore-tightens-disclosure-rules-investment-linked-insurance"
+    },
+    {
+      "id": "insuranceasia-clyde-six-emerging-risks-2027-20261130",
+      "title": "Clyde & Co 列出 2027 年六大新兴风险　极端天气、AI、能源安全与国家级网络攻击 [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "risk",
+        "climate",
+        "ai"
+      ],
+      "publishedAt": "2026-11-30T05:00:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-clyde-six-emerging-risks-2027-20261130",
+      "originalUrl": "https://insuranceasia.com/insurance/in-focus/six-emerging-risks-could-reshape-insurance-exposures-in-2027"
+    },
+    {
+      "id": "amcm-orders-two-insurers-report-data-incident-20261130",
+      "title": "澳门金管局令两家险企就资料事故交报告　保诚同日设澳门查询专线",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "compliance",
+        "cross-border"
+      ],
+      "publishedAt": "2026-11-30",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=amcm-orders-two-insurers-report-data-incident-20261130",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/cyber/macau-regulator-orders-two-insurers-to-report-on-data-incident-599300.aspx"
+    },
     {
       "id": "insuranceasianews-scor-japan-post-longevity-20261129",
       "title": "Scor 与日本邮政保险通过 188 亿美元长寿风险再保　设合资载体、年底前交割 [EN原文]",
@@ -33,18 +397,18 @@
       "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879660-20261129.htm"
     },
     {
-      "id": "govhk-digital-platform-workers-bill-20261127",
-      "title": "《数码平台工作者补偿条例草案》刊宪　营运商须购强制工伤补偿保险、12 月 9 日立法会首读",
-      "sourceTier": "official",
+      "id": "fwd-hk-pcpd-breach-4300-20261129",
+      "title": "富卫香港网上平台资料外泄　私隐公署初估约 4,300 人受影响、涉代理身份证号",
+      "sourceTier": "media",
       "themes": [
-        "reg",
+        "cyber",
         "hong-kong",
-        "product"
+        "compliance"
       ],
-      "publishedAt": "2026-11-27T09:00:00+08:00",
-      "score": 85,
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-digital-platform-workers-bill-20261127",
-      "originalUrl": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm"
+      "publishedAt": "2026-11-29",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fwd-hk-pcpd-breach-4300-20261129",
+      "originalUrl": "https://www.hk01.com/article/60416249"
     },
     {
       "id": "hkfi-ridehailing-12-insurers-20261127",
@@ -59,6 +423,20 @@
       "score": 66,
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkfi-ridehailing-12-insurers-20261127",
       "originalUrl": "https://hk.on.cc/hk/bkn/cnt/news/20261127/bkn-20261127114500759-1127_00822_001.html"
+    },
+    {
+      "id": "govhk-digital-platform-workers-bill-20261127",
+      "title": "《数码平台工作者补偿条例草案》刊宪　营运商须购强制工伤补偿保险、12 月 9 日立法会首读",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "hong-kong",
+        "product"
+      ],
+      "publishedAt": "2026-11-27T09:00:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-digital-platform-workers-bill-20261127",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm"
     },
     {
       "id": "insuranceasianews-insurtech-insights-asia-hk-2026-20261127",

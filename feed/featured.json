@@ -1,65 +1,95 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-11-29T15:31:07Z",
+  "generatedAt": "2026-12-02T13:12:48Z",
   "itemCount": 20,
   "items": [
     {
-      "id": "insuranceasianews-scor-japan-post-longevity-20261129",
-      "title": "Scor 与日本邮政保险通过 188 亿美元长寿风险再保　设合资载体、年底前交割 [EN原文]",
-      "summary": "InsuranceAsia News 11 月 29 日报道，Scor 与日本邮政保险董事会通过早前公布的交易：日本邮政保险把部分有效业务的长寿风险分出予 Scor，涉及 188 亿美元，双方并设立合资载体，目标 12 月 31 日前完成交割。",
-      "why": "亚太最大级别的一笔长寿风险转移落地，说明「把长寿风险卖出去」已从欧洲延伸到亚洲寿险。对做储蓄分红与退休方案的同事，这是解释「保险公司怎么管理长寿与利率风险」的现成案例，也提示未来产品条款会更强调风险可控。",
-      "sourceLabel": "InsuranceAsia News（引 Scor 与日本邮政保险公告）",
-      "sourceTier": "pro",
+      "id": "artemis-20261202-selective-high-point-re-350m",
+      "title": "Selective 巨灾债券加码至 3.5 亿美元、定价指引下调　发行人正吃投资者胃纳",
+      "summary": "美国产险公司 Selective 将其第二笔巨灾债券 High Point Re 2027-1 的发行目标由 3 亿美元上调至 3.5 亿美元，票息指引由 2.75%–3.25% 下调至 2.25%–2.75%，为四年期多灾因再保保障、覆盖全美 50 州，较 2023 年首发扩大承保地域。文中指当前定价环境对发行方有利。",
+      "why": "同一时间香港在推 ILS：许正宇刚说资助延至 2028、正研 PCC 架构，而海外市场的巨灾债正在「加量又压价」。两边对照看，就明白香港要抢的是发行人，不是投资者——定价环境好时发行人才会来。",
+      "sourceLabel": "Artemis（巨灾债券市场报道）",
+      "sourceTier": "media",
       "tags": [
-        "Scor",
-        "日本邮政保险",
-        "长寿风险",
+        "巨灾债券",
+        "ILS",
         "再保险",
-        "合资载体"
+        "定价指引"
       ],
       "themes": [
-        "reinsurance",
-        "retirement",
-        "apac"
+        "ils",
+        "cat-bond",
+        "reinsurance"
       ],
-      "publishedAt": "2026-11-29T17:30:00+08:00",
+      "publishedAt": "2026-12-02T19:30:00+08:00",
       "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://insuranceasianews.com/scor-japan-post-insurance-approve-us18-8bn-longevity-reinsurance-deal-establish-joint-vehicle/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasianews-scor-japan-post-longevity-20261129",
+      "score": 62,
+      "originalUrl": "https://www.artemis.bm/news/selective-now-targeting-upsized-350m-high-point-re-2027-1-cat-bond/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261202-selective-high-point-re-350m",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 1,
-        "midback": 2,
+        "midback": 1,
         "lead": 1,
         "cross": 2
       }
     },
     {
-      "id": "prudential-hk-portal-data-breach-20261129",
-      "title": "保诚香港客服平台遭未授权存取　身份证与保单号码外泄、私隐公署展开循规审查",
-      "summary": "保诚 11 月 26 日发现客户服务平台出现资讯安全事件，部分客户的身份证号码、保单号码及联络资料在未经授权下被查阅。公司称暂无证据显示资料被不当使用、不涉完整信用卡资料，服务未受影响，正陆续通知受影响客户。私隐公署已接获通报并展开循规审查。",
-      "why": "这已是本月第四宗香港保险相关机构的网络安全事件（苏黎世、康宏、OneDegree 之后）。客户此刻最想知道的不是技术细节，而是「我的资料有没有被看到、你们会怎么处理」。谁先把统一口径准备好，谁就在信任上得分。",
-      "sourceLabel": "保诚香港通告（私隐专员公署循规审查，据 RTHK 报道）",
+      "id": "govhk-20261202-tax-incentive-bill-gazette",
+      "title": "优惠税制条例草案 12 月 4 日刊宪：合资格企业最长五年 5% 或半税　12 月 9 日立法会首读",
+      "summary": "《2026 年税务（修订）（订明活动的税务宽减）条例草案》12 月 4 日刊宪、12 月 9 日提交立法会首读：经严格筛选的合资格企业可享最长五年、5% 或半税（法团即 8.25%）优惠税率，须从事金融、先进制造、创科研发、总部活动、物流供应链五类重点活动并达实质营运与雇员门槛；由财政司司长领导的督导委员会逐宗审批，2027/28 课税年度起生效。",
+      "why": "谈家办与跨境架构最怕含糊的「香港税低」。这份草案把刊宪日、首读日、生效年度、税率与门槛都写死了，是可以直接给客户看的时间表；同时也说清楚「符合最低要求不等于自动合资格」，别把 5% 讲成普惠。",
+      "sourceLabel": "香港特区政府新闻公报（财经事务及库务局）",
+      "sourceTier": "official",
+      "tags": [
+        "优惠税制",
+        "条例草案",
+        "家办",
+        "税务宽减",
+        "实质营运"
+      ],
+      "themes": [
+        "tax",
+        "family-office",
+        "policy"
+      ],
+      "publishedAt": "2026-12-02T16:30:00+08:00",
+      "effectiveAt": "",
+      "score": 78,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/02/P2026120200455.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261202-tax-incentive-bill-gazette",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 1,
+        "cross": 3
+      }
+    },
+    {
+      "id": "sunlife-20261202-info-security-incident",
+      "title": "永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅",
+      "summary": "香港永明金融 12 月 2 日在官网刊出「资讯安全事件」通告：11 月 30 日发现有人未经授权查阅其中一个系统，部分人寿及康健客户资料可能被查阅，强积金帐户及客户未受影响。公司称已即时控制、向「相关部门」通报并陆续联络受影响客户，服务如常。通告未公布受影响人数与资料种类，亦未点名通报对象。",
+      "why": "这是本轮外泄中第一家主动在官网挂通告、但把口径压到最低的保司——「可能被查阅」不写成「已确认外泄」，「相关部门」不点名。前线要分清：这是官方原话，可引用；受影响名单与人数监管方尚未公布，不可推测。",
+      "sourceLabel": "香港永明金融（官方客户通告）",
       "sourceTier": "insurer",
       "tags": [
-        "保诚",
+        "永明金融",
+        "资讯安全事件",
         "资料外泄",
-        "私隐公署",
-        "网络安全",
-        "客户服务"
+        "客户通告"
       ],
       "themes": [
         "cyber",
-        "hong-kong",
-        "compliance"
+        "data-privacy",
+        "insurer-risk"
       ],
-      "publishedAt": "2026-11-29T15:30:00+08:00",
+      "publishedAt": "2026-12-02",
       "effectiveAt": "",
-      "score": 78,
-      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879660-20261129.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=prudential-hk-portal-data-breach-20261129",
+      "score": 86,
+      "originalUrl": "https://www.sunlife.com.hk/zh-hant/client-support/information-security-message/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261202-info-security-incident",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 3,
@@ -69,93 +99,61 @@
       }
     },
     {
-      "id": "hkfi-ridehailing-12-insurers-20261127",
-      "title": "保险业联会：12 间险企已推网约车保险　商用部分保费 1 万至 1.3 万、低于的士",
-      "summary": "东网 11 月 27 日报道，保险业联会表示现有 12 间保险公司已推出网约车第三者保险保单，数目占私家车保险市场逾 70%，相信供应充足。网约车「人车绑定」、保险公司掌握车主身份，加上服务时间较的士短、风险较低，商用部分保费低至 1 万至 1.3 万港元，低于的士。联会行政总监刘佩玲强调，由于网约车同时是私家车，私家车与网约车商用部分的保单必须由同一公司承保，以确保保障无缝交接；联会正向当局及平台争取更多出行数据，以便更准确评估风险、日后调节保费。网约车车辆许可证名额上限 1 万个，明年初公开接受申请。",
-      "why": "网约车是港险少数还在扩容的新险种，且规则里有一条容易被忽略的业务门槛：私家车与商用部分必须同一承保人。这条对做车队、的士或商用车的同事是直接的交叉销售切入点，也提醒别在两家公司分开投保造成保障断点。",
-      "sourceLabel": "东网 on.cc（引保险业联会）",
+      "id": "rthk-20261202-redomiciliation-100-applications",
+      "title": "许正宇：公司迁册制度累计收到逾百宗申请　已处理过半、包括宏利与安盛",
+      "summary": "财库局局长许正宇 12 月 2 日在保险业活动上表示，公司迁册制度累计收到逾百宗申请、已处理超过一半，当中包括宏利与安盛两家大型保险公司，其中一家把 AI 高层派驻香港。他并提到低空经济、太空经济等新兴风险领域，以及瑞士精炼厂来港带来的新承保与再保险需求。",
+      "why": "迁册不再是口号：宏利、安盛已把注册地搬到香港，这是「风险管理中心」最硬的落地证据，也是高客问「香港还稳不稳」时可以用的事实。但要守住边界——迁册谈的是注册地与监管归属，不等于保单保障更强。",
+      "sourceLabel": "香港电台（引财库局局长许正宇）",
       "sourceTier": "media",
       "tags": [
-        "网约车保险",
-        "保险业联会",
-        "第三者保险",
-        "车险",
-        "许可证"
+        "公司迁册",
+        "宏利",
+        "安盛",
+        "风险管理中心",
+        "许正宇"
       ],
       "themes": [
-        "product",
-        "hong-kong",
-        "distribution"
+        "redomiciliation",
+        "risk-management-hub",
+        "policy"
       ],
-      "publishedAt": "2026-11-27T11:45:00+08:00",
+      "publishedAt": "2026-12-02",
       "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://hk.on.cc/hk/bkn/cnt/news/20261127/bkn-20261127114500759-1127_00822_001.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkfi-ridehailing-12-insurers-20261127",
+      "score": 76,
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880018-20261202.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261202-redomiciliation-100-applications",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
-        "midback": 2,
+        "midback": 1,
         "lead": 2,
         "cross": 2
       }
     },
     {
-      "id": "govhk-digital-platform-workers-bill-20261127",
-      "title": "《数码平台工作者补偿条例草案》刊宪　营运商须购强制工伤补偿保险、12 月 9 日立法会首读",
-      "summary": "政府 11 月 27 日刊宪《数码平台工作者补偿条例草案》，首次为餐饮及货品送递的平台工作者设工伤补偿：营运商须购买强制工伤补偿保险、通报意外并备存纪录；病假钱按受伤前 90 日工时三级、最长 12 个月。草案 12 月 9 日提交立法会首读及二读，通过后分阶段实施。",
-      "why": "这是香港第一次把「平台经济」写进法定工伤补偿，而且补偿责任落在营运商、必须靠保险承担——等于新开了一条强制保险的需求线。对做企业/团体险的同事，外送平台、物流承包商会陆续要问「这份保险怎么买」；对个人代理，客户问「外卖员有没有保障」时，答案要准确。",
-      "sourceLabel": "香港特区政府新闻公报（劳工处）",
-      "sourceTier": "official",
+      "id": "ibm-20261202-markel-ai-marine-war-breach-agent",
+      "title": "Markel 推海事战争破例 AI 代理：自动备料、核保人仍拍板　战争险比价转向比答复速度",
+      "summary": "Markel 国际推出 Marine War Breach Agent：自动抽取船舶与航次资料、识别相关条款、备齐合规查核材料，再由专业核保人判断，用于缩短船只进入高风险水域前的破例审批时间。工具出自其 3 月成立的 AI 赋能中心，设计上保留人在回路；文中引 BCG 指约八成全球贸易货量走海运、五条受扰航道承载约三分之一海运贸易。",
+      "why": "AI 落地最容易被验证的位置，不是对客话术，而是「资料搬运＋条款比对」这类中后台流程。对做货运险、战争险的经纪，客户比价之外开始比「多久给答复」——这是可量化的服务差异，也是香港、新加坡区域枢纽正在发生的竞争点。",
+      "sourceLabel": "Insurance Business Asia（引 Markel、BCG、Willis Re）",
+      "sourceTier": "media",
       "tags": [
-        "数码平台工作者",
-        "工伤补偿",
-        "强制保险",
-        "外卖员",
-        "立法会"
+        "Markel",
+        "AI 代理",
+        "战争险",
+        "核保效率",
+        "航线风险"
       ],
       "themes": [
-        "reg",
-        "hong-kong",
-        "product"
-      ],
-      "publishedAt": "2026-11-27T09:00:00+08:00",
-      "effectiveAt": "",
-      "score": 85,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-digital-platform-workers-bill-20261127",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 3
-      }
-    },
-    {
-      "id": "insuranceasianews-insurtech-insights-asia-hk-2026-20261127",
-      "title": "Insurtech Insights Asia 2026 重临香港　主题由「实验」转向「执行」 [EN原文]",
-      "summary": "Insurance Asia News 11 月 27 日报道，Insurtech Insights Asia 2026 在香港 Kerry Hotel 举行，逾 5,000 名与会者、300 多位讲者，主题是从「实验」走向「执行」：AI、数据与新的合作模式正在重塑风险如何被理解、定价与承保。",
-      "why": "会议主题本身就是行业节奏的信号：保险科技的叙事已从「试点 PoC」转到「上线与 ROI」。对国内团队，值得留意的是香港正把自己定位成区域 insurtech 的落地场，这会带来更多本地合作与人才流动机会。",
-      "sourceLabel": "Insurance Asia News",
-      "sourceTier": "pro",
-      "tags": [
-        "Insurtech Insights",
-        "香港",
-        "保险科技",
-        "AI",
-        "行业会议"
-      ],
-      "themes": [
-        "insurtech",
         "ai",
-        "hong-kong"
+        "underwriting",
+        "marine"
       ],
-      "publishedAt": "2026-11-27T09:00:00+08:00",
+      "publishedAt": "2026-12-02",
       "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://insuranceasianews.com/from-experimentation-to-execution-insurtech-insights-asia-2026-returns-to-hong-kong/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasianews-insurtech-insights-asia-hk-2026-20261127",
+      "score": 68,
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/marine/markel-launches-ai-agent-to-speed-marine-war-breach-decisions-599541.aspx",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261202-markel-ai-marine-war-breach-agent",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 1,
@@ -165,157 +163,157 @@
       }
     },
     {
-      "id": "insuranceasia-marsh-cyber-aviation-20261127",
-      "title": "Marsh 推出航空业专属网络险　覆盖营运中断、数据外泄与监管成本 [EN原文]",
-      "summary": "Insurance Asia 11 月 27 日报道，Marsh 推出专为航空公司设计的网络保险 Cyber Aviation，承保营运中断、数据外泄、监管应对成本与网络勒索，同时覆盖第一方与第三方责任，并可选附加乘客与货运相关费用。Marsh 指单一网络事件即可打乱航班运作、暴露敏感资料并波及关键基础设施与供应商，航空公司的 IT 与 OT 互联（订票平台、航班运作、第三方供应商）令监管与合约责任跨越多重司法管辖区。保单可按航空公司的系统架构及对关键科技供应商的依赖度定制。",
-      "why": "「按行业切分的网络险」正在成为常态：通用网络险难以覆盖 OT 与第三方依赖，行业专属产品因此有溢价空间。对做企业客户的同事，这是一个可复制的思路——先找客户最依赖的那套系统，再谈保障边界。",
-      "sourceLabel": "Insurance Asia",
-      "sourceTier": "pro",
+      "id": "ia-20261202-four-regulators-scam-warning",
+      "title": "金管局、证监会、保监局、积金局联合发稿：资料外泄后严防精准诈骗　六项自保提醒",
+      "summary": "四家金融监管机构 12 月 2 日联合发稿，指近期全球网络事故已令香港多行业机构资料外泄，并预期持续。骗徒会用窃得的个人及财务资料冒认服务商或金融机构，诱导披露资料、付款、投资或申请服务。四局提醒：不同应用勿共用密码、尽可能启用双因素认证、只经官方核实渠道回应；接获外泄通知应尽速改密码或停用服务；可疑交易即向机构及警方举报，并可用私隐公署防骗热线。稿件同时要求受监管机构维持多层网安控制、公平待客并加快通报。",
+      "why": "这是四家监管机构罕见的联合署名稿件，意味着这轮外泄已从「个别公司事故」升级为跨行业金融稳定议题。对前线最实际的用处：客户把「自称保险公司打来、能说出身份证号」当可信凭证，而稿件明确写了「对方能提供个人资料，不构成免核实理由」——这句话可以直接拿去做客户沟通的锚。",
+      "sourceLabel": "香港保险业监管局（与金管局、证监会、积金局联合发稿）",
+      "sourceTier": "official",
       "tags": [
-        "Marsh",
-        "网络保险",
-        "航空",
-        "营运中断",
-        "产品发布"
+        "资料外泄",
+        "防诈骗",
+        "四局联合",
+        "双因素认证",
+        "客户保护"
       ],
       "themes": [
         "cyber",
-        "product",
-        "distribution"
+        "compliance",
+        "client-protection"
       ],
-      "publishedAt": "2026-11-27T06:30:00+08:00",
+      "publishedAt": "2026-12-02",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261202.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261202-four-regulators-scam-warning",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 3,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "rthk-20261202-ia-seven-insurers-breach",
+      "title": "张云正：至少 7 家保险公司资料外泄　要求全行自查、两三日內出初步结果",
+      "summary": "保监局行政总监张云正 12 月 2 日出席保险业活动后表示，自 11 月中起全球出现手法新颖且高度集中的网络攻击，本港至少 7 家保险公司出现个人资料外泄，初步以较大规模机构为主，暂未见中介机构受影响。当局已要求全行业审视系统是否曾被入侵，预计两三日后有初步结果。他指不少个案或涉第三方服务提供者（如与医院等伙伴的系统接口），并称将研究加快改善计划时限、要求业界参与情报分享，日后或要求恒常网络防御检视。",
+      "why": "「至少 7 家」是本轮事件第一次由监管方给出的量化口径，此前都是逐家公布。「暂未见中介受影响」这句也要注意：它说的是目前，不是结论——而中介手上往往有比保险公司更全的客户背景资料（收入、家庭、健康问卷），一旦被盯上，损失面比保单数据更大。",
+      "sourceLabel": "香港电台（引保监局行政总监张云正）",
+      "sourceTier": "media",
+      "tags": [
+        "保监局",
+        "张云正",
+        "资料外泄",
+        "系统自查",
+        "第三方风险"
+      ],
+      "themes": [
+        "cyber",
+        "supervision",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-02",
+      "effectiveAt": "",
+      "score": 82,
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880033-20261202.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261202-ia-seven-insurers-breach",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 3,
+        "midback": 3,
+        "lead": 3,
+        "cross": 2
+      }
+    },
+    {
+      "id": "jrj-20261202-hui-infrastructure-capital-ils",
+      "title": "许正宇：合资格基建投资优惠资本待遇月底生效　ILS 资助延至 2028、正研 PCC 架构",
+      "summary": "财库局局长许正宇 12 月 2 日在保险科技论坛致辞，指「合资格基建投资优惠资本待遇」将于 12 月 31 日生效，把保险业长线资金与基建所需耐心资本对接，可支持北部都会区等项目。他称巨灾债券与附属再保险公司能扩大承保能力，政府已把保险相连证券资助先导计划延长至 2028 年，并正研究引入保护单元公司（PCC）架构。面对地缘政治、气候变化与人口老化，他希望把国际联系转为企业与专业人才的实际机遇。",
+      "why": "资本待遇 12 月 31 日生效，是今年底唯一一条会实际改变险企资产配置的监管变量：基建项目在 RBC 下拿到优惠，险企就有动机加配北都等项目，久期匹配的长期产品定价也会跟着动。ILS 资助延到 2028、研 PCC，则说明香港想抢的是「风险证券化」这条链条，而不只是保费。",
+      "sourceLabel": "金融界／智通财经（引财库局局长许正宇）",
+      "sourceTier": "media",
+      "tags": [
+        "许正宇",
+        "基建资本待遇",
+        "保险相连证券",
+        "PCC",
+        "北部都会区"
+      ],
+      "themes": [
+        "policy",
+        "capital",
+        "ils"
+      ],
+      "publishedAt": "2026-12-02",
+      "effectiveAt": "",
+      "score": 74,
+      "originalUrl": "https://finance.jrj.com.cn/2026/12/02112859354509.shtml",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=jrj-20261202-hui-infrastructure-capital-ils",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "insuranceasia-20261202-aon-q3-pricing",
+      "title": "怡安第三季报告：亚洲商险价格跌 1–10%　香港责任险与 D&O 跌 11–20%",
+      "summary": "怡安《2026 年第三季全球保险市场洞察》指，亚洲商险价格按年跌 1% 至 10%，中国、香港、印度、韩国、新加坡均在区间内，日本逆势升 1% 至 10%。香港的责任险与 D&O 跌幅达 11% 至 20%，财产险跌 1% 至 10%，网络险偏软。印度财产险跌逾 31%，因新进入者与再保容量增加。怡安提醒价格下跌不等于风险下降，建议企业趁软市改善保障范围与条款，而非只压保费。",
+      "why": "这条不是新闻，是给商业险客户的定价事实：香港责任险与 D&O 已连跌到 11–20% 区间，说明承保能力过剩、竞争进入条款战。对做企业客户的 IFA，软市是「加保额、补缺口」的窗口，而不是「等更便宜」的理由——怡安自己都写了这句。",
+      "sourceLabel": "Insurance Asia（引怡安第三季全球保险市场洞察）",
+      "sourceTier": "pro",
+      "tags": [
+        "怡安",
+        "商险费率",
+        "D&O",
+        "责任险",
+        "软市场"
+      ],
+      "themes": [
+        "pricing",
+        "commercial",
+        "asia"
+      ],
+      "publishedAt": "2026-12-02",
       "effectiveAt": "",
       "score": 70,
-      "originalUrl": "https://insuranceasia.com/insurance/news/marsh-launches-cyber-insurance-airline-operational-disruptions",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-marsh-cyber-aviation-20261127",
+      "originalUrl": "https://insuranceasia.com/insurance/news/asia-insurance-prices-fall-10-in-q3-aon",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261202-aon-q3-pricing",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
-        "midback": 1,
+        "midback": 2,
         "lead": 1,
         "cross": 2
       }
     },
     {
-      "id": "insuranceasia-generali-china-ai-energy-storage-20261127",
-      "title": "Generali 中国把电池安全技术嵌入储能险定价　并推容量衰减保证险 [EN原文]",
-      "summary": "Insurance Asia 11 月 27 日报道，Generali China Insurance 与北京思仪清能（Beijing Syi Tsing Energy Technology）签署战略合作，把电池安全技术嵌入储能电站的核保与定价：以真实运行数据、历史故障记录与电池安全检查建立 AI 核保平台，把电站运行数据转换为标准化风险分数来计算保费，替代传统定价方式；双方并开发储能资产性能保证保险，用结合电化学模型与 AI 的电池寿命预测算法，在电池容量低于预期时补偿资产方。合作框架覆盖出单前风险评估、保单期内实时安全监测与出险后损失评估。",
-      "why": "这是「保险从赔付方变成风险工程参与者」的清晰样本：定价依据从经验费率转成实时运行数据，产品从赔损扩展到赔「性能不达标」。做新能源、工程险或科技企业客户的同事，这类结构未来会向更多资产类别复制。",
-      "sourceLabel": "Insurance Asia",
+      "id": "insuranceasia-20261202-zurich-ai-correlation",
+      "title": "苏黎世报告：AI 风险的相关性比集中度更难看见　可保性成为管理能力的试纸",
+      "summary": "苏黎世保险集团发布《AI 韧性挑战》报告，基于 7 至 9 月对 50 位专家的访谈（36 位集团高管、14 位外部专家）。报告指即使企业没有共用同一 AI 供应商，不同系统仍可能因共用数据、假设、架构或决策逻辑而同时失效，这类关联往往要等到理赔、投诉、监管行动或多地诉讼才浮现。报告按风险理解程度与扩散范围分四区，并将「可保性」作为判断 AI 风险是否可控的实用测试：可量测、损失有界、责任清晰、可分散者才易承保。",
+      "why": "市场谈 AI 风险多停在「供应商集中度」，这份报告把问题推进一层：不同技术之间的隐性相关。对承保与销售的含义是一样的——客户无法证明「损失有界、责任清晰」，AI 相关风险就很难进保单；这给企业客户一个比合规更硬的行动理由。",
+      "sourceLabel": "Insurance Asia（引苏黎世保险集团报告）",
       "sourceTier": "pro",
       "tags": [
-        "Generali",
-        "储能保险",
-        "AI核保",
-        "性能保证保险",
-        "电池"
+        "苏黎世",
+        "AI 韧性",
+        "相关性风险",
+        "可保性",
+        "承保"
       ],
       "themes": [
         "ai",
-        "underwriting",
-        "pricing"
+        "risk",
+        "underwriting"
       ],
-      "publishedAt": "2026-11-27T06:15:00+08:00",
-      "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://insuranceasia.com/insurance/news/generali-china-use-ai-in-energy-storage-insurance-pricing",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-generali-china-ai-energy-storage-20261127",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 3
-      }
-    },
-    {
-      "id": "insuranceasia-asia-cat-loss-76b-gap-20261127",
-      "title": "亚太 2025 年自然灾害损失 760 亿美元　仅 9.2% 有保险 [EN原文]",
-      "summary": "Insurance Asia 11 月 27 日「Behind the Number」报道：Aon 1 月报告指 2025 年亚太自然灾害造成的经济损失至少 760 亿美元，其中仅 9.2%（约 70 亿）有保险，近半受保金额（34 亿）来自澳洲（29 亿）与新西兰（5 亿）。Swiss Re 同年 1 月估算为 650 亿美元、受保比例 8%；亚洲占全球巨灾经济损失约 30%，但新兴亚洲经济体仅 5% 受保，表现最好的市场也只有 22%。SEADRIF 行政总裁 Benedikt Signer 主张扩大风险数据、公私合营融资与把多年期灾害保险纳入公共财政规划；GAIP 行政总裁郑敏红指亚洲资产敞口因城市化与基建在巨灾暴露区快速累积，而保险渗透与风险融资市场未同步。",
-      "why": "保障缺口不再是抽象口号，而是有具体分母的数字：760 亿对 70 亿。对做企业险与参数型产品的团队，真正的机会点在「数据不足导致无法定价」这一环，而不是单纯教育客户买保险。",
-      "sourceLabel": "Insurance Asia（引 Aon、Swiss Re 报告及 SEADRIF、GAIP 访谈）",
-      "sourceTier": "pro",
-      "tags": [
-        "自然灾害",
-        "保障缺口",
-        "Aon",
-        "Swiss Re",
-        "参数型保险"
-      ],
-      "themes": [
-        "catastrophe",
-        "protection-gap",
-        "apac"
-      ],
-      "publishedAt": "2026-11-27T05:00:00+08:00",
+      "publishedAt": "2026-12-02",
       "effectiveAt": "",
       "score": 72,
-      "originalUrl": "https://insuranceasia.com/insurance/exclusive/behind-number-natural-disasters-cost-asia-76b-in-2025-yet-less-10-was-insured",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-asia-cat-loss-76b-gap-20261127",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "nfra-misselling-circular-eight-types-20261126",
-      "title": "金融监管总局通报八类保险不当销售行为　五类涉线上：低价诱导、自动扣费、「黑盒」弹窗",
-      "summary": "每日经济新闻 11 月 26 日报道，国家金融监督管理总局办公厅近日向各金融监管局、各银行及保险机构下发《关于保险不当销售有关问题的通报》，归纳 2026 年以来经日常监管、舆情监测与消费投诉发现的八类典型不当销售行为——线下仍有虚假宣传、误导销售等顽疾，线上则出现低价诱导投保、线上自动扣费套路、「黑盒」式广告骚扰等新问题，其中五类涉线上。通报要求各保险公司与保险中介机构对照问题开展自查自纠、严肃整改问责，并健全长效治理机制。通报原文未公开发布，本条目据媒体转述整理。",
-      "why": "八类行为里有五类发生在线上，说明内地监管的抓手已经从「代理人话术」扩到「产品页与扣费链路」。对做跨境或与内地平台合作的团队，这是自查清单的直接来源——尤其是自动续费与广告弹窗这类由产品经理而非代理人决定的设计。",
-      "sourceLabel": "每日经济新闻（引金融监管总局办公厅通报）",
-      "sourceTier": "media",
-      "tags": [
-        "金融监管总局",
-        "不当销售",
-        "自动扣费",
-        "互联网保险",
-        "自查"
-      ],
-      "themes": [
-        "compliance",
-        "reg",
-        "channel"
-      ],
-      "publishedAt": "2026-11-26T22:49:00+08:00",
-      "effectiveAt": "",
-      "score": 68,
-      "originalUrl": "https://nbd.com.cn/articles/2026-11-26/4660264.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=nfra-misselling-circular-eight-types-20261126",
-      "verifyStatus": "pending",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "convoy-broker-cyber-incident-20261126",
-      "title": "康宏理财遭网络安全事件　暂停后勤系统与客户专页　私隐公署已展开循规审查",
-      "summary": "康宏理财服务 11 月 26 日发出「重要服务通知」，指近日发现一宗网络安全事件，作为审慎预防措施已即时暂停后勤管理系统及「客户专页」服务，以配合调查与系统恢复，并已向相关监管及执法机构通报。公司称现阶段评估无证据显示经康宏安排的保险保单或强积金账户受影响，亦未发现未经授权交易，建议客户警惕可疑电邮、来电、短讯或链接。个人资料私隐专员公署回复星岛头条表示，已于 11 月 16 日接获该机构资料外泄事故通报，机构仍在确定受影响人数及个人资料类别，公署已按既定机制展开循规审查，并提醒尽快通知受影响人士。",
-      "why": "这是本月第三宗香港保险相关机构披露的网络安全事件（前有苏黎世香港、OneDegree），模式一致：先停系统、再通报、受影响人数要等鉴证。对经纪团队的实际意义是两件事——客户会用「你们系统安全吗」来试探专业性，以及一旦自己是涉事机构的分销方，需要立刻准备好「保单是否受影响」的统一口径。",
-      "sourceLabel": "星岛头条（引康宏通告、私隐专员公署回复）",
-      "sourceTier": "media",
-      "tags": [
-        "康宏理财",
-        "网络安全事件",
-        "私隐专员公署",
-        "资料外泄",
-        "经纪公司"
-      ],
-      "themes": [
-        "cyber",
-        "hong-kong",
-        "firm"
-      ],
-      "publishedAt": "2026-11-26T21:34:00+08:00",
-      "effectiveAt": "",
-      "score": 64,
-      "originalUrl": "https://headline4hk.com/article/20261126/stheadline/3641520",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=convoy-broker-cyber-incident-20261126",
+      "originalUrl": "https://insuranceasia.com/insurance/news/ai-correlation-risks-threaten-insurability-zurich-report",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261202-zurich-ai-correlation",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
@@ -423,70 +421,6 @@
       }
     },
     {
-      "id": "hkma-hkimr-ai-governance-report-20261117",
-      "title": "金融学院报告：九成金融机构已用或计划用生成式 AI　代理式 13% 已落地、合规场景为主战场",
-      "summary": "香港金融学院辖下货币及金融研究中心 11 月 17 日发表《由协助到自主》报告：已用或计划用生成式 AI 的金融机构达 90%（2025 年为 75%），13% 已落地代理式 AI、56% 计划应用；合规场景 86% 已用或计划，逾七成拟三五年内探索代理式。主要障碍是可解释性与安全。",
-      "why": "这份报告的分量在于把「AI 会不会用」翻篇，直接问「敢不敢让它自己跑」。13% 已落地、56% 在计划，意味着明年起代理式 AI 会大量进入核保、合规监测与客服流程；而合规场景采用率（86%）高于整体，说明监管科技是最先松手的地方。报告的保留项是可解释性与安全——这正是前线与合规拉扯的核心，也决定了「AI 出的建议」能不能直接递给客户。",
-      "sourceLabel": "香港金管局（金融学院 / HKIMR）",
-      "sourceTier": "official",
-      "tags": [
-        "金融学院",
-        "HKIMR",
-        "生成式 AI",
-        "代理式 AI",
-        "合规"
-      ],
-      "themes": [
-        "ai-governance",
-        "agentic-ai",
-        "compliance"
-      ],
-      "publishedAt": "2026-11-17",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261117-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-hkimr-ai-governance-report-20261117",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 3,
-        "lead": 3,
-        "cross": 2
-      }
-    },
-    {
-      "id": "hkma-hkmc-multicurrency-bonds-20261118",
-      "title": "按揭证券公司完成 225 亿港元多币种基准债券定价　三档齐发、保险机构入表认购",
-      "summary": "按揭证券公司 11 月 18 日公布完成 225 亿港元（约 28.7 亿美元）多币种基准债券定价：港元 80 亿 3 年期、离岸人民币 50 亿 2 年期、美元 11 亿 5 年期。11 月 17 日在港定价，最高订单约 550 亿港元等值、分派约 160 个账户，认购方含央行、保险公司与私人银行。",
-      "why": "这类发行是香港长久期优质资产的定价锚。三档同时发、认购名单里出现保险公司，说明本地保险资金在持续拉长久期配置——对做储蓄与年金类产品的人，这是负债端成本与资产端收益的现实参照。另一层信息是 2 年期离岸人民币一档的认购热度，它是观察离岸人民币资产需求强弱的即时指标，比月度统计快得多。",
-      "sourceLabel": "香港金管局（按揭证券公司）",
-      "sourceTier": "official",
-      "tags": [
-        "按揭证券公司",
-        "HKMC",
-        "多币种债券",
-        "离岸人民币",
-        "险资配置"
-      ],
-      "themes": [
-        "hkd-assets",
-        "bond-issuance",
-        "alm"
-      ],
-      "publishedAt": "2026-11-18T17:00:00+08:00",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261118-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-hkmc-multicurrency-bonds-20261118",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 3,
-        "cross": 2
-      }
-    },
-    {
       "id": "ia-premium-financing-circular-20261120",
       "title": "保监局通函点名保费融资「不当宣传与选择性披露」　要求险企加强内控",
       "summary": "保监局 11 月 20 日向业界发通函，检视发现部分销售材料暗示「只需支付 10% 保费即可实现 9 倍保单杠杆」，属不当宣传与选择性披露；查察另见评估客户负担能力时未充分计入房屋按揭等既有债务、部分个案借贷成本已可能高于保单预期回报而公司未跟进。保费融资占 2026 上半年新造约 36%，第三次联合查察 12 月底完成。",
@@ -515,6 +449,69 @@
       "rolesImpact": {
         "front": 3,
         "midback": 3,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "govhk-2025-insurance-sector-receipts-20261130",
+      "title": "2025 年保险业总收益破万亿　达 10,054 亿元、按年升 38%　六大行业之首",
+      "summary": "政府统计处 11 月 30 日公布 2025 年经济活动按年统计调查结果：保险业总收益 10,054 亿元，按年升 38.0%，为六大行业之首；平均每间公司总收益 3.733 亿元（+38.8%）。营运开支及雇员薪酬合计 750 亿元（+2.0%）。全行约 2,700 间公司、8.19 万人从业。",
+      "why": "收入升 38%、成本只升 2%，说明这轮景气是靠新单撑起来的，而不是靠加人加开支。对 IFA：行业在扩张，议价空间在；但同一组数据也会被监管用来追问「钱是花在渠道费用还是客户保障上」，佣金与费用的口径只会更紧。",
+      "sourceLabel": "政府统计处（新闻公报）",
+      "sourceTier": "official",
+      "tags": [
+        "保险业总收益",
+        "政府统计处",
+        "2025年",
+        "万亿"
+      ],
+      "themes": [
+        "hong-kong",
+        "statistics",
+        "market"
+      ],
+      "publishedAt": "2026-11-30T16:30:00+08:00",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202611/30/P2026113000279.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-2025-insurance-sector-receipts-20261130",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ndrc-order49-outbound-investment-effective-20261201",
+      "title": "发改委 49 号令今日生效　居民个人纳入对外投资口径、境外再投资报告取消 3 亿美元门槛",
+      "summary": "《对外投资管理办法》（发改委 2026 年第 49 号令，共 76 条六章）2026 年 12 月 1 日起施行，2017 年 11 号令同时废止，配套格式文本（2026 年版）同日生效。与旧规相比：投资者范围明确写入境内企业、其他组织与「居民个人」；境外再投资报告取消 3 亿美元金额门槛、提前期改为 10 个工作日；备案环节可参照核准程序征求意见或委托评估；年度报告截止日由 3 月 31 日延至 6 月 30 日；「数据」纳入中方投资额资产类型。",
+      "why": "过去讲「内地客买港险」的合规边界，主要谈外汇与税务；从今天起多了一条：居民个人已被写进对外投资的投资者定义，凡是用境外公司、信托或 SPV 持有保单的架构，形式上已落入申报视野。律所口径普遍认为「个人自持保单原则上不属对外投资」，但架构持有需个案确认——这条边界以前是模糊的，现在是白纸黑字。",
+      "sourceLabel": "国家发改委（2026 年第 49 号令）",
+      "sourceTier": "official",
+      "tags": [
+        "对外投资",
+        "49号令",
+        "发改委",
+        "境外架构",
+        "合规"
+      ],
+      "themes": [
+        "cross-border",
+        "compliance",
+        "china"
+      ],
+      "publishedAt": "2026-12-01",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261022_1408298.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ndrc-order49-outbound-investment-effective-20261201",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 3,
+        "midback": 2,
         "lead": 2,
         "cross": 2
       }
