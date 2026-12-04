@@ -5,105 +5,84 @@
     <link>https://hkmaoquanqingbao.com</link>
     <description>香港保险监管与行业资讯聚合导读 · 每条可回追原文</description>
     <language>zh-Hant</language>
-    <lastBuildDate>2026-12-02T13:12:48Z</lastBuildDate>
+    <lastBuildDate>2026-12-04T13:13:48Z</lastBuildDate>
     <atom:link href="https://hkmaoquanqingbao.com/feed/featured.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Selective 巨灾债券加码至 3.5 亿美元、定价指引下调　发行人正吃投资者胃纳</title>
-      <link>https://www.artemis.bm/news/selective-now-targeting-upsized-350m-high-point-re-2027-1-cat-bond/</link>
-      <guid isPermaLink="false">artemis-20261202-selective-high-point-re-350m@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02T19:30:00+08:00</pubDate>
-      <description><![CDATA[美国产险公司 Selective 将其第二笔巨灾债券 High Point Re 2027-1 的发行目标由 3 亿美元上调至 3.5 亿美元，票息指引由 2.75%–3.25% 下调至 2.25%–2.75%，为四年期多灾因再保保障、覆盖全美 50 州，较 2023 年首发扩大承保地域。文中指当前定价环境对发行方有利。<br/><br/><strong>为什么重要：</strong>同一时间香港在推 ILS：许正宇刚说资助延至 2028、正研 PCC 架构，而海外市场的巨灾债正在「加量又压价」。两边对照看，就明白香港要抢的是发行人，不是投资者——定价环境好时发行人才会来。]]></description>
+      <title>CB Insights：亚洲保险科技三季度仅融资 4,200 万美元、12 宗　全球环比跌 44%</title>
+      <link>https://insuranceasia.com/insurance/news/asian-insurtechs-raise-42m-global-funding-sinks-in-q3-2026</link>
+      <guid isPermaLink="false">insuranceasia-20261204-asian-insurtech-funding-q3@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-04T06:00:00+08:00</pubDate>
+      <description><![CDATA[CB Insights《State of Insurtech》显示，2026 年三季度亚洲保险科技公司融资 4,200 万美元、共 12 宗，全球排第三，次于美国（12 亿美元、67 宗）与欧洲（6,600 万美元、21 宗）。全球保险科技股权融资环比跌 44% 至 14 亿美元，交易宗数为 2022 年初以来最低；首三季累计 56 亿美元、334 宗，相当于 2025 年全年的 87.5%。<br/><br/><strong>为什么重要：</strong>「亚洲第三」听起来体面，但 4,200 万美元的绝对额说明资本在收紧。对依赖 insurtech 工具的中介，含义是供应商会更集中、并购会加快——选工具要看对方资金与续存能力，而不只看 demo。]]></description>
     </item>
     <item>
-      <title>优惠税制条例草案 12 月 4 日刊宪：合资格企业最长五年 5% 或半税　12 月 9 日立法会首读</title>
-      <link>https://www.info.gov.hk/gia/general/202612/02/P2026120200455.htm</link>
-      <guid isPermaLink="false">govhk-20261202-tax-incentive-bill-gazette@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02T16:30:00+08:00</pubDate>
-      <description><![CDATA[《2026 年税务（修订）（订明活动的税务宽减）条例草案》12 月 4 日刊宪、12 月 9 日提交立法会首读：经严格筛选的合资格企业可享最长五年、5% 或半税（法团即 8.25%）优惠税率，须从事金融、先进制造、创科研发、总部活动、物流供应链五类重点活动并达实质营运与雇员门槛；由财政司司长领导的督导委员会逐宗审批，2027/28 课税年度起生效。<br/><br/><strong>为什么重要：</strong>谈家办与跨境架构最怕含糊的「香港税低」。这份草案把刊宪日、首读日、生效年度、税率与门槛都写死了，是可以直接给客户看的时间表；同时也说清楚「符合最低要求不等于自动合资格」，别把 5% 讲成普惠。]]></description>
+      <title>bolttech 联手 AWS 与贝恩：AI 令产品上线时间减半　香港一般保险理赔成本降约四成</title>
+      <link>https://insuranceasia.com/insurance/news/bolttech-halves-insurance-launch-times-ai</link>
+      <guid isPermaLink="false">insuranceasia-20261204-bolttech-ai-launch-halved@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-04T05:30:00+08:00</pubDate>
+      <description><![CDATA[bolttech 与 AWS、贝恩合作扩大 agentic AI 应用：既有合作已令保险计划上线时间缩短逾半，功能开发由数周降至数日；用 AWS 的 Kiro 让非技术人员建原型，需求、规划与测试时间减约五成，车辆型号数据准备由 145 小时降至 15 小时、质检由 20 小时降至 9.5 小时。香港一般保险业务以 AWS Quick 自动化理赔、续保与核保，2026 年理赔处理成本降约 40%；家居险续保约七成个案自动处理，保留人工把关例外。<br/><br/><strong>为什么重要：</strong>少数给出「香港本地」量化结果的案例：理赔成本 -40%、续保 70% 自动化。对团队谈 AI，比「模型多强」更有说服力的是这种可核对数字；但要讲清：自动化的是流程搬运，核保判断仍在人手上。]]></description>
     </item>
     <item>
-      <title>永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅</title>
-      <link>https://www.sunlife.com.hk/zh-hant/client-support/information-security-message/</link>
-      <guid isPermaLink="false">sunlife-20261202-info-security-incident@hkmaoquanqingbao</guid>
+      <title>怡安设逾 600 人顾问业务 Aon Advisory　整合精算、资本与 AI 能力服务险企</title>
+      <link>https://insuranceasia.com/insurance/news/aon-launches-insurance-advisory-business-600-plus-employees</link>
+      <guid isPermaLink="false">insuranceasia-20261204-aon-advisory-launch@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-04T05:15:00+08:00</pubDate>
+      <description><![CDATA[怡安成立 Aon Advisory，整合原策略与科技团队及 Inpoint，逾 600 名员工，覆盖精算服务、资本与核保、理赔方案、分析建模、科技与 AI、人力转型，服务产险、寿险与健康福利三大板块；寿险侧重资本效率、资产负债表策略与风险转移，并以 PathWise 精算平台支援。怡安称将继续投资顾问能力。<br/><br/><strong>为什么重要：</strong>经纪巨头正把「卖保单」之外的精算与资本顾问做成独立生意，背后是 IFRS 17／RBC 下险企对资本效率的刚性需求。对做高客与家办的团队，这意味着与险企谈判时，对方背后可能多一层第三方资本顾问。]]></description>
+    </item>
+    <item>
+      <title>鼎睿再保险（Peak Re）联合创办人 Eckart Roth 逝世</title>
+      <link>https://insuranceasianews.com/peak-re-co-founder-eckart-roth-dies/</link>
+      <guid isPermaLink="false">ian-20261203-peak-re-ekart-roth-dies@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T19:27:00+08:00</pubDate>
+      <description><![CDATA[InsuranceAsia News 12 月 3 日报道，香港再保险公司鼎睿（Peak Re）联合创办人 Eckart Roth 逝世。他于 2022 年 9 月退休，结束 30 年再保险生涯；当年与 Franz-Josef Hahn 共同创办这家总部设于香港的再保公司，是香港本土再保平台的重要奠基者之一。<br/><br/><strong>为什么重要：</strong>人事消息不是业务信号，但 Peak Re 是香港本土培育的再保平台，创办人离世属行业记忆。谈香港再保生态时可作背景，不宜延伸解读公司策略或股东动向。]]></description>
+    </item>
+    <item>
+      <title>Insurtech Insights Asia：数据孤岛与监管差异卡住低空保险　eVTOL 与跨境无人机投保难</title>
+      <link>https://insuranceasianews.com/ready-for-takeoff-data-silos-regulatory-gaps-hinder-low-altitude-insurance/</link>
+      <guid isPermaLink="false">ian-20261203-low-altitude-insurance-data-silos@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T16:30:00+08:00</pubDate>
+      <description><![CDATA[InsuranceAsia News 12 月 3 日报道，Insurtech Insights Asia 2026 座谈指出，香港、澳门与大湾区其他城市之间数据分散、规则不一，令 eVTOL（电动垂直起降飞行器）与跨境无人机营运的承保复杂化；有与会保险公司提出不同应对做法。报道未披露具体产品结构或保费水平。<br/><br/><strong>为什么重要：</strong>低空经济是港府点名的新兴风险口子，但卡点不在承保意愿，而在数据与跨境监管。对做企业险的同事，这是「先别急着卖，先问数据从哪来」的典型场景。]]></description>
+    </item>
+    <item>
+      <title>惠誉：亚太保险 2027 年财务稳健　但监管趋严；中国与台湾寿险展望上调至中性</title>
+      <link>https://insuranceasia.com/insurance/news/asia-pacific-insurance-faces-tighter-regulations-in-2027-fitch</link>
+      <guid isPermaLink="false">insuranceasia-20261203-fitch-apac-2027-outlook@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T06:00:00+08:00</pubDate>
+      <description><![CDATA[惠誉预期 2027 年亚太多数保险市场在盈利稳健、资本充足与承保纪律支持下维持稳定，但投资市场波动与监管趋严是主要风险；监管变化涵盖资本要求、风险管理、销售行为与定价。惠誉把中国寿险与台湾寿险展望由「恶化」上调至「中性」，印尼由「中性」下调至「恶化」，指 2028 年底最低资本要求与 2027 年风险为本资本框架带来压力。<br/><br/><strong>为什么重要：</strong>评级机构的区域展望就是明年的监管天气预报。香港未被下调，但「销售行为与定价」被列入趋严范围，与本地的佣金改革、分红演示上限是同一方向——可作团队年度合规规划的引子。]]></description>
+    </item>
+    <item>
+      <title>日本寿险或可免为债券未实现亏损计提减值　新规最快 2027 年度提前采用</title>
+      <link>https://insuranceasia.com/insurance/news/japans-life-insurers-could-avoid-bond-impairment-charges</link>
+      <guid isPermaLink="false">insuranceasia-20261203-japan-life-bond-impairment@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T05:45:00+08:00</pubDate>
+      <description><![CDATA[彭博报道，日本注册会计师协会正考虑引入预期信用损失新规，最快 2030 年度生效、容许 2027 年度起提前采用；若发行人信用风险未恶化，寿险公司可不为因利率上升而跌价的日本国债等债券计提减值。现行规则下，公允价值较成本跌 50% 以上，或跌 30%–50% 且发行人信用转差，即可能触发减值。CreditSights 指主要关注点仍是保单退保与失效，而非高利率的经济影响。<br/><br/><strong>为什么重要：</strong>看着技术，实质是「利率上行如何不进利润表」。香港保险公司同样持大量债券，但用的是 IFRS 9／HKFRS 9，规则不同——谈「日本经验」时必须讲清准则差异，不能直接类比。]]></description>
+    </item>
+    <item>
+      <title>怡安：亚洲商险费率三季度跌 1%–10%　香港责任险与 D&amp;O 跌 11%–20%、日本逆势加价</title>
+      <link>https://insuranceasia.com/insurance/news/asias-commercial-insurance-prices-fall-10-aon</link>
+      <guid isPermaLink="false">insuranceasia-20261203-aon-asia-rates-q3@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T05:30:00+08:00</pubDate>
+      <description><![CDATA[怡安《2026 年三季度全球保险市场洞察》指亚洲商险费率跌 1%–10%，中国、香港、印度、韩国、新加坡均见降价，日本例外升 1%–10%。香港责任险与 D&O 跌幅达 11%–20%，财产险与汽车险跌 1%–10%，网络险维持竞争、承保条件有利。报告并指大型与特殊风险理赔因损失加大、风险互联而拖长结算时间， geopolitical 与供应链扰动令保额与营业中断期更难评估。<br/><br/><strong>为什么重要：</strong>软市场已从「听说」变成有区间的数字，香港 D&O 与责任险跌 11%–20% 是续保谈判的底稿。但同一份报告提醒理赔结算变慢——降费不等于条件变好，谈续保要把条款与理赔能力一起谈。]]></description>
+    </item>
+    <item>
+      <title>保险业联会：逾 10 间险企已推网约车保险　附加第三者保障保费约 1 万至 1.3 万元</title>
+      <link>https://insuranceasia.com/insurance/news/over-10-hong-kong-insurers-enter-ride-hailing-market</link>
+      <guid isPermaLink="false">insuranceasia-20261203-hk-ride-hailing-insurers@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T05:15:00+08:00</pubDate>
+      <description><![CDATA[保险业联会指，目前逾 10 间香港保险公司提供网约车保障，安排分两类：一张保单同时覆盖商用与私人用途，或在现有私家车保单加购附加保障；两种做法都让车辆在载客与自用之间保持受保。联会指竞争可令附加第三者保障保费低至约 1 万至 1.3 万港元，实际按车款车龄、驾驶者年龄与经验、索偿及交通违例纪录厘定。<br/><br/><strong>为什么重要：</strong>与 11 月 27 日「12 间险企」的报道相比，这次是联会口径「逾 10 间」，并首次清楚讲两类承保结构。前线最容易被问的是「点保、几钱」——结构可以讲，价钱只讲区间并说明按核保厘定，别报实数。]]></description>
+    </item>
+    <item>
+      <title>WTW：香港医疗险成本 2027 年料升 10.4%　亚太 12.6% 为全球最高</title>
+      <link>https://insuranceasia.com/insurance/in-focus/hong-kong-medical-insurance-costs-climb-104-2027</link>
+      <guid isPermaLink="false">insuranceasia-20261203-hk-medical-cost-104-2027@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03T05:00:00+08:00</pubDate>
+      <description><![CDATA[WTW《2027 全球医疗趋势调查》显示，香港团体医疗保费成本 2027 年预计升 10.4%（2026 年为 10%）；亚太区升 12.6%，为全球最高。WTW 香港健康与福利主管 Eric Lam 指劳动力成本、医疗服务需求、滥用与高额个案（癌症治疗）是主要驱动。59% 亚太受访险企预期未来三年医疗与药品成本续升，66% 感到雇主压价压力；新加坡与韩国以 15% 并列升幅最高。<br/><br/><strong>为什么重要：</strong>同源但口径不同：11 月 23 日库内那条是「净成本升 8.6%」，这条是「团体医疗保费成本升 10.4%」。两个数字都对，但不能混用——对客户讲团体医保趋势时说清是哪一个口径，否则一被追问就露底。]]></description>
+    </item>
+    <item>
+      <title>金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗</title>
+      <link>https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/</link>
+      <guid isPermaLink="false">hkma-20261202-joint-warning-data-breach-scams@hkmaoquanqingbao</guid>
       <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[香港永明金融 12 月 2 日在官网刊出「资讯安全事件」通告：11 月 30 日发现有人未经授权查阅其中一个系统，部分人寿及康健客户资料可能被查阅，强积金帐户及客户未受影响。公司称已即时控制、向「相关部门」通报并陆续联络受影响客户，服务如常。通告未公布受影响人数与资料种类，亦未点名通报对象。<br/><br/><strong>为什么重要：</strong>这是本轮外泄中第一家主动在官网挂通告、但把口径压到最低的保司——「可能被查阅」不写成「已确认外泄」，「相关部门」不点名。前线要分清：这是官方原话，可引用；受影响名单与人数监管方尚未公布，不可推测。]]></description>
-    </item>
-    <item>
-      <title>许正宇：公司迁册制度累计收到逾百宗申请　已处理过半、包括宏利与安盛</title>
-      <link>https://news.rthk.hk/rthk/ch/component/k2/1880018-20261202.htm</link>
-      <guid isPermaLink="false">rthk-20261202-redomiciliation-100-applications@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[财库局局长许正宇 12 月 2 日在保险业活动上表示，公司迁册制度累计收到逾百宗申请、已处理超过一半，当中包括宏利与安盛两家大型保险公司，其中一家把 AI 高层派驻香港。他并提到低空经济、太空经济等新兴风险领域，以及瑞士精炼厂来港带来的新承保与再保险需求。<br/><br/><strong>为什么重要：</strong>迁册不再是口号：宏利、安盛已把注册地搬到香港，这是「风险管理中心」最硬的落地证据，也是高客问「香港还稳不稳」时可以用的事实。但要守住边界——迁册谈的是注册地与监管归属，不等于保单保障更强。]]></description>
-    </item>
-    <item>
-      <title>Markel 推海事战争破例 AI 代理：自动备料、核保人仍拍板　战争险比价转向比答复速度</title>
-      <link>https://www.insurancebusinessmag.com/asia/news/marine/markel-launches-ai-agent-to-speed-marine-war-breach-decisions-599541.aspx</link>
-      <guid isPermaLink="false">ibm-20261202-markel-ai-marine-war-breach-agent@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[Markel 国际推出 Marine War Breach Agent：自动抽取船舶与航次资料、识别相关条款、备齐合规查核材料，再由专业核保人判断，用于缩短船只进入高风险水域前的破例审批时间。工具出自其 3 月成立的 AI 赋能中心，设计上保留人在回路；文中引 BCG 指约八成全球贸易货量走海运、五条受扰航道承载约三分之一海运贸易。<br/><br/><strong>为什么重要：</strong>AI 落地最容易被验证的位置，不是对客话术，而是「资料搬运＋条款比对」这类中后台流程。对做货运险、战争险的经纪，客户比价之外开始比「多久给答复」——这是可量化的服务差异，也是香港、新加坡区域枢纽正在发生的竞争点。]]></description>
-    </item>
-    <item>
-      <title>金管局、证监会、保监局、积金局联合发稿：资料外泄后严防精准诈骗　六项自保提醒</title>
-      <link>https://www.ia.org.hk/en/infocenter/press_releases/20261202.html</link>
-      <guid isPermaLink="false">ia-20261202-four-regulators-scam-warning@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[四家金融监管机构 12 月 2 日联合发稿，指近期全球网络事故已令香港多行业机构资料外泄，并预期持续。骗徒会用窃得的个人及财务资料冒认服务商或金融机构，诱导披露资料、付款、投资或申请服务。四局提醒：不同应用勿共用密码、尽可能启用双因素认证、只经官方核实渠道回应；接获外泄通知应尽速改密码或停用服务；可疑交易即向机构及警方举报，并可用私隐公署防骗热线。稿件同时要求受监管机构维持多层网安控制、公平待客并加快通报。<br/><br/><strong>为什么重要：</strong>这是四家监管机构罕见的联合署名稿件，意味着这轮外泄已从「个别公司事故」升级为跨行业金融稳定议题。对前线最实际的用处：客户把「自称保险公司打来、能说出身份证号」当可信凭证，而稿件明确写了「对方能提供个人资料，不构成免核实理由」——这句话可以直接拿去做客户沟通的锚。]]></description>
-    </item>
-    <item>
-      <title>张云正：至少 7 家保险公司资料外泄　要求全行自查、两三日內出初步结果</title>
-      <link>https://news.rthk.hk/rthk/ch/component/k2/1880033-20261202.htm</link>
-      <guid isPermaLink="false">rthk-20261202-ia-seven-insurers-breach@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[保监局行政总监张云正 12 月 2 日出席保险业活动后表示，自 11 月中起全球出现手法新颖且高度集中的网络攻击，本港至少 7 家保险公司出现个人资料外泄，初步以较大规模机构为主，暂未见中介机构受影响。当局已要求全行业审视系统是否曾被入侵，预计两三日后有初步结果。他指不少个案或涉第三方服务提供者（如与医院等伙伴的系统接口），并称将研究加快改善计划时限、要求业界参与情报分享，日后或要求恒常网络防御检视。<br/><br/><strong>为什么重要：</strong>「至少 7 家」是本轮事件第一次由监管方给出的量化口径，此前都是逐家公布。「暂未见中介受影响」这句也要注意：它说的是目前，不是结论——而中介手上往往有比保险公司更全的客户背景资料（收入、家庭、健康问卷），一旦被盯上，损失面比保单数据更大。]]></description>
-    </item>
-    <item>
-      <title>许正宇：合资格基建投资优惠资本待遇月底生效　ILS 资助延至 2028、正研 PCC 架构</title>
-      <link>https://finance.jrj.com.cn/2026/12/02112859354509.shtml</link>
-      <guid isPermaLink="false">jrj-20261202-hui-infrastructure-capital-ils@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[财库局局长许正宇 12 月 2 日在保险科技论坛致辞，指「合资格基建投资优惠资本待遇」将于 12 月 31 日生效，把保险业长线资金与基建所需耐心资本对接，可支持北部都会区等项目。他称巨灾债券与附属再保险公司能扩大承保能力，政府已把保险相连证券资助先导计划延长至 2028 年，并正研究引入保护单元公司（PCC）架构。面对地缘政治、气候变化与人口老化，他希望把国际联系转为企业与专业人才的实际机遇。<br/><br/><strong>为什么重要：</strong>资本待遇 12 月 31 日生效，是今年底唯一一条会实际改变险企资产配置的监管变量：基建项目在 RBC 下拿到优惠，险企就有动机加配北都等项目，久期匹配的长期产品定价也会跟着动。ILS 资助延到 2028、研 PCC，则说明香港想抢的是「风险证券化」这条链条，而不只是保费。]]></description>
-    </item>
-    <item>
-      <title>怡安第三季报告：亚洲商险价格跌 1–10%　香港责任险与 D&amp;O 跌 11–20%</title>
-      <link>https://insuranceasia.com/insurance/news/asia-insurance-prices-fall-10-in-q3-aon</link>
-      <guid isPermaLink="false">insuranceasia-20261202-aon-q3-pricing@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[怡安《2026 年第三季全球保险市场洞察》指，亚洲商险价格按年跌 1% 至 10%，中国、香港、印度、韩国、新加坡均在区间内，日本逆势升 1% 至 10%。香港的责任险与 D&O 跌幅达 11% 至 20%，财产险跌 1% 至 10%，网络险偏软。印度财产险跌逾 31%，因新进入者与再保容量增加。怡安提醒价格下跌不等于风险下降，建议企业趁软市改善保障范围与条款，而非只压保费。<br/><br/><strong>为什么重要：</strong>这条不是新闻，是给商业险客户的定价事实：香港责任险与 D&O 已连跌到 11–20% 区间，说明承保能力过剩、竞争进入条款战。对做企业客户的 IFA，软市是「加保额、补缺口」的窗口，而不是「等更便宜」的理由——怡安自己都写了这句。]]></description>
-    </item>
-    <item>
-      <title>苏黎世报告：AI 风险的相关性比集中度更难看见　可保性成为管理能力的试纸</title>
-      <link>https://insuranceasia.com/insurance/news/ai-correlation-risks-threaten-insurability-zurich-report</link>
-      <guid isPermaLink="false">insuranceasia-20261202-zurich-ai-correlation@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-02</pubDate>
-      <description><![CDATA[苏黎世保险集团发布《AI 韧性挑战》报告，基于 7 至 9 月对 50 位专家的访谈（36 位集团高管、14 位外部专家）。报告指即使企业没有共用同一 AI 供应商，不同系统仍可能因共用数据、假设、架构或决策逻辑而同时失效，这类关联往往要等到理赔、投诉、监管行动或多地诉讼才浮现。报告按风险理解程度与扩散范围分四区，并将「可保性」作为判断 AI 风险是否可控的实用测试：可量测、损失有界、责任清晰、可分散者才易承保。<br/><br/><strong>为什么重要：</strong>市场谈 AI 风险多停在「供应商集中度」，这份报告把问题推进一层：不同技术之间的隐性相关。对承保与销售的含义是一样的——客户无法证明「损失有界、责任清晰」，AI 相关风险就很难进保单；这给企业客户一个比合规更硬的行动理由。]]></description>
-    </item>
-    <item>
-      <title>保监局 2025 年度统计：毛保费 8,273 亿升 30.2%　新造长期保费 3,309 亿升 50.6%</title>
-      <link>https://www.ia.org.hk/tc/infocenter/press_releases/20261120.html</link>
-      <guid isPermaLink="false">ia-2025-annual-statistics-20261120@hkmaoquanqingbao</guid>
-      <pubDate>2026-11-20</pubDate>
-      <description><![CDATA[保监局 11 月 20 日按获授权保险公司提交的监管申报表公布 2025 年年度统计：全年毛保费 8,273 亿港元，按年升 30.2%（2024 年为 6,352 亿）；长期业务新造保费 3,309 亿、升 50.6%。一般业务毛保费 1,085 亿、升 8%，承保利润 114 亿、升 39.7%。截至 2025 年底长期业务总资产 5.398 万亿、净资产 7,443 亿；截至 2026 年 6 月底市场有 163 家获授权保险人、810 家持牌保险经纪公司。此为经审计申报口径的定案数字。<br/><br/><strong>为什么重要：</strong>年结数字是全年对客沟通的底稿。8,273 亿、升 30.2% 讲的是市场景气，但真正与前线有关的是结构：新造保费升一半，增量仍集中在长期储蓄与保障，说明客户对「长期现金流安排」的需求没退，只是买得更挑、比得更细。用官方定案数字，能避免在客户面前被质疑数据来源；同时值得提醒：高增长年份，监管对销售质量、保费融资杠杆与转介安排的审视通常同步收紧。]]></description>
-    </item>
-    <item>
-      <title>金融监管总局：三季度末保险业总资产 44.6 万亿升 8%　综合偿付能力 177.8%</title>
-      <link>https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1279786&amp;itemId=915</link>
-      <guid isPermaLink="false">nfra-q3-2026-banking-insurance-indicators-20261120@hkmaoquanqingbao</guid>
-      <pubDate>2026-11-20T17:00:00+08:00</pubDate>
-      <description><![CDATA[国家金融监督管理总局发布 2026 年三季度银行业保险业主要监管指标：三季度末保险公司和保险资管公司总资产 44.6 万亿元，较年初增长 8%（财险 3.4 万亿 +8.3%，人身险 39.4 万亿 +8.2%，再保险 8,919 亿 +4%，保险资管 1,504 亿 +3.3%）。前三季度原保费收入 5.3 万亿元同比 +0.9%，赔付 1.9 万亿 +3.9%，新增保单 1,010 亿件 +19.3%。保险业平均综合偿付能力充足率 177.8%、核心 131.5%（财险 239.9%/206.7%，人身险 167.2%/118.1%，再保险 212.1%/186.4%），均高于监管标准。<br/><br/><strong>为什么重要：</strong>内地保险业「资产在扩、保费几乎原地踏步、保单件数大增」的组合，说明竞争已从规模保费转向件均下沉与渠道密度。对港险团队：跨境客户家庭的「内地保单底仓」仍在扩张，但增速放缓；谈港险差异化时，应对照内地偿付能力与产品结构变化，而不是只比演示利率。]]></description>
-    </item>
-    <item>
-      <title>保监局通函（INS/TEC/10/48）要求险企与中介强化网络韧性　对照 GL20 逐项核控</title>
-      <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/cir_dd_20.11.2026.pdf</link>
-      <guid isPermaLink="false">ia-cyber-resilience-circular-20261120@hkmaoquanqingbao</guid>
-      <pubDate>2026-11-20T17:30:00+08:00</pubDate>
-      <description><![CDATA[11 月 20 日通函致所有获授权保险公司 CEO、持牌经纪公司与代理机构负责人。起因是近期两类事件：个人资料被未授权存取并外泄的攻击，以及影响广泛使用系统的全球技术中断，说明业务可能同时受恶意攻击与共享服务、集团安排等依赖链条中断影响。机构须对照相关指引与通函审视内控六项：网络管控是否匹配当前威胁与第三方使用、关键业务服务及端到端依赖是否最新、事故响应与复原是否可执行、对客户与持份者沟通是否及时准确、备份与复原是否与营运需要相称、事故演练与渗透测试是否定期。适用机构应善用网络情报共享平台（CISP）监测预警。<br/><br/><strong>为什么重要：</strong>这份通函不是新规，是把既有要求（GL20 与历次网络通函）在两次真实事故后重新压实一遍。真正落地的是三件事：备份与复原要能证明、演练与渗透测试要有记录、第三方与集团依赖要画得出来。它和 11 月 19 日 OneDegree 被入侵、11 月 20 日苏黎世香港平台 38,453 人资料外泄是同一周的事。]]></description>
-    </item>
-    <item>
-      <title>保监局通函点名保费融资「不当宣传与选择性披露」　要求险企加强内控</title>
-      <link>https://stheadline.com/zh-hans/investment/3606413/</link>
-      <guid isPermaLink="false">ia-premium-financing-circular-20261120@hkmaoquanqingbao</guid>
-      <pubDate>2026-11-20T17:00:00+08:00</pubDate>
-      <description><![CDATA[保监局 11 月 20 日向业界发通函，检视发现部分销售材料暗示「只需支付 10% 保费即可实现 9 倍保单杠杆」，属不当宣传与选择性披露；查察另见评估客户负担能力时未充分计入房屋按揭等既有债务、部分个案借贷成本已可能高于保单预期回报而公司未跟进。保费融资占 2026 上半年新造约 36%，第三次联合查察 12 月底完成。<br/><br/><strong>为什么重要：</strong>通函点的是销售材料的表述方式，不是产品本身。杠杆倍数与「付一成」这类话术一旦被认定不当宣传，签过字的建议书、朋友圈图文都在举证范围内；同时客户负担能力评估要把房贷一起算，等于抬高入场门槛。]]></description>
+      <description><![CDATA[四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。<br/><br/><strong>为什么重要：</strong>这是本轮外泄事件中规格最高的官方口径（四局联合），也是唯一可以直接拿给客户看的文本。要点：风险已从「资料外泄」转向「用外泄资料做二次诈骗」，且监管明讲金融机构要「公平待客、及时协助」——客户若在自家保司出事，这条可作沟通依据。]]></description>
     </item>
     <item>
       <title>2025 年保险业总收益破万亿　达 10,054 亿元、按年升 38%　六大行业之首</title>
@@ -120,11 +99,18 @@
       <description><![CDATA[《对外投资管理办法》（发改委 2026 年第 49 号令，共 76 条六章）2026 年 12 月 1 日起施行，2017 年 11 号令同时废止，配套格式文本（2026 年版）同日生效。与旧规相比：投资者范围明确写入境内企业、其他组织与「居民个人」；境外再投资报告取消 3 亿美元金额门槛、提前期改为 10 个工作日；备案环节可参照核准程序征求意见或委托评估；年度报告截止日由 3 月 31 日延至 6 月 30 日；「数据」纳入中方投资额资产类型。<br/><br/><strong>为什么重要：</strong>过去讲「内地客买港险」的合规边界，主要谈外汇与税务；从今天起多了一条：居民个人已被写进对外投资的投资者定义，凡是用境外公司、信托或 SPV 持有保单的架构，形式上已落入申报视野。律所口径普遍认为「个人自持保单原则上不属对外投资」，但架构持有需个案确认——这条边界以前是模糊的，现在是白纸黑字。]]></description>
     </item>
     <item>
-      <title>政务司司长主持 AI 风险治理协调工作组首次会议　七项行动含「AI 代理管理指引」</title>
-      <link>https://www.info.gov.hk/gia/general/202611/20/P2026112000407.htm</link>
-      <guid isPermaLink="false">govhk-ai-risk-governance-wg-20261120@hkmaoquanqingbao</guid>
-      <pubDate>2026-11-20T13:13:00+08:00</pubDate>
-      <description><![CDATA[政务司司长陈国基 11 月 20 日主持「AI 风险治理协调工作组」首次会议，统筹落实《施政报告》的 AI 风险治理策略，检视七项行动的工作计划：打击以 AI 犯罪、保护未成年用户、评估 AI 伦理风险、推动各行业安全有序应用、检视 AI 产品事故法律责任、引入 AI 代理管理指引、研究 AI 对就业的影响。<br/><br/><strong>为什么重要：</strong>香港把 AI 治理从「各部门各自出指引」升格为跨局协调。其中「AI 代理管理指引」与「AI 产品事故法律责任」两条，直接关系到前线用 AI 工具做销售、核保、客服时责任落在谁头上。对做团队赋能的人是明确信号：工具可以先上，但权限边界、操作留痕与责任归属要同时备好。]]></description>
+      <title>金管局、证监会、保监局、积金局联合发稿：资料外泄后严防精准诈骗　六项自保提醒</title>
+      <link>https://www.ia.org.hk/en/infocenter/press_releases/20261202.html</link>
+      <guid isPermaLink="false">ia-20261202-four-regulators-scam-warning@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-02</pubDate>
+      <description><![CDATA[四家金融监管机构 12 月 2 日联合发稿，指近期全球网络事故已令香港多行业机构资料外泄，并预期持续。骗徒会用窃得的个人及财务资料冒认服务商或金融机构，诱导披露资料、付款、投资或申请服务。四局提醒：不同应用勿共用密码、尽可能启用双因素认证、只经官方核实渠道回应；接获外泄通知应尽速改密码或停用服务；可疑交易即向机构及警方举报，并可用私隐公署防骗热线。稿件同时要求受监管机构维持多层网安控制、公平待客并加快通报。<br/><br/><strong>为什么重要：</strong>这是四家监管机构罕见的联合署名稿件，意味着这轮外泄已从「个别公司事故」升级为跨行业金融稳定议题。对前线最实际的用处：客户把「自称保险公司打来、能说出身份证号」当可信凭证，而稿件明确写了「对方能提供个人资料，不构成免核实理由」——这句话可以直接拿去做客户沟通的锚。]]></description>
+    </item>
+    <item>
+      <title>积金局：未注册为强积金附属中介人推销罪成　罚款 6,000 元</title>
+      <link>https://insuraim.com/zh-HK/news/13052</link>
+      <guid isPermaLink="false">mpfa-20261203-unregistered-mpf-intermediary-conviction@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-03</pubDate>
+      <description><![CDATA[观塘裁判法院 12 月 3 日裁定，朱江玮在未注册为强积金附属中介人的情况下，显示自己进行强积金受规管活动，罪名成立，罚款 6,000 元。积金局欢迎裁决并强调：任何人须先注册为强积金中介人，才可邀请或诱使他人作出强积金决定，或就该等决定提供意见；对违法行为零容忍，会在适当情况提出刑事检控，公众可查阅中介人纪录册核实资格。<br/><br/><strong>为什么重要：</strong>罚款只有 6,000 元，但性质是刑事定罪——这比罚款额重要得多。对同时接触强积金与保险的前线，这是最干净的红线案例：未挂靠主事中介人、未注册就讲强积金或代人决定，属刑事罪行，不是「违规」而是「犯法」。]]></description>
     </item>
     <item>
       <title>許正宇布魯塞爾收官：家辦優惠税制修訂待通過　首十個月逾 75 間家辦落戶</title>
@@ -146,6 +132,20 @@
       <guid isPermaLink="false">icac-mpf-intermediary-jailed-40-months-20261126@hkmaoquanqingbao</guid>
       <pubDate>2026-11-26</pubDate>
       <description><![CDATA[廉政公署 11 月 26 日公布：37 岁强积金中介人、富卫人寿（百慕达）时任保险代理黄锦辉，串同三名客户以虚假法定声明及证明文件，讹称移居中国内地并永久离开香港，向永明信托申请提早提取强积金共约 460 万港元，在区域法院被判囚 40 个月；三名客户判囚 12 至 16 个月、缓刑两年。法官指案件涉庞大公众利益、严重损害强积金制度，被告为金钱利益犯案、违反诚信并主导整个计划，须即时监禁。廉署已申请充公其犯罪得益，积金局、富卫及永明信托在调查中提供协助。<br/><br/><strong>为什么重要：</strong>这是保险代理兼强积金中介双重身份下的典型红线案例：客户有资金需求时，「帮你搞个移居证明」是最容易被当作服务的越界动作，而代价是刑责。判决把「文件真伪」与「制度公信力」直接连起来，比任何内部合规手册都有说服力。]]></description>
+    </item>
+    <item>
+      <title>港府公布 18 项强化网络安全措施　拟修例引入强制外泄通报与行政罚款</title>
+      <link>https://news.gov.hk/chi/2026/11/20261130/20261130_123735_684.html</link>
+      <guid isPermaLink="false">govhk-20261130-18-cyber-measures@hkmaoquanqingbao</guid>
+      <pubDate>2026-11-30</pubDate>
+      <description><![CDATA[政府 11 月 30 日公布 18 项措施，分四大范畴：强化防御（12 月起为政府部门高风险系统做 AI 保安扫描，并为中小企及非政府机构高风险系统提供一次性免费扫描；明年上半年推网络安全认证与威胁情报共享）、加强个人资料收集与保留要求、强化事故后处理、公众教育。其中四项需修例：订定资料保留时限政策、直接规管资料处理者、引入限时强制外泄通报、对违规者施加行政罚款，12 月 21 日先在立法会政制事务委员会咨询。<br/><br/><strong>为什么重要：</strong>这是本轮外泄的政策总回应，也是外泄通报制度六年来第一次真正被推到立法日程。对 IFA 的实义：现在仍属自愿通报，客户资料出事没有法定时限；但修例方向一旦落地，「延迟通报」会从公关问题变成法律责任。别把咨询稿当已经生效的法律，也别当它不会发生。]]></description>
+    </item>
+    <item>
+      <title>永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅</title>
+      <link>https://www.sunlife.com.hk/zh-hant/client-support/information-security-message/</link>
+      <guid isPermaLink="false">sunlife-20261202-info-security-incident@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-02</pubDate>
+      <description><![CDATA[香港永明金融 12 月 2 日在官网刊出「资讯安全事件」通告：11 月 30 日发现有人未经授权查阅其中一个系统，部分人寿及康健客户资料可能被查阅，强积金帐户及客户未受影响。公司称已即时控制、向「相关部门」通报并陆续联络受影响客户，服务如常。通告未公布受影响人数与资料种类，亦未点名通报对象。<br/><br/><strong>为什么重要：</strong>这是本轮外泄中第一家主动在官网挂通告、但把口径压到最低的保司——「可能被查阅」不写成「已确认外泄」，「相关部门」不点名。前线要分清：这是官方原话，可引用；受影响名单与人数监管方尚未公布，不可推测。]]></description>
     </item>
   </channel>
 </rss>

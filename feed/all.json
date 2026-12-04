@@ -1,9 +1,191 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-02T13:12:48Z",
-  "itemCount": 1860,
+  "generatedAt": "2026-12-04T13:13:48Z",
+  "itemCount": 1873,
   "items": [
+    {
+      "id": "hkma-20261202-joint-warning-data-breach-scams",
+      "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
+      "sourceTier": "official",
+      "themes": [
+        "cyber",
+        "fraud",
+        "regulation"
+      ],
+      "publishedAt": "2026-12-02",
+      "score": 90,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261202-joint-warning-data-breach-scams",
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/"
+    },
+    {
+      "id": "mpfa-20261203-unregistered-mpf-intermediary-conviction",
+      "title": "积金局：未注册为强积金附属中介人推销罪成　罚款 6,000 元",
+      "sourceTier": "official",
+      "themes": [
+        "mpf",
+        "enforcement",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-03",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=mpfa-20261203-unregistered-mpf-intermediary-conviction",
+      "originalUrl": "https://insuraim.com/zh-HK/news/13052"
+    },
+    {
+      "id": "ian-20261202-ia-ceo-cyber-wake-up-call",
+      "title": "保监 CEO 张云正：连串网络攻击是业界与监管的「警钟」　业界须协作提升韧性",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "regulator",
+        "resilience"
+      ],
+      "publishedAt": "2026-12-02T18:46:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261202-ia-ceo-cyber-wake-up-call",
+      "originalUrl": "https://insuranceasianews.com/cyber-attacks-a-wake-up-call-for-industry-regulator-ia-ceo-clement-cheung/"
+    },
+    {
+      "id": "insuranceasia-20261203-hk-medical-cost-104-2027",
+      "title": "WTW：香港医疗险成本 2027 年料升 10.4%　亚太 12.6% 为全球最高",
+      "sourceTier": "pro",
+      "themes": [
+        "medical-inflation",
+        "group-benefits",
+        "pricing"
+      ],
+      "publishedAt": "2026-12-03T05:00:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-hk-medical-cost-104-2027",
+      "originalUrl": "https://insuranceasia.com/insurance/in-focus/hong-kong-medical-insurance-costs-climb-104-2027"
+    },
+    {
+      "id": "insuranceasia-20261203-hk-ride-hailing-insurers",
+      "title": "保险业联会：逾 10 间险企已推网约车保险　附加第三者保障保费约 1 万至 1.3 万元",
+      "sourceTier": "pro",
+      "themes": [
+        "motor",
+        "ride-hailing",
+        "hkfi"
+      ],
+      "publishedAt": "2026-12-03T05:15:00+08:00",
+      "score": 75,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-hk-ride-hailing-insurers",
+      "originalUrl": "https://insuranceasia.com/insurance/news/over-10-hong-kong-insurers-enter-ride-hailing-market"
+    },
+    {
+      "id": "insuranceasia-20261203-aon-asia-rates-q3",
+      "title": "怡安：亚洲商险费率三季度跌 1%–10%　香港责任险与 D&O 跌 11%–20%、日本逆势加价",
+      "sourceTier": "pro",
+      "themes": [
+        "pricing",
+        "soft-market",
+        "commercial"
+      ],
+      "publishedAt": "2026-12-03T05:30:00+08:00",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-aon-asia-rates-q3",
+      "originalUrl": "https://insuranceasia.com/insurance/news/asias-commercial-insurance-prices-fall-10-aon"
+    },
+    {
+      "id": "insuranceasia-20261203-fitch-apac-2027-outlook",
+      "title": "惠誉：亚太保险 2027 年财务稳健　但监管趋严；中国与台湾寿险展望上调至中性",
+      "sourceTier": "pro",
+      "themes": [
+        "rating",
+        "capital",
+        "regulation"
+      ],
+      "publishedAt": "2026-12-03T06:00:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-fitch-apac-2027-outlook",
+      "originalUrl": "https://insuranceasia.com/insurance/news/asia-pacific-insurance-faces-tighter-regulations-in-2027-fitch"
+    },
+    {
+      "id": "insuranceasia-20261204-bolttech-ai-launch-halved",
+      "title": "bolttech 联手 AWS 与贝恩：AI 令产品上线时间减半　香港一般保险理赔成本降约四成",
+      "sourceTier": "pro",
+      "themes": [
+        "ai",
+        "claims-automation",
+        "insurtech"
+      ],
+      "publishedAt": "2026-12-04T05:30:00+08:00",
+      "score": 73,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261204-bolttech-ai-launch-halved",
+      "originalUrl": "https://insuranceasia.com/insurance/news/bolttech-halves-insurance-launch-times-ai"
+    },
+    {
+      "id": "insuranceasia-20261204-asian-insurtech-funding-q3",
+      "title": "CB Insights：亚洲保险科技三季度仅融资 4,200 万美元、12 宗　全球环比跌 44%",
+      "sourceTier": "pro",
+      "themes": [
+        "funding",
+        "insurtech",
+        "capital"
+      ],
+      "publishedAt": "2026-12-04T06:00:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261204-asian-insurtech-funding-q3",
+      "originalUrl": "https://insuranceasia.com/insurance/news/asian-insurtechs-raise-42m-global-funding-sinks-in-q3-2026"
+    },
+    {
+      "id": "insuranceasia-20261203-japan-life-bond-impairment",
+      "title": "日本寿险或可免为债券未实现亏损计提减值　新规最快 2027 年度提前采用",
+      "sourceTier": "pro",
+      "themes": [
+        "accounting",
+        "interest-rate",
+        "life"
+      ],
+      "publishedAt": "2026-12-03T05:45:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-japan-life-bond-impairment",
+      "originalUrl": "https://insuranceasia.com/insurance/news/japans-life-insurers-could-avoid-bond-impairment-charges"
+    },
+    {
+      "id": "ian-20261203-peak-re-ekart-roth-dies",
+      "title": "鼎睿再保险（Peak Re）联合创办人 Eckart Roth 逝世",
+      "sourceTier": "pro",
+      "themes": [
+        "people",
+        "reinsurance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-03T19:27:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261203-peak-re-ekart-roth-dies",
+      "originalUrl": "https://insuranceasianews.com/peak-re-co-founder-eckart-roth-dies/"
+    },
+    {
+      "id": "ian-20261203-low-altitude-insurance-data-silos",
+      "title": "Insurtech Insights Asia：数据孤岛与监管差异卡住低空保险　eVTOL 与跨境无人机投保难",
+      "sourceTier": "pro",
+      "themes": [
+        "low-altitude",
+        "cross-border",
+        "gba"
+      ],
+      "publishedAt": "2026-12-03T16:30:00+08:00",
+      "score": 71,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261203-low-altitude-insurance-data-silos",
+      "originalUrl": "https://insuranceasianews.com/ready-for-takeoff-data-silos-regulatory-gaps-hinder-low-altitude-insurance/"
+    },
+    {
+      "id": "insuranceasia-20261204-aon-advisory-launch",
+      "title": "怡安设逾 600 人顾问业务 Aon Advisory　整合精算、资本与 AI 能力服务险企",
+      "sourceTier": "pro",
+      "themes": [
+        "advisory",
+        "capital",
+        "consulting"
+      ],
+      "publishedAt": "2026-12-04T05:15:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261204-aon-advisory-launch",
+      "originalUrl": "https://insuranceasia.com/insurance/news/aon-launches-insurance-advisory-business-600-plus-employees"
+    },
     {
       "id": "sunlife-20261202-info-security-incident",
       "title": "永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅",

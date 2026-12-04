@@ -630,14 +630,14 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1860 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1860 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1873 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1873 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1860,
+    "totalItems": 1873,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 382,
+        "count": 384,
         "label": "监管一手"
       },
       {
@@ -652,12 +652,12 @@
       },
       {
         "tier": "media",
-        "count": 713,
+        "count": 714,
         "label": "媒体报道"
       },
       {
         "tier": "pro",
-        "count": 526,
+        "count": 536,
         "label": "专业解读"
       },
       {
@@ -741,8 +741,13 @@
       },
       {
         "theme": "reinsurance",
-        "count": 161,
+        "count": 162,
         "label": "再保险"
+      },
+      {
+        "theme": "compliance",
+        "count": 124,
+        "label": "合规"
       },
       {
         "theme": "product",
@@ -750,13 +755,8 @@
         "label": "产品"
       },
       {
-        "theme": "compliance",
-        "count": 123,
-        "label": "合规"
-      },
-      {
         "theme": "cross-border",
-        "count": 114,
+        "count": 115,
         "label": "跨境"
       },
       {
@@ -771,18 +771,18 @@
       },
       {
         "theme": "ai",
-        "count": 106,
+        "count": 107,
         "label": "人工智能"
       },
       {
         "theme": "capital",
-        "count": 100,
+        "count": 103,
         "label": "capital"
       }
     ],
     "dateRange": {
-      "sc": "2013-03-05 ~ 2026-12-02",
-      "tc": "2013-03-05 ~ 2026-12-02"
+      "sc": "2013-03-05 ~ 2026-12-04",
+      "tc": "2013-03-05 ~ 2026-12-04"
     }
   },
   "marketData": {
