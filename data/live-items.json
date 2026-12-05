@@ -1,7 +1,7 @@
 {
   "meta": {
     "product": "猫圈儿港险情报站",
-    "generatedAt": "2026-12-04T21:13:37+08:00",
+    "generatedAt": "2026-12-05T18:05:01+08:00",
     "itemCount": 1873,
     "windowNote": {
       "sc": "本库1873条。",
@@ -1529,7 +1529,7 @@
     {
       "id": "govhk-20261202-tax-incentive-bill-gazette",
       "clusterCount": 1,
-      "score": 78,
+      "score": 85,
       "verifyStatus": "verified",
       "sourceTier": "official",
       "sourceKey": "govhk",

@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-04T13:13:48Z",
+  "generatedAt": "2026-12-05T10:05:05Z",
   "itemCount": 20,
   "items": [
     {
@@ -480,38 +480,6 @@
       }
     },
     {
-      "id": "govhk-brussels-family-office-20261121",
-      "title": "許正宇布魯塞爾收官：家辦優惠税制修訂待通過　首十個月逾 75 間家辦落戶",
-      "summary": "財經事務及庫務局局長許正宇 11 月 20 日（布魯塞爾時間）結束訪歐，並在當地宴請家族辦公室代表推介香港。他指投資推廣署協助下，2026 年首十個月已有逾 75 間家辦在港設立或擴展，另有約 160 間正準備或已決定落戶；政府正修訂基金、單一家族辦公室及附帶權益的優惠税制，條例通過後自 2025/26 課税年度起生效。",
-      "why": "「160 間正在籌備」是真实在谈的管道，不是宣传口径——意味着未来一年家办相关的保单结构、信托与税务对接需求仍有增量。许正宇同场提到离岸人民币债券已占香港上市债券发行额 38%、超过美元债的 31%，这对讲分散配置的高客是一条现成的数据。",
-      "sourceLabel": "香港特区政府新闻公报",
-      "sourceTier": "official",
-      "tags": [
-        "家族办公室",
-        "优惠税制",
-        "许正宇",
-        "离岸人民币",
-        "香港"
-      ],
-      "themes": [
-        "family-office",
-        "tax-incentive",
-        "capital-connect"
-      ],
-      "publishedAt": "2026-11-21T12:00:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202611/21/P2026112000289.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-brussels-family-office-20261121",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 3,
-        "cross": 3
-      }
-    },
-    {
       "id": "mpfa-mpf-quarterly-statistics-2026q3-20261123",
       "title": "积金局：强积金总资产 1.68 万亿　十年增 157%，DIS 账户 379 万个",
       "summary": "积金局 11 月 23 日发表 2026 年 9 月号《强积金计划统计摘要》：截至 9 月底总资产约 1.68 万亿港元，较十年前增 157%；自 2000 年制度实施以来，占资产 81% 的股票基金与混合资产基金平均年率化净回报分别为 5.1% 与 4.7%，同期年率化通胀 1.8%。预设投资策略（DIS）账户 379 万个，占逾 1,100 万个账户超过三分一，涉及资产 1,926 亿、占总值逾 11%；可扣税自愿性供款账户 10.7 万个、按年升 20%，累计供款 166 亿。第三季以永久离港为由提早提取 6,300 宗、涉 15.34 亿。",
@@ -636,6 +604,38 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "govhk-digital-platform-workers-bill-20261127",
+      "title": "《数码平台工作者补偿条例草案》刊宪　营运商须购强制工伤补偿保险、12 月 9 日立法会首读",
+      "summary": "政府 11 月 27 日刊宪《数码平台工作者补偿条例草案》，首次为餐饮及货品送递的平台工作者设工伤补偿：营运商须购买强制工伤补偿保险、通报意外并备存纪录；病假钱按受伤前 90 日工时三级、最长 12 个月。草案 12 月 9 日提交立法会首读及二读，通过后分阶段实施。",
+      "why": "这是香港第一次把「平台经济」写进法定工伤补偿，而且补偿责任落在营运商、必须靠保险承担——等于新开了一条强制保险的需求线。对做企业/团体险的同事，外送平台、物流承包商会陆续要问「这份保险怎么买」；对个人代理，客户问「外卖员有没有保障」时，答案要准确。",
+      "sourceLabel": "香港特区政府新闻公报（劳工处）",
+      "sourceTier": "official",
+      "tags": [
+        "数码平台工作者",
+        "工伤补偿",
+        "强制保险",
+        "外卖员",
+        "立法会"
+      ],
+      "themes": [
+        "reg",
+        "hong-kong",
+        "product"
+      ],
+      "publishedAt": "2026-11-27T09:00:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-digital-platform-workers-bill-20261127",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 3
       }
     }
   ]
