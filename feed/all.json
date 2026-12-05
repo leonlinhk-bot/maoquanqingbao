@@ -1,8 +1,8 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-05T10:11:41Z",
-  "itemCount": 1876,
+  "generatedAt": "2026-12-05T11:01:25Z",
+  "itemCount": 1878,
   "items": [
     {
       "id": "ibm-20261205-korea-fss-product-lifecycle-thirdparty",
@@ -31,6 +31,20 @@
       "score": 65,
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-gen4-indemnity-outofpocket-study",
       "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/korean-4thgen-health-plans-cut-spending-study-finds-599981.aspx"
+    },
+    {
+      "id": "amg-medical-concierge-20261203",
+      "title": "安柏联手港安医疗与荟医 DrConnect：把「医疗礼宾」装进 IFA 服务生态圈",
+      "sourceTier": "broker",
+      "themes": [
+        "health",
+        "channel",
+        "firm"
+      ],
+      "publishedAt": "2026-12-04T16:15:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=amg-medical-concierge-20261203",
+      "originalUrl": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60418172/%E5%AE%89%E6%9F%8F%E7%92%B0%E7%90%83%E5%B0%88%E6%A5%AD%E6%9C%8D%E5%8B%99%E5%86%8D%E5%8D%87%E7%B4%9A-%E8%88%87%E6%B8%AF%E5%AE%89%E9%86%AB%E7%99%82%E5%8F%8A%E8%96%88%E9%86%ABdrconnect%E6%89%93%E9%80%A0%E6%96%B0%E9%AB%94%E9%A9%97"
     },
     {
       "id": "ian-20261204-dhipaya-bangchak-refinery-claim",
@@ -3413,6 +3427,20 @@
       "score": 85,
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-fintechweek2026-agentic-sage-20261102",
       "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-3/"
+    },
+    {
+      "id": "bayunion-cpic-api-phase2-20261030",
+      "title": "新湾国际与太保香港启动 API 二期：建议书接口化，保单数据每日同步到移动端",
+      "sourceTier": "broker",
+      "themes": [
+        "tech",
+        "channel",
+        "distribution"
+      ],
+      "publishedAt": "2026-11-02",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=bayunion-cpic-api-phase2-20261030",
+      "originalUrl": "https://bay-union.com.hk/news/40000034215"
     },
     {
       "id": "ian-cyclone-arnab-andhra-losses-20261101",
