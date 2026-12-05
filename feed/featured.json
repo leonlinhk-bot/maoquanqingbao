@@ -1,9 +1,105 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-05T10:05:05Z",
+  "generatedAt": "2026-12-05T10:11:41Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "ibm-20261205-korea-fss-product-lifecycle-thirdparty",
+      "title": "韩国 FSS 把内控前置到产品设计阶段　医疗险「第三方风险」贯穿全生命周期",
+      "summary": "韩国金融监督院（FSS）将把内控审查提前到产品开发阶段，识别医疗机构等「第三方」决定治疗内容与费用、进而推高赔付的风险，并从开发、销售延伸至售后管理；院长李赞镇在该院实损医疗险白皮书政策论坛上说明，另将与医保当局交换理赔统计。韩国约八成人口持有实损医疗险。",
+      "why": "医疗险的「供方驱动需求」香港同样存在（自愿医保、住院现金、门诊滥用），但监管抓手多集中在销售与理赔端。韩国把风险前移到产品设计，等于说核保问卷、给付上限、续保条件的「设计依据」将来会被查——产品与核保同事值得留意这条线会不会被 IA 借鉴。",
+      "sourceLabel": "Insurance Business Asia（引 FSS、ChosunBiz）",
+      "sourceTier": "media",
+      "tags": [
+        "韩国 FSS",
+        "第三方风险",
+        "医疗险",
+        "产品治理",
+        "内控"
+      ],
+      "themes": [
+        "regulation",
+        "product",
+        "health"
+      ],
+      "publishedAt": "2026-12-05",
+      "effectiveAt": "",
+      "score": 68,
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/koreas-fss-targets-insurance-risk-from-the-product-design-stage-599983.aspx",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-fss-product-lifecycle-thirdparty",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ibm-20261205-korea-gen4-indemnity-outofpocket-study",
+      "title": "韩国 19 年理赔数据实证：第四代实损医疗险持有人年医疗支出少 58.9 万韩元",
+      "summary": "韩国保险研究院以 1.5 万人、19 年理赔数据做首次实证：第四代实损医疗险（2021 年 7 月起、非给付项目自付率 30%）持有人年医疗支出较第一代少 58.9 万韩元；自付率每升 10 个百分点，年支出降 3.9 万韩元。FSS 同日公布行业去年实损险亏损 1.87 万亿韩元、已赚赔付率 101%，肌肉骨骼类给付 2.7 万亿韩元已超癌症与心脑血管合计。",
+      "why": "「提高自付比例能否压住滥用」长期靠经验判断，这次第一次有 19 年面板数据支撑。香港讨论医疗通胀与自愿医保时最常被说「没有本地数据」，这条外部实证可直接引用；同时也提醒代理人：共付设计能省钱，但换来的保费敏感度与投诉风险要一并算。",
+      "sourceLabel": "Insurance Business Asia（引韩国保险研究院、FSS、首尔经济）",
+      "sourceTier": "media",
+      "tags": [
+        "韩国实损险",
+        "自付比例",
+        "医疗通胀",
+        "产品设计",
+        "理赔数据"
+      ],
+      "themes": [
+        "health",
+        "pricing",
+        "protection-gap"
+      ],
+      "publishedAt": "2026-12-05",
+      "effectiveAt": "",
+      "score": 65,
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/korean-4thgen-health-plans-cut-spending-study-finds-599981.aspx",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-gen4-indemnity-outofpocket-study",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "ian-20261204-dhipaya-bangchak-refinery-claim",
+      "title": "泰国 Bangchak 炼油厂爆炸　主承保 Dhipaya 面临索赔　10 亿美元保单、营业中断估损 5,900 万美元",
+      "summary": "曼谷 Phra Khanong 炼油厂上周爆炸起火，泰国险企 Dhipaya 为 Bangchak 10 亿美元保险计划的主承保人，正面临索赔；业内估算营业中断损失可达 5,900 万美元。报道以 4 月澳洲 Viva Energy Geelong 炼油厂火灾对照，同类规模事故令保险人承担 1.33 亿美元。",
+      "why": "大型工业事故是观察「财产险＋营业中断」聚合风险的样本：10 亿美元的程序，损失主要由全球再保容量承接，本地主承保人更像入口。对做企业险或再保的同事，这是解释 BI 定损逻辑与再保分层的好案例——保额大不等于本地公司自己扛。",
+      "sourceLabel": "InsuranceAsia News（独家，部分付费墙）",
+      "sourceTier": "pro",
+      "tags": [
+        "Dhipaya",
+        "Bangchak",
+        "营业中断",
+        "再保分层",
+        "工业火灾"
+      ],
+      "themes": [
+        "claims",
+        "catastrophe",
+        "energy"
+      ],
+      "publishedAt": "2026-12-04T06:00:00+08:00",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://insuranceasianews.com/dhipaya-faces-claim-following-bangchaks-phra-khanong-refinery-explosion/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261204-dhipaya-bangchak-refinery-claim",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
     {
       "id": "insuranceasia-20261204-asian-insurtech-funding-q3",
       "title": "CB Insights：亚洲保险科技三季度仅融资 4,200 万美元、12 宗　全球环比跌 44%",
@@ -223,101 +319,6 @@
         "midback": 2,
         "lead": 1,
         "cross": 1
-      }
-    },
-    {
-      "id": "insuranceasia-20261203-aon-asia-rates-q3",
-      "title": "怡安：亚洲商险费率三季度跌 1%–10%　香港责任险与 D&O 跌 11%–20%、日本逆势加价",
-      "summary": "怡安《2026 年三季度全球保险市场洞察》指亚洲商险费率跌 1%–10%，中国、香港、印度、韩国、新加坡均见降价，日本例外升 1%–10%。香港责任险与 D&O 跌幅达 11%–20%，财产险与汽车险跌 1%–10%，网络险维持竞争、承保条件有利。报告并指大型与特殊风险理赔因损失加大、风险互联而拖长结算时间， geopolitical 与供应链扰动令保额与营业中断期更难评估。",
-      "why": "软市场已从「听说」变成有区间的数字，香港 D&O 与责任险跌 11%–20% 是续保谈判的底稿。但同一份报告提醒理赔结算变慢——降费不等于条件变好，谈续保要把条款与理赔能力一起谈。",
-      "sourceLabel": "Insurance Asia（引怡安 2026 三季度全球保险市场洞察）",
-      "sourceTier": "pro",
-      "tags": [
-        "怡安",
-        "商险费率",
-        "软市场",
-        "D&O",
-        "责任险"
-      ],
-      "themes": [
-        "pricing",
-        "soft-market",
-        "commercial"
-      ],
-      "publishedAt": "2026-12-03T05:30:00+08:00",
-      "effectiveAt": "",
-      "score": 76,
-      "originalUrl": "https://insuranceasia.com/insurance/news/asias-commercial-insurance-prices-fall-10-aon",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-aon-asia-rates-q3",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 2
-      }
-    },
-    {
-      "id": "insuranceasia-20261203-hk-ride-hailing-insurers",
-      "title": "保险业联会：逾 10 间险企已推网约车保险　附加第三者保障保费约 1 万至 1.3 万元",
-      "summary": "保险业联会指，目前逾 10 间香港保险公司提供网约车保障，安排分两类：一张保单同时覆盖商用与私人用途，或在现有私家车保单加购附加保障；两种做法都让车辆在载客与自用之间保持受保。联会指竞争可令附加第三者保障保费低至约 1 万至 1.3 万港元，实际按车款车龄、驾驶者年龄与经验、索偿及交通违例纪录厘定。",
-      "why": "与 11 月 27 日「12 间险企」的报道相比，这次是联会口径「逾 10 间」，并首次清楚讲两类承保结构。前线最容易被问的是「点保、几钱」——结构可以讲，价钱只讲区间并说明按核保厘定，别报实数。",
-      "sourceLabel": "Insurance Asia（引香港保险业联会）",
-      "sourceTier": "pro",
-      "tags": [
-        "网约车保险",
-        "汽车保险",
-        "保险业联会",
-        "第三者保障"
-      ],
-      "themes": [
-        "motor",
-        "ride-hailing",
-        "hkfi"
-      ],
-      "publishedAt": "2026-12-03T05:15:00+08:00",
-      "effectiveAt": "",
-      "score": 75,
-      "originalUrl": "https://insuranceasia.com/insurance/news/over-10-hong-kong-insurers-enter-ride-hailing-market",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-hk-ride-hailing-insurers",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "insuranceasia-20261203-hk-medical-cost-104-2027",
-      "title": "WTW：香港医疗险成本 2027 年料升 10.4%　亚太 12.6% 为全球最高",
-      "summary": "WTW《2027 全球医疗趋势调查》显示，香港团体医疗保费成本 2027 年预计升 10.4%（2026 年为 10%）；亚太区升 12.6%，为全球最高。WTW 香港健康与福利主管 Eric Lam 指劳动力成本、医疗服务需求、滥用与高额个案（癌症治疗）是主要驱动。59% 亚太受访险企预期未来三年医疗与药品成本续升，66% 感到雇主压价压力；新加坡与韩国以 15% 并列升幅最高。",
-      "why": "同源但口径不同：11 月 23 日库内那条是「净成本升 8.6%」，这条是「团体医疗保费成本升 10.4%」。两个数字都对，但不能混用——对客户讲团体医保趋势时说清是哪一个口径，否则一被追问就露底。",
-      "sourceLabel": "Insurance Asia（引 WTW 2027 全球医疗趋势调查）",
-      "sourceTier": "pro",
-      "tags": [
-        "医疗通胀",
-        "团体医保",
-        "WTW",
-        "2027",
-        "癌症治疗"
-      ],
-      "themes": [
-        "medical-inflation",
-        "group-benefits",
-        "pricing"
-      ],
-      "publishedAt": "2026-12-03T05:00:00+08:00",
-      "effectiveAt": "",
-      "score": 78,
-      "originalUrl": "https://insuranceasia.com/insurance/in-focus/hong-kong-medical-insurance-costs-climb-104-2027",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261203-hk-medical-cost-104-2027",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
       }
     },
     {

@@ -1,9 +1,51 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-05T10:05:05Z",
-  "itemCount": 1873,
+  "generatedAt": "2026-12-05T10:11:41Z",
+  "itemCount": 1876,
   "items": [
+    {
+      "id": "ibm-20261205-korea-fss-product-lifecycle-thirdparty",
+      "title": "韩国 FSS 把内控前置到产品设计阶段　医疗险「第三方风险」贯穿全生命周期",
+      "sourceTier": "media",
+      "themes": [
+        "regulation",
+        "product",
+        "health"
+      ],
+      "publishedAt": "2026-12-05",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-fss-product-lifecycle-thirdparty",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/koreas-fss-targets-insurance-risk-from-the-product-design-stage-599983.aspx"
+    },
+    {
+      "id": "ibm-20261205-korea-gen4-indemnity-outofpocket-study",
+      "title": "韩国 19 年理赔数据实证：第四代实损医疗险持有人年医疗支出少 58.9 万韩元",
+      "sourceTier": "media",
+      "themes": [
+        "health",
+        "pricing",
+        "protection-gap"
+      ],
+      "publishedAt": "2026-12-05",
+      "score": 65,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-gen4-indemnity-outofpocket-study",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/korean-4thgen-health-plans-cut-spending-study-finds-599981.aspx"
+    },
+    {
+      "id": "ian-20261204-dhipaya-bangchak-refinery-claim",
+      "title": "泰国 Bangchak 炼油厂爆炸　主承保 Dhipaya 面临索赔　10 亿美元保单、营业中断估损 5,900 万美元",
+      "sourceTier": "pro",
+      "themes": [
+        "claims",
+        "catastrophe",
+        "energy"
+      ],
+      "publishedAt": "2026-12-04T06:00:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261204-dhipaya-bangchak-refinery-claim",
+      "originalUrl": "https://insuranceasianews.com/dhipaya-faces-claim-following-bangchaks-phra-khanong-refinery-explosion/"
+    },
     {
       "id": "hkma-20261202-joint-warning-data-breach-scams",
       "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
