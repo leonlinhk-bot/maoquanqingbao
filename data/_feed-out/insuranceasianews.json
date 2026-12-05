@@ -1,42 +1,11 @@
 {
  "source": "insuranceasianews",
  "source_label": "InsuranceAsia News · 香港",
- "fetched_at": "2026-12-05T18:00:09.595310+08:00",
+ "fetched_at": "2026-12-05T21:08:24.193428+08:00",
  "feed_url": "https://insuranceasianews.com/country/hong-kong/feed/",
  "feed_window": 10,
  "entries_fingerprint": "sha256:6fb6a1adf95705cc48f2d6b982842bf7",
- "new_count": 3,
+ "new_count": 0,
  "filtered_out": 0,
- "items": [
-  {
-   "id": "235146",
-   "title": "Peak Re co-founder Eckart Roth dies",
-   "url": "https://insuranceasianews.com/peak-re-co-founder-eckart-roth-dies/",
-   "published": "Thu, 03 Dec 2026 11:27:56 +0000",
-   "published_hkt": "2026-12-03T19:27:56+08:00",
-   "summary": "He retired in September 2022 after a 30-year reinsurance career, having co-founded the Hong Kong reinsurer with Franz-Josef Hahn.",
-   "author": null,
-   "paywalled": false
-  },
-  {
-   "id": "235068",
-   "title": "Ready for takeoff? Data silos, regulatory gaps hinder low-altitude insurance",
-   "url": "https://insuranceasianews.com/ready-for-takeoff-data-silos-regulatory-gaps-hinder-low-altitude-insurance/",
-   "published": "Thu, 03 Dec 2026 08:30:20 +0000",
-   "published_hkt": "2026-12-03T16:30:20+08:00",
-   "summary": "Panellists at Insurtech Insights Asia 2026 say scattered data and diverging rules in Hong Kong, Macau and rest of the Greater Bay Area complicate eVTOL coverage and cross-border drone operations, although one insurer argues drone data is already adequate and cross-border gaps are solvable.",
-   "author": null,
-   "paywalled": true
-  },
-  {
-   "id": "234986",
-   "title": "Cyber attacks a ‘wake-up call’ for industry, regulator: IA CEO Clement Cheung",
-   "url": "https://insuranceasianews.com/cyber-attacks-a-wake-up-call-for-industry-regulator-ia-ceo-clement-cheung/",
-   "published": "Wed, 02 Dec 2026 10:46:53 +0000",
-   "published_hkt": "2026-12-02T18:46:53+08:00",
-   "summary": "Speaking at Insurtech Insights Asia 2026, the chief of Hong Kong's insurance regulator says the sector has lagged on cyber resilience and must speed up remedial plans.",
-   "author": null,
-   "paywalled": true
-  }
- ]
+ "items": []
 }
