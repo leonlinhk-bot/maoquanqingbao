@@ -1,9 +1,51 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-05T13:09:38Z",
-  "itemCount": 1878,
+  "generatedAt": "2026-12-06T14:06:37Z",
+  "itemCount": 1881,
   "items": [
+    {
+      "id": "manulife-20261203-medical-app-breach-pcpd",
+      "title": "宏利香港醫生交表應用程式遭未授權存取　私隱公署循規審查　涉 6.86 萬客戶及 6,578 名經紀",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-06T01:59:00+08:00",
+      "score": 84,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=manulife-20261203-medical-app-breach-pcpd",
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880487-20261206.htm"
+    },
+    {
+      "id": "govhk-20261206-baptist-hospital-cyber-incident",
+      "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
+      "sourceTier": "official",
+      "themes": [
+        "cyber",
+        "health",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-06T21:45:00+08:00",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261206-baptist-hospital-cyber-incident",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm"
+    },
+    {
+      "id": "hkpf-20261206-cyber-threat-stats-digital-storm",
+      "title": "警方網罪科：香港處於「數位風暴中心」　首 11 月針對香港威脅情報 167 萬項、按年升 15%",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "fraud",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-06T20:00:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkpf-20261206-cyber-threat-stats-digital-storm",
+      "originalUrl": "https://money.udn.com/money/story/6721/9923615"
+    },
     {
       "id": "ibm-20261205-korea-fss-product-lifecycle-thirdparty",
       "title": "韩国 FSS 把内控前置到产品设计阶段　医疗险「第三方风险」贯穿全生命周期",

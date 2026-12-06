@@ -5,8 +5,29 @@
     <link>https://hkmaoquanqingbao.com</link>
     <description>香港保险监管与行业资讯聚合导读 · 每条可回追原文</description>
     <language>zh-Hant</language>
-    <lastBuildDate>2026-12-05T13:09:38Z</lastBuildDate>
+    <lastBuildDate>2026-12-06T14:06:37Z</lastBuildDate>
     <atom:link href="https://hkmaoquanqingbao.com/feed/featured.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取</title>
+      <link>https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm</link>
+      <guid isPermaLink="false">govhk-20261206-baptist-hospital-cyber-incident@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-06T21:45:00+08:00</pubDate>
+      <description><![CDATA[衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。<br/><br/><strong>为什么重要：</strong>醫療機構外洩與保司外洩同期發生，說明客戶眼中的「病歷保密」已不限於保險公司——私家醫院網站、醫生交表程式都是薄弱環節。衞生署援引《私營醫療機構條例》要求四周交報告，是醫療網絡合作、高端醫療產品溝通時可直接引用的合規案例。]]></description>
+    </item>
+    <item>
+      <title>警方網罪科：香港處於「數位風暴中心」　首 11 月針對香港威脅情報 167 萬項、按年升 15%</title>
+      <link>https://money.udn.com/money/story/6721/9923615</link>
+      <guid isPermaLink="false">hkpf-20261206-cyber-threat-stats-digital-storm@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-06T20:00:00+08:00</pubDate>
+      <description><![CDATA[網絡安全及科技罪案調查科總警司林焯豪在近期連串資料外洩事故後表示，今年首 11 個月處理逾 3,600 萬項網絡威脅情報，按年升 13%，其中針對香港 167 萬項、升 15%；首 9 個月科技罪案逾 2.1 萬宗、損失 40 億港元，企業被入侵或勒索個案首 9 個月 69 宗，10 至 11 月已再增 68 宗。他並指已進入「代理式人工智能」攻擊時代，精準詐騙呈上升趨勢。<br/><br/><strong>为什么重要：</strong>這組數字把「網絡風險」從抽象概念變成可引用的量級：兩個月的企業入侵個案等於前九個月總和，說明攻擊頻率在加速而非持平。對前線的實際用途是客戶教育——尤其企業客、持有多張保單的家庭，可據此談網絡保險與保單資料保管；亦解釋了為何保司與監管機構在兩週內密集發聲。]]></description>
+    </item>
+    <item>
+      <title>宏利香港醫生交表應用程式遭未授權存取　私隱公署循規審查　涉 6.86 萬客戶及 6,578 名經紀</title>
+      <link>https://news.rthk.hk/rthk/ch/component/k2/1880487-20261206.htm</link>
+      <guid isPermaLink="false">manulife-20261203-medical-app-breach-pcpd@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-06T01:59:00+08:00</pubDate>
+      <description><![CDATA[宏利香港表示 12 月 3 日發現一個主要供醫生提交表格及醫療資料、非供客戶直接使用的應用程式遭未授權存取，事件不涉密碼資料；私隱專員公署 12 月 4 日接報，初步涉約 68,667 名客戶及 6,578 名經紀的個人資料。宏利已封鎖外部存取、停用該程式並向香港及澳門執法、私隱及監管機構通報，稱核心系統與服務未受影響；公署已展開循規審查。<br/><br/><strong>为什么重要：</strong>這是近期香港保司連環資料外洩事故中，首次明確波及代理人（6,578 名）的一宗——前線自己就是受影響者，比客戶更難置身事外。事故發生在「非客戶端、非核心」的醫療交表程式，正好說明風險不在核心系統而在邊緣應用與第三方接口；同類影子系統在港多數保司與中介都存在。]]></description>
+    </item>
     <item>
       <title>韩国 FSS 把内控前置到产品设计阶段　医疗险「第三方风险」贯穿全生命周期</title>
       <link>https://www.insurancebusinessmag.com/asia/news/life-insurance/koreas-fss-targets-insurance-risk-from-the-product-design-stage-599983.aspx</link>
@@ -55,27 +76,6 @@
       <guid isPermaLink="false">insuranceasia-20261204-aon-advisory-launch@hkmaoquanqingbao</guid>
       <pubDate>2026-12-04T05:15:00+08:00</pubDate>
       <description><![CDATA[怡安成立 Aon Advisory，整合原策略与科技团队及 Inpoint，逾 600 名员工，覆盖精算服务、资本与核保、理赔方案、分析建模、科技与 AI、人力转型，服务产险、寿险与健康福利三大板块；寿险侧重资本效率、资产负债表策略与风险转移，并以 PathWise 精算平台支援。怡安称将继续投资顾问能力。<br/><br/><strong>为什么重要：</strong>经纪巨头正把「卖保单」之外的精算与资本顾问做成独立生意，背后是 IFRS 17／RBC 下险企对资本效率的刚性需求。对做高客与家办的团队，这意味着与险企谈判时，对方背后可能多一层第三方资本顾问。]]></description>
-    </item>
-    <item>
-      <title>鼎睿再保险（Peak Re）联合创办人 Eckart Roth 逝世</title>
-      <link>https://insuranceasianews.com/peak-re-co-founder-eckart-roth-dies/</link>
-      <guid isPermaLink="false">ian-20261203-peak-re-ekart-roth-dies@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-03T19:27:00+08:00</pubDate>
-      <description><![CDATA[InsuranceAsia News 12 月 3 日报道，香港再保险公司鼎睿（Peak Re）联合创办人 Eckart Roth 逝世。他于 2022 年 9 月退休，结束 30 年再保险生涯；当年与 Franz-Josef Hahn 共同创办这家总部设于香港的再保公司，是香港本土再保平台的重要奠基者之一。<br/><br/><strong>为什么重要：</strong>人事消息不是业务信号，但 Peak Re 是香港本土培育的再保平台，创办人离世属行业记忆。谈香港再保生态时可作背景，不宜延伸解读公司策略或股东动向。]]></description>
-    </item>
-    <item>
-      <title>Insurtech Insights Asia：数据孤岛与监管差异卡住低空保险　eVTOL 与跨境无人机投保难</title>
-      <link>https://insuranceasianews.com/ready-for-takeoff-data-silos-regulatory-gaps-hinder-low-altitude-insurance/</link>
-      <guid isPermaLink="false">ian-20261203-low-altitude-insurance-data-silos@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-03T16:30:00+08:00</pubDate>
-      <description><![CDATA[InsuranceAsia News 12 月 3 日报道，Insurtech Insights Asia 2026 座谈指出，香港、澳门与大湾区其他城市之间数据分散、规则不一，令 eVTOL（电动垂直起降飞行器）与跨境无人机营运的承保复杂化；有与会保险公司提出不同应对做法。报道未披露具体产品结构或保费水平。<br/><br/><strong>为什么重要：</strong>低空经济是港府点名的新兴风险口子，但卡点不在承保意愿，而在数据与跨境监管。对做企业险的同事，这是「先别急着卖，先问数据从哪来」的典型场景。]]></description>
-    </item>
-    <item>
-      <title>惠誉：亚太保险 2027 年财务稳健　但监管趋严；中国与台湾寿险展望上调至中性</title>
-      <link>https://insuranceasia.com/insurance/news/asia-pacific-insurance-faces-tighter-regulations-in-2027-fitch</link>
-      <guid isPermaLink="false">insuranceasia-20261203-fitch-apac-2027-outlook@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-03T06:00:00+08:00</pubDate>
-      <description><![CDATA[惠誉预期 2027 年亚太多数保险市场在盈利稳健、资本充足与承保纪律支持下维持稳定，但投资市场波动与监管趋严是主要风险；监管变化涵盖资本要求、风险管理、销售行为与定价。惠誉把中国寿险与台湾寿险展望由「恶化」上调至「中性」，印尼由「中性」下调至「恶化」，指 2028 年底最低资本要求与 2027 年风险为本资本框架带来压力。<br/><br/><strong>为什么重要：</strong>评级机构的区域展望就是明年的监管天气预报。香港未被下调，但「销售行为与定价」被列入趋严范围，与本地的佣金改革、分红演示上限是同一方向——可作团队年度合规规划的引子。]]></description>
     </item>
     <item>
       <title>金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗</title>
