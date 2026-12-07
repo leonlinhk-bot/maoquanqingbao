@@ -1,11 +1,22 @@
 {
  "source": "insuranceasianews",
  "source_label": "InsuranceAsia News · 香港",
- "fetched_at": "2026-12-06T18:50:05.558539+08:00",
+ "fetched_at": "2026-12-07T18:00:29.443975+08:00",
  "feed_url": "https://insuranceasianews.com/country/hong-kong/feed/",
  "feed_window": 10,
- "entries_fingerprint": "sha256:6fb6a1adf95705cc48f2d6b982842bf7",
- "new_count": 0,
+ "entries_fingerprint": "sha256:05e9b95fea693f26602729d1e4ac84c4",
+ "new_count": 1,
  "filtered_out": 0,
- "items": []
+ "items": [
+  {
+   "id": "235284",
+   "title": "HDI Global taps Generali’s Evelynn Chew as head of operations in Hong Kong",
+   "url": "https://insuranceasianews.com/hdi-global-taps-generalis-evelynn-chew-as-head-of-operations-in-hong-kong/",
+   "published": "Mon, 07 Dec 2026 03:16:51 +0000",
+   "published_hkt": "2026-12-07T11:16:51+08:00",
+   "summary": "Insurer brings in regional multinational programs leader to strengthen client service and solutions delivery across the region.",
+   "author": null,
+   "paywalled": true
+  }
+ ]
 }
