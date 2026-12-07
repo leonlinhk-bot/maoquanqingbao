@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-07T10:13:34Z",
+  "generatedAt": "2026-12-07T13:11:24Z",
   "itemCount": 20,
   "items": [
     {
@@ -69,6 +69,38 @@
       }
     },
     {
+      "id": "sunlife-20261207-ceo-greater-china-appointments",
+      "title": "永明高层调动：林嘉言升大中华区 CEO　杨娟接任香港永明金融 CEO",
+      "summary": "香港永明金融 12 月 7 日宣布，现任香港 CEO 林嘉言出任大中华区行政总裁兼亚洲区策略及业务发展总监，香港 CEO 由人寿及康健业务副行政总裁杨娟博士接任，任命待监管机构批准。公司称林任内 2025 年新造业务创历来新高、跻身全港五大非银行保险公司；杨娟 2022 年加入，任内巩固经纪渠道领先地位。据保监局临时统计，2026 上半年永明经纪渠道 APE 50.31 亿元、按年升 34%，非银行险企中排第一，占其新造业务约 69%；整体新造 APE 73 亿元、升 44%。",
+      "why": "这是一次结构信号而非人事花边：把一位以经纪渠道见长的高管放上香港 CEO，等于承认经纪已是这家公司的主要增长引擎——上半年经纪渠道贡献约 69% 新造业务、按年升 34%，市场整体只升约 10%。对做 IFA 的前线，含义有三：其一，头部公司的资源与产品节奏会继续向经纪侧倾斜；其二，大中华区业务被收进同一个平台，跨境（内地客）产品与服务的协同会在 2027 年加速；其三，新 CEO 的 KPI 已写在公开数据里，谈判时你有可引用的数字。",
+      "sourceLabel": "香港永明金融新聞稿（美通社轉發）；經紀渠道數據引 Insurance Business Asia 引保監局臨時統計",
+      "sourceTier": "insurer",
+      "tags": [
+        "永明金融",
+        "人事任命",
+        "經紀渠道",
+        "大中華區",
+        "新造業務"
+      ],
+      "themes": [
+        "people",
+        "distribution",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-07T11:15:00+08:00",
+      "effectiveAt": "",
+      "score": 78,
+      "originalUrl": "https://www.prnewswire.com/apac/zh/news-releases/sunlife-302958784.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261207-ceo-greater-china-appointments",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
       "id": "insuranceasia-20261207-2027-overlapping-risks-underwriting",
       "title": "2027 年風險交疊：單一事件跨多險種觸發索償　AI 代理責任成保單空白",
       "summary": "Insurance Asia 綜合 DAC Beachcroft 與 Sollers 兩份 11 月報告指出，2027 年險企最大壓力來自「風險交疊」：單一事件可同時觸發財險、工程險、營業中斷、網絡與責任險索償，數據中心、戰爭與極端天氣都是例子。另指現有網絡保單並非為企業自建 AI 代理而設，代理造成他人損害的責任可能落入專業責任險而非網絡險；成本上升與技術落差則推動小型險企併購。",
@@ -129,6 +161,38 @@
         "front": 1,
         "midback": 2,
         "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "insurancebusinessmag-20261207-japan-cyber-record-daiichi-ai",
+      "title": "日本 10 月網絡事故 233 宗創紀錄　第一生命將用 AI 掃漏洞、涉 3,650 萬客戶系統 [EN原文]",
+      "summary": "Insurance Business Asia 引 Trend Micro 與 TV Asahi 數據指，日本 2026 年 10 月公開披露網絡事故 233 宗，約為前月度紀錄 2.4 倍；MM Research 估計該月事故涉約 1.85 億筆個人資料，接近 2025 全年四倍。第一生命將於最快 2027 年 2 月，在涵蓋約 3,650 萬名保單持有人醫療及聯絡資料的系統部署 AI 漏洞偵測模型（Anthropic 的 Claude Mythos），為首家獲批使用該模型的日本險企。Aflac 日本披露 438 萬客戶及 4 萬間保險代理資料外洩。東京海上 10 月網絡險理賠通報達平常三倍、SOMPO 2.5 倍；日本中小企網絡險投保率僅 8.8%。",
+      "why": "香港 11 月以來的險企資料外洩潮，在日本是同一個劇本的放大版：事故量創紀錄、理賠倍增、投保率卻仍低。值得留意的轉折是「AI 從風險變成工具」——第一生命用 AI 主動掃漏洞，若成為核保與監管的常規期待，往後企業客的網絡險條款會開始問「你有沒有做主動偵測」，而非只問「有沒有買保險」。對前線，這是把網絡險從「買限額」推向「買風險管理閉環」的話術支點。",
+      "sourceLabel": "Insurance Business Asia（引 Trend Micro、TV Asahi、MM Research、日經）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "網絡保險",
+        "日本",
+        "第一生命",
+        "AI漏洞偵測",
+        "資料外洩"
+      ],
+      "themes": [
+        "cyber",
+        "ai",
+        "japan"
+      ],
+      "publishedAt": "2026-12-07",
+      "effectiveAt": "",
+      "score": 68,
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/technology/japan-cyber-incidents-hit-record-high-as-insurer-deploys-ai-detection-600117.aspx",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insurancebusinessmag-20261207-japan-cyber-record-daiichi-ai",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
         "cross": 2
       }
     },
@@ -255,70 +319,6 @@
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "ibm-20261205-korea-fss-product-lifecycle-thirdparty",
-      "title": "韩国 FSS 把内控前置到产品设计阶段　医疗险「第三方风险」贯穿全生命周期",
-      "summary": "韩国金融监督院（FSS）将把内控审查提前到产品开发阶段，识别医疗机构等「第三方」决定治疗内容与费用、进而推高赔付的风险，并从开发、销售延伸至售后管理；院长李赞镇在该院实损医疗险白皮书政策论坛上说明，另将与医保当局交换理赔统计。韩国约八成人口持有实损医疗险。",
-      "why": "医疗险的「供方驱动需求」香港同样存在（自愿医保、住院现金、门诊滥用），但监管抓手多集中在销售与理赔端。韩国把风险前移到产品设计，等于说核保问卷、给付上限、续保条件的「设计依据」将来会被查——产品与核保同事值得留意这条线会不会被 IA 借鉴。",
-      "sourceLabel": "Insurance Business Asia（引 FSS、ChosunBiz）",
-      "sourceTier": "media",
-      "tags": [
-        "韩国 FSS",
-        "第三方风险",
-        "医疗险",
-        "产品治理",
-        "内控"
-      ],
-      "themes": [
-        "regulation",
-        "product",
-        "health"
-      ],
-      "publishedAt": "2026-12-05",
-      "effectiveAt": "",
-      "score": 68,
-      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/koreas-fss-targets-insurance-risk-from-the-product-design-stage-599983.aspx",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-fss-product-lifecycle-thirdparty",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ibm-20261205-korea-gen4-indemnity-outofpocket-study",
-      "title": "韩国 19 年理赔数据实证：第四代实损医疗险持有人年医疗支出少 58.9 万韩元",
-      "summary": "韩国保险研究院以 1.5 万人、19 年理赔数据做首次实证：第四代实损医疗险（2021 年 7 月起、非给付项目自付率 30%）持有人年医疗支出较第一代少 58.9 万韩元；自付率每升 10 个百分点，年支出降 3.9 万韩元。FSS 同日公布行业去年实损险亏损 1.87 万亿韩元、已赚赔付率 101%，肌肉骨骼类给付 2.7 万亿韩元已超癌症与心脑血管合计。",
-      "why": "「提高自付比例能否压住滥用」长期靠经验判断，这次第一次有 19 年面板数据支撑。香港讨论医疗通胀与自愿医保时最常被说「没有本地数据」，这条外部实证可直接引用；同时也提醒代理人：共付设计能省钱，但换来的保费敏感度与投诉风险要一并算。",
-      "sourceLabel": "Insurance Business Asia（引韩国保险研究院、FSS、首尔经济）",
-      "sourceTier": "media",
-      "tags": [
-        "韩国实损险",
-        "自付比例",
-        "医疗通胀",
-        "产品设计",
-        "理赔数据"
-      ],
-      "themes": [
-        "health",
-        "pricing",
-        "protection-gap"
-      ],
-      "publishedAt": "2026-12-05",
-      "effectiveAt": "",
-      "score": 65,
-      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/korean-4thgen-health-plans-cut-spending-study-finds-599981.aspx",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ibm-20261205-korea-gen4-indemnity-outofpocket-study",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
         "midback": 2,
         "lead": 2,
         "cross": 2

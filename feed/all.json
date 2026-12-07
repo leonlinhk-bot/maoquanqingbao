@@ -1,9 +1,37 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-07T10:13:34Z",
-  "itemCount": 1886,
+  "generatedAt": "2026-12-07T13:11:24Z",
+  "itemCount": 1888,
   "items": [
+    {
+      "id": "sunlife-20261207-ceo-greater-china-appointments",
+      "title": "永明高层调动：林嘉言升大中华区 CEO　杨娟接任香港永明金融 CEO",
+      "sourceTier": "insurer",
+      "themes": [
+        "people",
+        "distribution",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-07T11:15:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261207-ceo-greater-china-appointments",
+      "originalUrl": "https://www.prnewswire.com/apac/zh/news-releases/sunlife-302958784.html"
+    },
+    {
+      "id": "insurancebusinessmag-20261207-japan-cyber-record-daiichi-ai",
+      "title": "日本 10 月網絡事故 233 宗創紀錄　第一生命將用 AI 掃漏洞、涉 3,650 萬客戶系統 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "ai",
+        "japan"
+      ],
+      "publishedAt": "2026-12-07",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insurancebusinessmag-20261207-japan-cyber-record-daiichi-ai",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/technology/japan-cyber-incidents-hit-record-high-as-insurer-deploys-ai-detection-600117.aspx"
+    },
     {
       "id": "govhk-20261207-mpf-full-portability-phase1",
       "title": "強積金「全自由行」首階段 12 月 21 日實施　約 100 萬新聘僱員受惠　次階段草案目標 2027 年中提交",

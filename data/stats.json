@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1886 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1886 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1888 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1888 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1886,
+    "totalItems": 1888,
     "sourceTiers": [
       {
         "tier": "official",
@@ -642,7 +642,7 @@
       },
       {
         "tier": "insurer",
-        "count": 195,
+        "count": 196,
         "label": "保司公告"
       },
       {
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 722,
+        "count": 723,
         "label": "媒体报道"
       },
       {
@@ -766,7 +766,7 @@
       },
       {
         "theme": "ai",
-        "count": 108,
+        "count": 109,
         "label": "人工智能"
       },
       {
