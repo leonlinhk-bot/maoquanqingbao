@@ -1,9 +1,79 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-07T13:11:24Z",
-  "itemCount": 1888,
+  "generatedAt": "2026-12-08T10:16:50Z",
+  "itemCount": 1893,
   "items": [
+    {
+      "id": "fitch-20261208-hk-life-premium-financing-lapse-liquidity",
+      "title": "惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "premium-financing",
+        "lapse-risk",
+        "liquidity"
+      ],
+      "publishedAt": "2026-12-08T13:50:00+08:00",
+      "score": 82,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fitch-20261208-hk-life-premium-financing-lapse-liquidity",
+      "originalUrl": "https://www.fitchratings.com/research/banks/hong-kong-life-insurers-face-lapse-liquidity-risk-from-premium-financing-rebound-08-12-2026"
+    },
+    {
+      "id": "axa-20261207-primary-preventive-healthcare-network",
+      "title": "安盛扩基层与预防医疗网络：五家私院合作 2027 年 1 月生效　尖沙咀第四间指定健康中心 Q1 开业",
+      "sourceTier": "insurer",
+      "themes": [
+        "health-network",
+        "preventive-care",
+        "employee-benefits"
+      ],
+      "publishedAt": "2026-12-07T15:30:00+08:00",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axa-20261207-primary-preventive-healthcare-network",
+      "originalUrl": "https://www.prnewswire.com/apac/news-releases/axa-expands-access-to-primary-and-preventive-healthcare-for-a-more-connected-healthcare-journey-302958964.html"
+    },
+    {
+      "id": "lockton-20261208-james-brown-hk-mse-asia",
+      "title": "Lockton 调伦敦 James Brown 赴港任亚太市场策略与互动副主管 [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "people",
+        "brokerage",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-08T09:59:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=lockton-20261208-james-brown-hk-mse-asia",
+      "originalUrl": "https://reinasia.com/locktons-james-brown-to-relocate-to-hong-kong-as-deputy-head-of-mse-for-asia/"
+    },
+    {
+      "id": "hkma-20261207-offshore-rmb-7day-liquidity-tender",
+      "title": "金管局推离岸人民币 7 日流动资金招标　额度 100 亿元　12 月 23 日起每周一次",
+      "sourceTier": "official",
+      "themes": [
+        "rmb",
+        "liquidity",
+        "hkma"
+      ],
+      "publishedAt": "2026-12-07T17:00:00+08:00",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261207-offshore-rmb-7day-liquidity-tender",
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/"
+    },
+    {
+      "id": "hdi-20261207-evelynn-chew-hk-operations-head",
+      "title": "HDI Global 委任 Generali 背景 Evelynn Chew 为香港运营主管 [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "people",
+        "commercial-lines",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-07T11:16:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hdi-20261207-evelynn-chew-hk-operations-head",
+      "originalUrl": "https://reinasia.com/hdi-global-taps-generalis-evelynn-chew-as-hong-kong-operations-head/"
+    },
     {
       "id": "sunlife-20261207-ceo-greater-china-appointments",
       "title": "永明高层调动：林嘉言升大中华区 CEO　杨娟接任香港永明金融 CEO",
