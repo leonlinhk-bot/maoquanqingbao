@@ -1,9 +1,97 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-08T10:16:50Z",
-  "itemCount": 1893,
+  "generatedAt": "2026-12-09T11:07:55Z",
+  "itemCount": 1899,
   "items": [
+    {
+      "id": "ia-20261209-annual-report-2025-26",
+      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
+      "sourceTier": "official",
+      "themes": [
+        "conduct-culture",
+        "annual-report",
+        "supervision"
+      ],
+      "publishedAt": "2026-12-09",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html"
+    },
+    {
+      "id": "ia-20261208-mental-health-thematic-study",
+      "title": "保监局发表《香港精神健康与保险》专题研究：门诊保障非标准　点名中介销售点口头拒保",
+      "sourceTier": "official",
+      "themes": [
+        "mental-health",
+        "health-insurance",
+        "conduct",
+        "cpd"
+      ],
+      "publishedAt": "2026-12-08",
+      "score": 90,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261208-mental-health-thematic-study",
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261208.html"
+    },
+    {
+      "id": "blue-20261209-gowealth-guaranteed-savings",
+      "title": "Blue 推 GoWealthGuaranteed 趸缴储蓄：25 年期现金价值全期保证、无非保证红利　主打经纪渠道",
+      "sourceTier": "insurer",
+      "themes": [
+        "savings",
+        "guaranteed-returns",
+        "virtual-insurer",
+        "broker-channel"
+      ],
+      "publishedAt": "2026-12-09T05:45:00+08:00",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=blue-20261209-gowealth-guaranteed-savings",
+      "originalUrl": "https://insuranceasia.com/insurance/news/blue-expands-savings-insurance-portfolio-guaranteed-returns"
+    },
+    {
+      "id": "fwd-private-20261208-singapore-family-office",
+      "title": "FWD Private 瞄准新加坡家办客：家办五年增五倍　亚洲高净值仅 15-20% 把寿险纳入财富规划 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "family-office",
+        "hnw",
+        "life-insurance",
+        "cross-border"
+      ],
+      "publishedAt": "2026-12-08T21:55:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fwd-private-20261208-singapore-family-office",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/fwd-private-courts-singapore-hnw-brokers-as-family-office-life-insurance-market-accelerates-600305.aspx"
+    },
+    {
+      "id": "cpihk-20261204-silent-driver-clawback",
+      "title": "太保香港获判追回 65.5 万：车主撞车认罪却不报保险　通知条款属先决条件 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "claims",
+        "motor",
+        "litigation",
+        "policy-conditions"
+      ],
+      "publishedAt": "2026-12-08T22:33:00+08:00",
+      "score": 66,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cpihk-20261204-silent-driver-clawback",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/legal-insights/confess-convict-vanish-insurer-claws-back-hk655000-from-silent-driver-600316.aspx"
+    },
+    {
+      "id": "msamlin-20261209-kanata-re-cat-bond",
+      "title": "MS Amlin 首只巨灾债券超额认购五成至 1.5 亿美元　Kanata Re 2026-1 覆盖美加风暴地震与欧洲风灾 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "ils",
+        "reinsurance",
+        "cat-bond"
+      ],
+      "publishedAt": "2026-12-09T05:30:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=msamlin-20261209-kanata-re-cat-bond",
+      "originalUrl": "https://insuranceasia.com/insurance/news/ms-amlin-secures-150m-in-debut-catastrophe-bond"
+    },
     {
       "id": "fitch-20261208-hk-life-premium-financing-lapse-liquidity",
       "title": "惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]",

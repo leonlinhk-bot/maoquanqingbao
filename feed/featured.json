@@ -1,9 +1,172 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-08T10:16:50Z",
+  "generatedAt": "2026-12-09T11:07:55Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "blue-20261209-gowealth-guaranteed-savings",
+      "title": "Blue 推 GoWealthGuaranteed 趸缴储蓄：25 年期现金价值全期保证、无非保证红利　主打经纪渠道",
+      "summary": "香港虚拟保险公司 Blue 12 月 9 日推出 GoWealthGuaranteed 储蓄保险计划（简称 GoGuaranteed），25 年保单期、单笔趸缴，全期现金价值固定于合约内、不设非保证红利，另设更换受保人/持有人、指定后备受保人及分拆保单等传承弹性（须审批）。同场推出八周年客户推广，并优化原有遗留讯息服务。Blue 经纪及合作分销主管 Mark Wong 表示，新计划强化公司的经纪分销渠道。实际保证水平以保单条款及建议书为准。",
+      "why": "虚拟险企开始做「全保证、长年期、趸缴」的类定存产品，并明确走经纪渠道——这是对传统保司分红险在「确定性」维度上的正面竞争。对 IFA 的用处：客户在「保证 vs 非保证」之间犹豫时，多了一个可量化参照；但 25 年锁定与提早退保的现金价值折让必须先讲清，否则日后投诉的风险落在中介身上。",
+      "sourceLabel": "Insurance Asia（引 Blue 产品公布）[EN原文]",
+      "sourceTier": "insurer",
+      "tags": [
+        "Blue",
+        "储蓄保险",
+        "保证回报",
+        "虚拟保险",
+        "经纪渠道"
+      ],
+      "themes": [
+        "savings",
+        "guaranteed-returns",
+        "virtual-insurer",
+        "broker-channel"
+      ],
+      "publishedAt": "2026-12-09T05:45:00+08:00",
+      "effectiveAt": "",
+      "score": 76,
+      "originalUrl": "https://insuranceasia.com/insurance/news/blue-expands-savings-insurance-portfolio-guaranteed-returns",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=blue-20261209-gowealth-guaranteed-savings",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "msamlin-20261209-kanata-re-cat-bond",
+      "title": "MS Amlin 首只巨灾债券超额认购五成至 1.5 亿美元　Kanata Re 2026-1 覆盖美加风暴地震与欧洲风灾 [EN原文]",
+      "summary": "Lloyd's 保险公司 MS Amlin 完成首只巨灾债券 Kanata Re 2026-1，规模由原定 1 亿美元上调 50% 至 1.5 亿美元，透过 Gallagher Re 的 Arthur Re 平台发行，提供四年期再保保障，覆盖美国命名风暴、美国与加拿大地震及欧洲风暴。集团在新加坡另有 2021 年起的 Phoenix Re 侧挂计划，经六次年度续期已增至 1.15 亿美元，2027 年新版本筹备中。债券名称取自日语「彼岸」，反映其由日本 MS&AD 保险集团持有。",
+      "why": "ILS/侧挂与巨灾债券的定价与超额认购情况，是亚洲再保供给与巨灾风险定价的先行指标。香港今年 10 月刚迎来首宗侧挂发行，观察这类交易能否延续到港，对做财产与巨灾再保的经纪有参考价值——续保谈判前先知道钱在往哪走。",
+      "sourceLabel": "Insurance Asia [EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "巨灾债券",
+        "MS Amlin",
+        "ILS",
+        "再保险",
+        "侧挂"
+      ],
+      "themes": [
+        "ils",
+        "reinsurance",
+        "cat-bond"
+      ],
+      "publishedAt": "2026-12-09T05:30:00+08:00",
+      "effectiveAt": "",
+      "score": 62,
+      "originalUrl": "https://insuranceasia.com/insurance/news/ms-amlin-secures-150m-in-debut-catastrophe-bond",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=msamlin-20261209-kanata-re-cat-bond",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 2
+      }
+    },
+    {
+      "id": "ia-20261209-annual-report-2025-26",
+      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
+      "summary": "保监局 12 月 9 日发表《2025-26 年报》，主题为「巩固市场韧性 化为竞争优势」，称在宏观经济与地缘政治逆风下，透过审慎监管、行为监管、调查与纪律处分、市场推广及内部能力建设推动市场发展。主席姚建华指国家「十五五」规划把香港定位为国际金融、航运、贸易及创新科技中心，并须以高质人才枢纽为依托，推进「四中心一枢纽」。行政总监张云正表示，来年「行为与文化」应列优先——香港排名上升、吸引区域内客户，保司须推动有价值的产品设计，中介须与保单持有人建立终身关系。年报全文、摘要及动画版已上载官网。",
+      "why": "年报是全年监管取向的官方定调，比单条通函更能预示下一年的检查重点。今年把「行为与文化」写在最前，并点名「有价值的产品设计」与「中介与客户的终身关系」，意味着销售流程留痕、售后回访、产品价值审查会比往年更受关注。对 IFA 的直接含义：把「卖完就走」转成「可复查的长期服务」会是硬要求。",
+      "sourceLabel": "保险业监管局新闻稿（2026-12-09）[EN原文]",
+      "sourceTier": "official",
+      "tags": [
+        "保监局",
+        "年报",
+        "行为与文化",
+        "十五五",
+        "监管取向"
+      ],
+      "themes": [
+        "conduct-culture",
+        "annual-report",
+        "supervision"
+      ],
+      "publishedAt": "2026-12-09",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "cpihk-20261204-silent-driver-clawback",
+      "title": "太保香港获判追回 65.5 万：车主撞车认罪却不报保险　通知条款属先决条件 [EN原文]",
+      "summary": "香港区域法院 12 月 4 日判令一名车主向中国太平洋保险（香港）偿还 655,463 港元。案情：2021 年 3 月沙田火炭路私家车切线撞的士，车主在警署警诫下承认不小心驾驶、其后在裁判法院认罪，但从未通知保险公司，保司 18 个月后才由对方律师信得知。保单第 18(b) 条要求事故后立即通知并转交索赔与传票，属先决条件。依《汽车保险（第三者风险）条例》，保司仍须先赔第三者：的士司机 28.8 万、乘客 20 万，另加自身律师费 16.7 万；法院逐项审查后认定金额合理，故可全额向违约车主追讨。",
+      "why": "这是一份可直接用于前线教育的本地判例：不报案的代价不只是被拒赔，还会被反向追讨全部赔款与讼费。对做车险与团体车队的同事，是最有说服力的「通知义务」教材——比讲条款有效得多。",
+      "sourceLabel": "Insurance Business Asia [EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "太保香港",
+        "车险",
+        "通知义务",
+        "追偿",
+        "区域法院"
+      ],
+      "themes": [
+        "claims",
+        "motor",
+        "litigation",
+        "policy-conditions"
+      ],
+      "publishedAt": "2026-12-08T22:33:00+08:00",
+      "effectiveAt": "",
+      "score": 66,
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/legal-insights/confess-convict-vanish-insurer-claws-back-hk655000-from-silent-driver-600316.aspx",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cpihk-20261204-silent-driver-clawback",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "fwd-private-20261208-singapore-family-office",
+      "title": "FWD Private 瞄准新加坡家办客：家办五年增五倍　亚洲高净值仅 15-20% 把寿险纳入财富规划 [EN原文]",
+      "summary": "FWD Private 计划 2027 年深化与新加坡服务高净值客户的独立经纪及理财顾问合作。新加坡单一家办数目由 2020 年约 400 间增至 2025 年底逾 2,000 间（金管局书面答复），麦肯锡 2026 年 8 月报告则指仅 15-20% 亚洲高净值人士把寿险纳入财富规划。关键变数是金管局正检讨是否把保险产品纳入家办税务优惠计划的指定投资清单（2025 年 2 月时不合资格，未公布时间表）。FWD Private 新加坡分行现有 Imperial Fortune (SG) 与 Imperial Wealth (SG) 两款指数型万能寿险；集团百慕大业务曾签发 3.18 亿美元单一保单创健力士纪录。",
+      "why": "家办赛道正从「投资管理」转向「财富传承 + 寿险」，且明确以经纪/IFA 为分销载体。若金管局把保险纳入家办税务优惠的指定投资清单，港新两地高客的架构设计会出现新的可比方案——对做跨境高客的 IFA 是提前布局窗口，而不是等政策落地才补课。",
+      "sourceLabel": "Insurance Business Asia [EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "FWD Private",
+        "家族办公室",
+        "高净值",
+        "指数型万能寿险",
+        "新加坡"
+      ],
+      "themes": [
+        "family-office",
+        "hnw",
+        "life-insurance",
+        "cross-border"
+      ],
+      "publishedAt": "2026-12-08T21:55:00+08:00",
+      "effectiveAt": "",
+      "score": 72,
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/fwd-private-courts-singapore-hnw-brokers-as-family-office-life-insurance-market-accelerates-600305.aspx",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fwd-private-20261208-singapore-family-office",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
     {
       "id": "fitch-20261208-hk-life-premium-financing-lapse-liquidity",
       "title": "惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]",
@@ -69,6 +232,39 @@
       }
     },
     {
+      "id": "ia-20261208-mental-health-thematic-study",
+      "title": "保监局发表《香港精神健康与保险》专题研究：门诊保障非标准　点名中介销售点口头拒保",
+      "summary": "保监局 12 月 8 日发表精神健康与保险专题研究，检视 18 家寿险及一般保险公司的 221 份个人医疗保险，覆盖 2025 年个人医疗毛保费约九成。市场以住院精神科为主：自愿医保标准计划住院精神治疗年限额 3 万港元，非自愿医保产品多为 3 万至 8 万、最常见为每年 30 日；门诊精神科并非标准保障。团体医疗方面，仅约 30% 雇主提供门诊、24% 提供住院精神科保障。研究亦记录中介在销售点以口头方式拒绝有精神健康病史的客户、且无书面理由，与保司「个案审理」立场不一致；建议提升核保透明度，并把基础精神健康纳入中介 CPD（两项均属建议、无强制时限）。",
+      "why": "这是保监局首次把精神健康做成专题研究，并直接点名分销层（中介）行为落差——等于给前线一个明确信号：口头劝退、「唔使报」这类做法属行为风险，且是保司立场之外的自行筛选。同时，门诊精神科保障缺口是明年产品差异化的现成切入点。",
+      "sourceLabel": "保险业监管局新闻稿（2026-12-08）；研究细节见 Insurance Business Asia 报道 [EN原文]",
+      "sourceTier": "official",
+      "tags": [
+        "精神健康",
+        "保监局",
+        "专题研究",
+        "门诊保障",
+        "核保透明度"
+      ],
+      "themes": [
+        "mental-health",
+        "health-insurance",
+        "conduct",
+        "cpd"
+      ],
+      "publishedAt": "2026-12-08",
+      "effectiveAt": "",
+      "score": 90,
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261208.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261208-mental-health-thematic-study",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
       "id": "hkma-20261207-offshore-rmb-7day-liquidity-tender",
       "title": "金管局推离岸人民币 7 日流动资金招标　额度 100 亿元　12 月 23 日起每周一次",
       "summary": "金管局 12 月 7 日宣布推出离岸人民币（RMB）7 日流动资金招标机制，为认可机构提供常设短端人民币流动性渠道。总额度人民币 100 亿元；自 2026 年 12 月 23 日起每周一次竞争性招标，中标机构透过债务工具中央结算系统三方回购取得 7 日资金。金管局称资金来自与人民银行的常设安排；招标时间表按季公布。参与者须为人民币业务流动资金安排的参加行，并已完成三方回购实操或演练。运作细节见金管局通函（BRDR 20261202-2-EN）。",
@@ -130,198 +326,6 @@
         "midback": 1,
         "lead": 1,
         "cross": 1
-      }
-    },
-    {
-      "id": "axa-20261207-primary-preventive-healthcare-network",
-      "title": "安盛扩基层与预防医疗网络：五家私院合作 2027 年 1 月生效　尖沙咀第四间指定健康中心 Q1 开业",
-      "summary": "安盛香港及澳门 12 月 7 日宣布，与港安（司徒拔道/荃湾）、嘉诺撒、中大医院及港怡等五家私家医院加强医疗协作，2027 年 1 月 1 日起生效。合资格客户可先在全港 10 个参与门诊/日间医疗中心看普通科，再衔接专科、诊断、日间手术与入院；适用时提供免找数与预先批核。另与医思健康合作，于尖沙咀开设第四间 AXA 指定健康中心，预计 2027 年第一季营运，提供体检、疫苗、过敏测试、大肠癌非侵入性基因筛查及投保前健康筛查，并可直转专科。覆盖雇员福利、个人医疗及本地/国际医疗保障客户（视计划条款）。",
-      "why": "港医疗通胀与网络战进入「基层入口」阶段：谁能把 GP→专科→日间手术串成一条免找数路径，谁就在团险续保谈判里有牌。安盛同时加第四间自有健康中心，等于把预防与核保前筛查收进自家生态，对经纪渠道是可卖的服务差异，不只是保额表。",
-      "sourceLabel": "AXA 香港及澳门新闻稿（PR Newswire）",
-      "sourceTier": "insurer",
-      "tags": [
-        "安盛",
-        "医疗网络",
-        "基层医疗",
-        "指定健康中心",
-        "团险"
-      ],
-      "themes": [
-        "health-network",
-        "preventive-care",
-        "employee-benefits"
-      ],
-      "publishedAt": "2026-12-07T15:30:00+08:00",
-      "effectiveAt": "",
-      "score": 76,
-      "originalUrl": "https://www.prnewswire.com/apac/news-releases/axa-expands-access-to-primary-and-preventive-healthcare-for-a-more-connected-healthcare-journey-302958964.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axa-20261207-primary-preventive-healthcare-network",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 2
-      }
-    },
-    {
-      "id": "govhk-20261207-mpf-full-portability-phase1",
-      "title": "強積金「全自由行」首階段 12 月 21 日實施　約 100 萬新聘僱員受惠　次階段草案目標 2027 年中提交",
-      "summary": "財經事務及庫務局副局長陳浩濂 12 月 7 日在立法會財經事務委員會表示，強積金「全自由行」首階段已刊憲，將於 12 月 21 日實施，約 100 萬名 2025 年 5 月 1 日或之後入職的新聘僱員可把僱主強制性供款轉移至自選計劃；涵蓋現有僱員的次階段須設僱主供款專項帳戶處理對沖，目標 2027 年年中向立法會提交條例草案。當局指「半自由行」累計轉移逾 110 萬宗、涉約 600 億元。",
-      "why": "這是強積金制度十年來最大的一次可攜性改革，時間表由「研究」變成「兩星期後落地」。對前線的意義不在產品，而在客戶對話的入口：12 月 21 日後新入職客戶的僱主供款可自由轉移，整合舊戶口、檢視基金選擇的需求會在 2027 年第一季集中爆發，而次階段一旦提交草案，現有 260 萬名僱員的對沖與轉移安排將成為退休規劃討論的主軸。",
-      "sourceLabel": "香港特區政府新聞公報（財經事務及庫務局副局長陳浩濂立法會發言全文）",
-      "sourceTier": "official",
-      "tags": [
-        "強積金",
-        "全自由行",
-        "積金易",
-        "退休保障",
-        "對沖"
-      ],
-      "themes": [
-        "retirement",
-        "regulation",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-07T14:38:00+08:00",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/07/P2026120700426.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261207-mpf-full-portability-phase1",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "hdi-20261207-evelynn-chew-hk-operations-head",
-      "title": "HDI Global 委任 Generali 背景 Evelynn Chew 为香港运营主管 [EN原文]",
-      "summary": "HDI Global 于 12 月 7 日前后宣布，任命 Evelynn Chew 为香港运营主管。Chew 在 Generali 任职近八年，最近为 Generali Global Corporate & Commercial 香港区域跨国项目主管，并曾任亚洲区域运营主管；此前历任安盛安联整合办公室、友邦核保支持及 AIG 跨国运营等职，拥有逾 13 年香港与马来西亚保险经验。任命紧随 HDI 9 月在港物产、海上与分销三项高层任命，以及 10 月日本分销与市场总经理任命，显示其北亚扩张仍在加人。",
-      "why": "欧系商业险在港「运营+核保+分销」齐补人，通常对应要抢更多 lead 份额与跨国项目服务能力。对做企业险/跨国项目的经纪，是多一个可询价与比条款的市场；对中小 IFA 则属环境信号，直接成交机会有限。",
-      "sourceLabel": "(Re)in Asia / InsuranceAsia News [EN原文]",
-      "sourceTier": "pro",
-      "tags": [
-        "HDI Global",
-        "人事",
-        "商业险",
-        "跨国项目",
-        "香港"
-      ],
-      "themes": [
-        "people",
-        "commercial-lines",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-07T11:16:00+08:00",
-      "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://reinasia.com/hdi-global-taps-generalis-evelynn-chew-as-hong-kong-operations-head/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hdi-20261207-evelynn-chew-hk-operations-head",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "sunlife-20261207-ceo-greater-china-appointments",
-      "title": "永明高层调动：林嘉言升大中华区 CEO　杨娟接任香港永明金融 CEO",
-      "summary": "香港永明金融 12 月 7 日宣布，现任香港 CEO 林嘉言出任大中华区行政总裁兼亚洲区策略及业务发展总监，香港 CEO 由人寿及康健业务副行政总裁杨娟博士接任，任命待监管机构批准。公司称林任内 2025 年新造业务创历来新高、跻身全港五大非银行保险公司；杨娟 2022 年加入，任内巩固经纪渠道领先地位。据保监局临时统计，2026 上半年永明经纪渠道 APE 50.31 亿元、按年升 34%，非银行险企中排第一，占其新造业务约 69%；整体新造 APE 73 亿元、升 44%。",
-      "why": "这是一次结构信号而非人事花边：把一位以经纪渠道见长的高管放上香港 CEO，等于承认经纪已是这家公司的主要增长引擎——上半年经纪渠道贡献约 69% 新造业务、按年升 34%，市场整体只升约 10%。对做 IFA 的前线，含义有三：其一，头部公司的资源与产品节奏会继续向经纪侧倾斜；其二，大中华区业务被收进同一个平台，跨境（内地客）产品与服务的协同会在 2027 年加速；其三，新 CEO 的 KPI 已写在公开数据里，谈判时你有可引用的数字。",
-      "sourceLabel": "香港永明金融新聞稿（美通社轉發）；經紀渠道數據引 Insurance Business Asia 引保監局臨時統計",
-      "sourceTier": "insurer",
-      "tags": [
-        "永明金融",
-        "人事任命",
-        "經紀渠道",
-        "大中華區",
-        "新造業務"
-      ],
-      "themes": [
-        "people",
-        "distribution",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-07T11:15:00+08:00",
-      "effectiveAt": "",
-      "score": 78,
-      "originalUrl": "https://www.prnewswire.com/apac/zh/news-releases/sunlife-302958784.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261207-ceo-greater-china-appointments",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "insuranceasia-20261207-2027-overlapping-risks-underwriting",
-      "title": "2027 年風險交疊：單一事件跨多險種觸發索償　AI 代理責任成保單空白",
-      "summary": "Insurance Asia 綜合 DAC Beachcroft 與 Sollers 兩份 11 月報告指出，2027 年險企最大壓力來自「風險交疊」：單一事件可同時觸發財險、工程險、營業中斷、網絡與責任險索償，數據中心、戰爭與極端天氣都是例子。另指現有網絡保單並非為企業自建 AI 代理而設，代理造成他人損害的責任可能落入專業責任險而非網絡險；成本上升與技術落差則推動小型險企併購。",
-      "why": "這篇把「AI 風險」從抽象話題拉回保單條款：客戶若自行部署 AI 代理，出事的責任可能不在網絡險而在專業責任險，中間存在明顯空白。對做企業客與高淨值客的前線，這是繼網絡安全外洩潮之後，第二個可以用「保單定義」切入的風險管理話題——不是賣新產品，而是先確認現有保單賠不賠。",
-      "sourceLabel": "Insurance Asia（引 DAC Beachcroft、Sollers Consulting 報告）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "2027展望",
-        "風險交疊",
-        "AI代理",
-        "專業責任險",
-        "數據中心"
-      ],
-      "themes": [
-        "uw",
-        "ai",
-        "climate"
-      ],
-      "publishedAt": "2026-12-07T09:30:00+08:00",
-      "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://insuranceasia.com/insurance/expert-opinion/can-insurers-keep-pace-risks-collide-in-2027",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261207-2027-overlapping-risks-underwriting",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "insuranceasia-20261207-howden-state-sponsored-sabotage",
-      "title": "Howden 推關鍵基建專項保單　刪「五強國」除外、把國家級破壞納入保障",
-      "summary": "保險經紀 Howden 公布新的恐怖主義與破壞活動專項條款，針對海底電纜、管道與離岸設施等關鍵基建，刪除標準政治暴力保單中的「Five Powers」除外條款（中、法、俄、英、美五國中兩國以上交戰即不賠），並擴大「破壞活動」定義至外國政府、情報機構及其代理人的蓄意破壞。Howden 稱此舉針對落於恐怖主義與宣戰之間灰色地帶的現代地緣威脅。",
-      "why": "「五強國除外」長期是政治暴力險最關鍵的一條免責，刪掉它意味著承保人願意承擔大國衝突場景——這是市場對地緣風險定價轉變的訊號，也牽動再保與資本市場。對香港的意義在於基建與航運相關客戶（碼頭、數據中心、跨境管道）的保障邊界正在被重新定義，而本地市場仍多沿用舊條款。",
-      "sourceLabel": "Insurance Asia（引 Howden 公告）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "Howden",
-        "政治暴力險",
-        "關鍵基建",
-        "五強國除外",
-        "地緣風險"
-      ],
-      "themes": [
-        "marine",
-        "underwriting",
-        "capital"
-      ],
-      "publishedAt": "2026-12-07T05:15:00+08:00",
-      "effectiveAt": "",
-      "score": 64,
-      "originalUrl": "https://insuranceasia.com/insurance/news/howden-expands-insurance-coverage-state-sponsored-sabotage",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261207-howden-state-sponsored-sabotage",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
       }
     },
     {
@@ -484,6 +488,38 @@
       }
     },
     {
+      "id": "govhk-20261207-mpf-full-portability-phase1",
+      "title": "強積金「全自由行」首階段 12 月 21 日實施　約 100 萬新聘僱員受惠　次階段草案目標 2027 年中提交",
+      "summary": "財經事務及庫務局副局長陳浩濂 12 月 7 日在立法會財經事務委員會表示，強積金「全自由行」首階段已刊憲，將於 12 月 21 日實施，約 100 萬名 2025 年 5 月 1 日或之後入職的新聘僱員可把僱主強制性供款轉移至自選計劃；涵蓋現有僱員的次階段須設僱主供款專項帳戶處理對沖，目標 2027 年年中向立法會提交條例草案。當局指「半自由行」累計轉移逾 110 萬宗、涉約 600 億元。",
+      "why": "這是強積金制度十年來最大的一次可攜性改革，時間表由「研究」變成「兩星期後落地」。對前線的意義不在產品，而在客戶對話的入口：12 月 21 日後新入職客戶的僱主供款可自由轉移，整合舊戶口、檢視基金選擇的需求會在 2027 年第一季集中爆發，而次階段一旦提交草案，現有 260 萬名僱員的對沖與轉移安排將成為退休規劃討論的主軸。",
+      "sourceLabel": "香港特區政府新聞公報（財經事務及庫務局副局長陳浩濂立法會發言全文）",
+      "sourceTier": "official",
+      "tags": [
+        "強積金",
+        "全自由行",
+        "積金易",
+        "退休保障",
+        "對沖"
+      ],
+      "themes": [
+        "retirement",
+        "regulation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-07T14:38:00+08:00",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/07/P2026120700426.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261207-mpf-full-portability-phase1",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
       "id": "icac-mpf-intermediary-jailed-40-months-20261126",
       "title": "强积金中介人伪造「移居内地」证明助客提早提取 460 万　判囚 40 个月",
       "summary": "廉政公署 11 月 26 日公布：37 岁强积金中介人、富卫人寿（百慕达）时任保险代理黄锦辉，串同三名客户以虚假法定声明及证明文件，讹称移居中国内地并永久离开香港，向永明信托申请提早提取强积金共约 460 万港元，在区域法院被判囚 40 个月；三名客户判囚 12 至 16 个月、缓刑两年。法官指案件涉庞大公众利益、严重损害强积金制度，被告为金钱利益犯案、违反诚信并主导整个计划，须即时监禁。廉署已申请充公其犯罪得益，积金局、富卫及永明信托在调查中提供协助。",
@@ -608,38 +644,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "govhk-digital-platform-workers-bill-20261127",
-      "title": "《数码平台工作者补偿条例草案》刊宪　营运商须购强制工伤补偿保险、12 月 9 日立法会首读",
-      "summary": "政府 11 月 27 日刊宪《数码平台工作者补偿条例草案》，首次为餐饮及货品送递的平台工作者设工伤补偿：营运商须购买强制工伤补偿保险、通报意外并备存纪录；病假钱按受伤前 90 日工时三级、最长 12 个月。草案 12 月 9 日提交立法会首读及二读，通过后分阶段实施。",
-      "why": "这是香港第一次把「平台经济」写进法定工伤补偿，而且补偿责任落在营运商、必须靠保险承担——等于新开了一条强制保险的需求线。对做企业/团体险的同事，外送平台、物流承包商会陆续要问「这份保险怎么买」；对个人代理，客户问「外卖员有没有保障」时，答案要准确。",
-      "sourceLabel": "香港特区政府新闻公报（劳工处）",
-      "sourceTier": "official",
-      "tags": [
-        "数码平台工作者",
-        "工伤补偿",
-        "强制保险",
-        "外卖员",
-        "立法会"
-      ],
-      "themes": [
-        "reg",
-        "hong-kong",
-        "product"
-      ],
-      "publishedAt": "2026-11-27T09:00:00+08:00",
-      "effectiveAt": "",
-      "score": 85,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-digital-platform-workers-bill-20261127",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 3
       }
     }
   ]
