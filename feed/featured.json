@@ -1,9 +1,200 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-09T11:07:55Z",
+  "generatedAt": "2026-12-09T13:12:57Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "artemis-20261209-adgm-synthetic-sidecar-ils",
+      "title": "阿布扎比 ADGM 表态建本地 ILS 市场：合成侧挂车入规、下一步咨询巨灾债券 [EN原文]",
+      "summary": "阿布扎比全球市场（ADGM）金融服务监管局（FSRA）在最新咨询文件中重申发展本地保险相连证券（ILS）市场的承诺，将「合成侧挂车」（synthetic sidecar）保留在拟议框架内——该结构挂在保司自身资产负债表上、由第三方资本出资，监管方称可低成本转移风险、提升资本效率与资管容量。FSRA 采取分阶段修规，下一步将就涵盖巨灾债券等工具的更完整 ILS 制度另行咨询，并邀请市场就未来咨询议题提出意见。此前一年，FSRA 就保险与再保监管框架更新征集意见，回应普遍支持。",
+      "why": "中东监管把 ILS 从「招商引资口号」推到「写进咨询文件的具体结构」，抢的是同一批发行人与机构资本。香港 2021 年起有 ILS 资助计划、资助期延至 2028，并研究专属自保与 PCC 架构；若阿布扎比先出完整制度（含巨灾债与合成侧挂车），区域发行人会多一个选项。对本地从业者，这是一个观察窗口：香港的 ILS 政策节奏能否跟上。",
+      "sourceLabel": "Artemis（ILS 专业媒体，2026-12-09）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "阿布扎比",
+        "ADGM",
+        "ILS",
+        "合成侧挂车",
+        "巨灾债券"
+      ],
+      "themes": [
+        "ils",
+        "regulation",
+        "capital"
+      ],
+      "publishedAt": "2026-12-09T20:30:00+08:00",
+      "effectiveAt": "",
+      "score": 62,
+      "originalUrl": "https://www.artemis.bm/news/abu-dhabi-regulator-committed-to-development-of-local-insurance-linked-securities-market/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261209-adgm-synthetic-sidecar-ils",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 0,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "scmp-20261209-carried-interest-tax-break",
+      "title": "立法会通过附带权益税务宽减　基金与家办人员绩效酬金免薪俸税　追溯至 2025 年 4 月 [EN原文]",
+      "summary": "香港立法会 12 月 9 日三读通过附带权益（carried interest）税务宽减法案：对冲基金、家族办公室等资产管理机构人员的绩效挂钩酬金，无须缴纳薪俸税，待行政长官签署后生效，并追溯至 2025 年 4 月。财经事务及库务局局长许正宇称，措施有助吸引更多基金与家办落户、把更多全球资本放在香港管理。法案 6 月首次刊宪，同时把税务豁免范围扩至黄金与数字资产。报道引波士顿咨询 5 月报告：香港去年跨境财富规模 2.95 万亿美元，以 0.01 万亿美元之差超越瑞士成全球最大跨境财富中心。罗兵咸永道（PwC）认为扩阔资产类别对家办尤具意义。",
+      "why": "这是香港抢家办与基金管理人的「税后到手」级筹码，不是宣传口号：绩效酬金免薪俸税，直接改变合伙人留在香港的成本。对做高客的 IFA，客户结构里基金合伙人、家办二代的比例会继续上升，而这类客户的决策顺序是「税务身份→资产架构→保险工具」，保险排在第三步。谁先把前两步的对话能力补上，谁才拿得到第三步的额度。",
+      "sourceLabel": "南华早报（2026-12-09）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "附带权益",
+        "家族办公室",
+        "税务宽减",
+        "立法会",
+        "跨境财富中心"
+      ],
+      "themes": [
+        "family-office",
+        "taxation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-09T19:00:00+08:00",
+      "effectiveAt": "",
+      "score": 72,
+      "originalUrl": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261209-carried-interest-tax-break",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "artemis-20261209-allianz-sconset-re-ii-231m",
+      "title": "安联设第二只寿险与年金侧挂车 Sconset Re II　日本 T&D 承诺最多 2.31 亿美元 [EN原文]",
+      "summary": "安联已在百慕大注册成立第二只寿险与年金再保侧挂车 Sconset Re II（Sconset Re II Ltd），承接安联北美寿险子公司 Allianz Life 分出的部分固定指数年金（FIA）业务；母公司为 Sconset Reinsurance II Holdings, L.P.。日本 T&D 控股全资子公司 T&D United Capital 已获董事会批准，最多出资 2.31 亿美元（约 371 亿日元），仍待监管批准。首只 Sconset Re 曾承接 40 亿美元 FIA 风险，并由安联旗下 PIMCO 等提供资产管理支持。报道指寿险侧挂车在全球持续扩张，成为再保人与机构资本对接的新通道。",
+      "why": "ILS 不只有巨灾：寿险与年金的长寿、利率风险正在被做成可交易的侧挂车，日本保险集团的钱直接买这一层。对香港的含义是，ILS 生态若只盯巨灾债券，会错过寿险与年金这块更大的资产端需求；对 IFA 的含义是间接但真实——当保证结构与再保成本由第三方资本定价，产品端的「保证」会更贴近市场利率，而不是销售会议上的演示数字。",
+      "sourceLabel": "Artemis（ILS 专业媒体，2026-12-09）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "安联",
+        "侧挂车",
+        "寿险再保",
+        "固定指数年金",
+        "T&D"
+      ],
+      "themes": [
+        "ils",
+        "reinsurance",
+        "capital"
+      ],
+      "publishedAt": "2026-12-09T19:00:00+08:00",
+      "effectiveAt": "",
+      "score": 66,
+      "originalUrl": "https://www.artemis.bm/news/allianz-gets-up-to-231m-investment-from-td-for-sconset-re-ii-life-reinsurance-sidecar/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261209-allianz-sconset-re-ii-231m",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "ian-20261209-irdai-commission-caps-phased",
+      "title": "印度 IRDAI 传放宽分销改革：拟提高佣金上限、改分阶段推行 [EN原文]",
+      "summary": "InsuranceAsia News 12 月 9 日引述报道称，印度保险监管及发展局（IRDAI）正考虑稀释其分销改革方案，包括提高佣金上限、并把推行改为分阶段。原文正文需订阅，具体上限水平、生效时间与受影响的渠道类别均未公开，此条按标题级事实记录。",
+      "why": "亚洲主要市场对佣金的态度，是香港 IFA 佣金讨论的外部参照。若印度从「压佣金」转向「提高上限＋分阶段」，说明监管更在意渠道生存能力与落地可行性，而不是单纯压价。对本地团队的实际用处：讨论佣金与费用披露时，可以拿区域案例说明「透明化」与「归零」不是同一件事。",
+      "sourceLabel": "InsuranceAsia News（2026-12-09，正文付费）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "IRDAI",
+        "印度",
+        "佣金上限",
+        "分销改革",
+        "监管"
+      ],
+      "themes": [
+        "distribution",
+        "regulation",
+        "asia"
+      ],
+      "publishedAt": "2026-12-09T17:45:00+08:00",
+      "effectiveAt": "",
+      "score": 58,
+      "originalUrl": "https://insuranceasianews.com/irdai-considering-diluting-distribution-overhaul-proposal-including-higher-commission-caps-phased-rollout-report/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261209-irdai-commission-caps-phased",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ian-20261209-munich-re-cyber-recovery",
+      "title": "慕尼黑再保险遭网络攻击　正逐步恢复线上服务 [EN原文]",
+      "summary": "InsuranceAsia News 12 月 9 日报道，慕尼黑再保险（Munich Re）在遭受网络攻击后正恢复线上服务。原文正文需订阅，受影响系统范围、是否涉及客户或理赔数据、以及是否已通报监管机构等细节均未公开。此条仅按标题级事实记录，细节待补。",
+      "why": "保监局行政总监张云正 12 月 2 日才在 Insurtech Insights Asia 公开说行业网络韧性落后、要加快整改；一周后全球最大再保之一被攻，说明这不是中小机构的问题。对本地 IFA 的直接提醒：客户资料、建议书与电子签名平台大多外包给第三方，供应链风险必须写进年度检视，而不是只做内部员工培训。",
+      "sourceLabel": "InsuranceAsia News（2026-12-09，正文付费）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "慕尼黑再保险",
+        "网络攻击",
+        "网络韧性",
+        "第三方风险"
+      ],
+      "themes": [
+        "cyber",
+        "reinsurance",
+        "governance"
+      ],
+      "publishedAt": "2026-12-09T07:56:00+08:00",
+      "effectiveAt": "",
+      "score": 60,
+      "originalUrl": "https://insuranceasianews.com/munich-re-restoring-online-services-after-cyber-attacks/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261209-munich-re-cyber-recovery",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "falcon-20261209-thomas-yau-distribution",
+      "title": "Falcon Insurance 聘大新保险分销主管 Thomas Yau　统领本地分销、核保与业务发展　1 月 4 日履新 [EN原文]",
+      "summary": "据 InsuranceAsia News 12 月 9 日报道，Fairfax Financial Holdings 全资持有的 Falcon Insurance（香港）已任命 Thomas Yau 出任高级职位，负责分销、核保、业务发展及保单行政（原文摘要表述），2027 年 1 月 4 日履新。Yau 现任大新保险（Dah Sing Insurance）分销主管。原文正文需订阅，具体职衔与汇报线未公开。",
+      "why": "中小型本地险企把分销、核保与业务发展收进同一人手上，是典型的「少层级、快决策」打法——目的通常是压缩产品上线与报价时间，抢 IFA 渠道的份额。对前线意味着对接人更集中，谈定制与额度的路径更短；风险是单点依赖，一旦人事再变，合作关系要重来。",
+      "sourceLabel": "InsuranceAsia News（2026-12-09，正文付费）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "Falcon Insurance",
+        "人事",
+        "分销",
+        "Fairfax",
+        "香港"
+      ],
+      "themes": [
+        "people",
+        "distribution",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-09T06:00:00+08:00",
+      "effectiveAt": "",
+      "score": 62,
+      "originalUrl": "https://insuranceasianews.com/hong-kongs-falcon-insurance-taps-thomas-yau-as-head-of-local-distribution/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=falcon-20261209-thomas-yau-distribution",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
     {
       "id": "blue-20261209-gowealth-guaranteed-savings",
       "title": "Blue 推 GoWealthGuaranteed 趸缴储蓄：25 年期现金价值全期保证、无非保证红利　主打经纪渠道",
@@ -135,99 +326,34 @@
       }
     },
     {
-      "id": "fwd-private-20261208-singapore-family-office",
-      "title": "FWD Private 瞄准新加坡家办客：家办五年增五倍　亚洲高净值仅 15-20% 把寿险纳入财富规划 [EN原文]",
-      "summary": "FWD Private 计划 2027 年深化与新加坡服务高净值客户的独立经纪及理财顾问合作。新加坡单一家办数目由 2020 年约 400 间增至 2025 年底逾 2,000 间（金管局书面答复），麦肯锡 2026 年 8 月报告则指仅 15-20% 亚洲高净值人士把寿险纳入财富规划。关键变数是金管局正检讨是否把保险产品纳入家办税务优惠计划的指定投资清单（2025 年 2 月时不合资格，未公布时间表）。FWD Private 新加坡分行现有 Imperial Fortune (SG) 与 Imperial Wealth (SG) 两款指数型万能寿险；集团百慕大业务曾签发 3.18 亿美元单一保单创健力士纪录。",
-      "why": "家办赛道正从「投资管理」转向「财富传承 + 寿险」，且明确以经纪/IFA 为分销载体。若金管局把保险纳入家办税务优惠的指定投资清单，港新两地高客的架构设计会出现新的可比方案——对做跨境高客的 IFA 是提前布局窗口，而不是等政策落地才补课。",
-      "sourceLabel": "Insurance Business Asia [EN原文]",
-      "sourceTier": "media",
+      "id": "hkma-20261202-joint-warning-data-breach-scams",
+      "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
+      "summary": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。",
+      "why": "这是本轮外泄事件中规格最高的官方口径（四局联合），也是唯一可以直接拿给客户看的文本。要点：风险已从「资料外泄」转向「用外泄资料做二次诈骗」，且监管明讲金融机构要「公平待客、及时协助」——客户若在自家保司出事，这条可作沟通依据。",
+      "sourceLabel": "香港金融管理局（与证监会、保监局、积金局联合发布）",
+      "sourceTier": "official",
       "tags": [
-        "FWD Private",
-        "家族办公室",
-        "高净值",
-        "指数型万能寿险",
-        "新加坡"
+        "资料外泄",
+        "诈骗",
+        "四局联合",
+        "网络韧性",
+        "客户沟通"
       ],
       "themes": [
-        "family-office",
-        "hnw",
-        "life-insurance",
-        "cross-border"
+        "cyber",
+        "fraud",
+        "regulation"
       ],
-      "publishedAt": "2026-12-08T21:55:00+08:00",
+      "publishedAt": "2026-12-02",
       "effectiveAt": "",
-      "score": 72,
-      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/fwd-private-courts-singapore-hnw-brokers-as-family-office-life-insurance-market-accelerates-600305.aspx",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fwd-private-20261208-singapore-family-office",
+      "score": 90,
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261202-joint-warning-data-breach-scams",
       "verifyStatus": "verified",
       "rolesImpact": {
-        "front": 1,
+        "front": 3,
         "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "fitch-20261208-hk-life-premium-financing-lapse-liquidity",
-      "title": "惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]",
-      "summary": "惠誉 12 月 8 日评论指，2026 上半年港寿险保费融资占新造保费回升至 36%（2024 年约 12%），支撑新业务，但会抬升退保与流动性风险。传统用户以高净值长期分红保单为主，抗息能力较强；现更多透过银行理财与家族传承包装卖给零售客，负担能力与保证金缓冲较弱。利率急升会压缩保单预期回报与借贷成本利差，促发提前退保或转单；境外低息货币（如瑞郎）融资更添汇兑与 LTV 触发风险。保监局与金管局已启动联合查察，并点名个别产品杠杆逾 9 倍、门槛下移吸中产。惠誉认为其评级险企流动性仍健康、暂不预期退保率显著超定价假设，但会按敞口规模与压力测试质素跟踪。",
-      "why": "这不是旧闻复读：评级机构把保监局已公布的 36% 占比，翻译成对寿险资产负债表的具体压力路径——零售化 → 集群退保 → 流动性。对 IFA 最有用的是「谁更危险」的分层：高净值 + 港币贷美元保单仍相对稳；零售 + 境外低息货币贷才是投诉与声誉风险的高发区。联合查察未出结果前，销售端已可主动收紧合适性话术。",
-      "sourceLabel": "Fitch Ratings 非评级行动评论（Hong Kong, 08 Dec 2026）[EN原文]",
-      "sourceTier": "pro",
-      "tags": [
-        "保费融资",
-        "惠誉",
-        "退保风险",
-        "流动性",
-        "联合查察"
-      ],
-      "themes": [
-        "premium-financing",
-        "lapse-risk",
-        "liquidity"
-      ],
-      "publishedAt": "2026-12-08T13:50:00+08:00",
-      "effectiveAt": "",
-      "score": 82,
-      "originalUrl": "https://www.fitchratings.com/research/banks/hong-kong-life-insurers-face-lapse-liquidity-risk-from-premium-financing-rebound-08-12-2026",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fitch-20261208-hk-life-premium-financing-lapse-liquidity",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "lockton-20261208-james-brown-hk-mse-asia",
-      "title": "Lockton 调伦敦 James Brown 赴港任亚太市场策略与互动副主管 [EN原文]",
-      "summary": "Lockton 12 月 8 日宣布，任命现任英国市场策略与互动（MSE）主管 James Brown 为亚太 MSE 副主管，将由伦敦迁驻香港，向亚太区首席运营官 Philip Corrigan 汇报。Brown 2023 年加入 Lockton 伦敦，此前在 Gallagher 任职逾六年、官至 market manager。职责包括发展与保险公司及战略伙伴关系、加强区域协调与跨市场协作。亚太 CEO Tony Hardy 称这是对区域能力的再投资。此举延续 Lockton 近月在亚太的人事扩张（运输理赔、区域运营、信用、增长官等）。",
-      "why": "经纪行把伦敦市场对接能力搬到香港，信号是亚太放款与再保关系要本地化决策。对中小 IFA/经纪，意味着 Lockton 与保司的区域谈判位可能更集中，大型商业险与专项业务的「谁能拿到额度」会更取决于香港节点的关系网。",
-      "sourceLabel": "(Re)in Asia / InsuranceAsia News [EN原文]",
-      "sourceTier": "pro",
-      "tags": [
-        "Lockton",
-        "人事",
-        "经纪",
-        "亚太",
-        "市场策略"
-      ],
-      "themes": [
-        "people",
-        "brokerage",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-08T09:59:00+08:00",
-      "effectiveAt": "",
-      "score": 72,
-      "originalUrl": "https://reinasia.com/locktons-james-brown-to-relocate-to-hong-kong-as-deputy-head-of-mse-for-asia/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=lockton-20261208-james-brown-hk-mse-asia",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
+        "lead": 3,
         "cross": 2
       }
     },
@@ -262,102 +388,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "hkma-20261207-offshore-rmb-7day-liquidity-tender",
-      "title": "金管局推离岸人民币 7 日流动资金招标　额度 100 亿元　12 月 23 日起每周一次",
-      "summary": "金管局 12 月 7 日宣布推出离岸人民币（RMB）7 日流动资金招标机制，为认可机构提供常设短端人民币流动性渠道。总额度人民币 100 亿元；自 2026 年 12 月 23 日起每周一次竞争性招标，中标机构透过债务工具中央结算系统三方回购取得 7 日资金。金管局称资金来自与人民银行的常设安排；招标时间表按季公布。参与者须为人民币业务流动资金安排的参加行，并已完成三方回购实操或演练。运作细节见金管局通函（BRDR 20261202-2-EN）。",
-      "why": "对保险业的间接含义大于直接含义：离岸人民币短端流动性制度化，有助稳定人民币计价资产与负债的融资环境，也会影响银行提供人民币相关财富与保费安排的成本曲线。做多币种储蓄/年金与跨境资产配置时，这是资金面背景板，不是产品新闻。",
-      "sourceLabel": "香港金融管理局新闻稿",
-      "sourceTier": "official",
-      "tags": [
-        "金管局",
-        "离岸人民币",
-        "流动性",
-        "招标",
-        "多币种"
-      ],
-      "themes": [
-        "rmb",
-        "liquidity",
-        "hkma"
-      ],
-      "publishedAt": "2026-12-07T17:00:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261207-offshore-rmb-7day-liquidity-tender",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "stheadline-20261207-bct-mpf-switching-surge",
-      "title": "美股急挫後首個交易日　BCT 強積金成員單日轉換宗數飆 102%",
-      "summary": "BCT 強積金數據顯示，11 月 20 日美股三大指數急挫後，緊接的 11 月 23 日成員基金轉換宗數較今年首 11 個月日均水平升 102%；11 月整體轉換金額按月增約 18%，涉及轉換的成員人數及宗數分別升約 1% 及 11%。同期 AQUMON MPF 綜合基金指數加通脹指數回報為 -2.34%，美股基金逆市受捧、亞洲股票基金錄淨流出。",
-      "why": "這組數據說明香港強積金成員的行為模式：壞消息一出即集體檢視組合，但資金反而流入剛下跌的美股基金——是「趁跌加倉」而非避險。這對前線有雙重用途：一是理解客戶在震盪市的真實反應，二是在「全自由行」放寬可轉移範圍後，這種高頻轉換行為會放大，適時的行為教練比選基金建議更有價值。",
-      "sourceLabel": "星島頭條（引 BCT 強積金、AQUMON 數據）",
-      "sourceTier": "media",
-      "tags": [
-        "強積金",
-        "BCT",
-        "基金轉換",
-        "美股",
-        "行為財務"
-      ],
-      "themes": [
-        "retirement",
-        "market",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-07T16:04:00+08:00",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://stheadline.com/investment/3645253/11%E6%9C%88%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C%E5%BE%8C%E4%BA%A4%E6%98%93%E6%97%A5-BCT%E5%BC%B7%E7%A9%8D%E9%87%91%E7%A8%B1%E6%88%90%E5%93%A1%E5%96%AE%E6%97%A5%E8%BD%89%E6%8F%9B%E9%A3%86102",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261207-bct-mpf-switching-surge",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "hkma-20261202-joint-warning-data-breach-scams",
-      "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
-      "summary": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。",
-      "why": "这是本轮外泄事件中规格最高的官方口径（四局联合），也是唯一可以直接拿给客户看的文本。要点：风险已从「资料外泄」转向「用外泄资料做二次诈骗」，且监管明讲金融机构要「公平待客、及时协助」——客户若在自家保司出事，这条可作沟通依据。",
-      "sourceLabel": "香港金融管理局（与证监会、保监局、积金局联合发布）",
-      "sourceTier": "official",
-      "tags": [
-        "资料外泄",
-        "诈骗",
-        "四局联合",
-        "网络韧性",
-        "客户沟通"
-      ],
-      "themes": [
-        "cyber",
-        "fraud",
-        "regulation"
-      ],
-      "publishedAt": "2026-12-02",
-      "effectiveAt": "",
-      "score": 90,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261202-joint-warning-data-breach-scams",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 3,
-        "cross": 2
       }
     },
     {
@@ -612,38 +642,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
-      }
-    },
-    {
-      "id": "govhk-20261206-baptist-hospital-cyber-incident",
-      "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
-      "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
-      "why": "醫療機構外洩與保司外洩同期發生，說明客戶眼中的「病歷保密」已不限於保險公司——私家醫院網站、醫生交表程式都是薄弱環節。衞生署援引《私營醫療機構條例》要求四周交報告，是醫療網絡合作、高端醫療產品溝通時可直接引用的合規案例。",
-      "sourceLabel": "香港特區政府新聞公報（衞生署）",
-      "sourceTier": "official",
-      "tags": [
-        "衞生署",
-        "香港浸信會醫院",
-        "網絡安全",
-        "私營醫療機構條例",
-        "病人資料"
-      ],
-      "themes": [
-        "cyber",
-        "health",
-        "compliance"
-      ],
-      "publishedAt": "2026-12-06T21:45:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261206-baptist-hospital-cyber-incident",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
       }
     }
   ]

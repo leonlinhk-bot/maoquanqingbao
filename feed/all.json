@@ -1,9 +1,93 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-09T11:07:55Z",
-  "itemCount": 1899,
+  "generatedAt": "2026-12-09T13:12:57Z",
+  "itemCount": 1905,
   "items": [
+    {
+      "id": "artemis-20261209-adgm-synthetic-sidecar-ils",
+      "title": "阿布扎比 ADGM 表态建本地 ILS 市场：合成侧挂车入规、下一步咨询巨灾债券 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "ils",
+        "regulation",
+        "capital"
+      ],
+      "publishedAt": "2026-12-09T20:30:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261209-adgm-synthetic-sidecar-ils",
+      "originalUrl": "https://www.artemis.bm/news/abu-dhabi-regulator-committed-to-development-of-local-insurance-linked-securities-market/"
+    },
+    {
+      "id": "scmp-20261209-carried-interest-tax-break",
+      "title": "立法会通过附带权益税务宽减　基金与家办人员绩效酬金免薪俸税　追溯至 2025 年 4 月 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "family-office",
+        "taxation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-09T19:00:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261209-carried-interest-tax-break",
+      "originalUrl": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest"
+    },
+    {
+      "id": "artemis-20261209-allianz-sconset-re-ii-231m",
+      "title": "安联设第二只寿险与年金侧挂车 Sconset Re II　日本 T&D 承诺最多 2.31 亿美元 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "ils",
+        "reinsurance",
+        "capital"
+      ],
+      "publishedAt": "2026-12-09T19:00:00+08:00",
+      "score": 66,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261209-allianz-sconset-re-ii-231m",
+      "originalUrl": "https://www.artemis.bm/news/allianz-gets-up-to-231m-investment-from-td-for-sconset-re-ii-life-reinsurance-sidecar/"
+    },
+    {
+      "id": "ian-20261209-irdai-commission-caps-phased",
+      "title": "印度 IRDAI 传放宽分销改革：拟提高佣金上限、改分阶段推行 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "distribution",
+        "regulation",
+        "asia"
+      ],
+      "publishedAt": "2026-12-09T17:45:00+08:00",
+      "score": 58,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261209-irdai-commission-caps-phased",
+      "originalUrl": "https://insuranceasianews.com/irdai-considering-diluting-distribution-overhaul-proposal-including-higher-commission-caps-phased-rollout-report/"
+    },
+    {
+      "id": "ian-20261209-munich-re-cyber-recovery",
+      "title": "慕尼黑再保险遭网络攻击　正逐步恢复线上服务 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "reinsurance",
+        "governance"
+      ],
+      "publishedAt": "2026-12-09T07:56:00+08:00",
+      "score": 60,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261209-munich-re-cyber-recovery",
+      "originalUrl": "https://insuranceasianews.com/munich-re-restoring-online-services-after-cyber-attacks/"
+    },
+    {
+      "id": "falcon-20261209-thomas-yau-distribution",
+      "title": "Falcon Insurance 聘大新保险分销主管 Thomas Yau　统领本地分销、核保与业务发展　1 月 4 日履新 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "people",
+        "distribution",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-09T06:00:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=falcon-20261209-thomas-yau-distribution",
+      "originalUrl": "https://insuranceasianews.com/hong-kongs-falcon-insurance-taps-thomas-yau-as-head-of-local-distribution/"
+    },
     {
       "id": "ia-20261209-annual-report-2025-26",
       "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
