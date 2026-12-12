@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-12T10:04:34Z",
+  "generatedAt": "2026-12-12T10:15:46Z",
   "itemCount": 20,
   "items": [
     {
@@ -32,6 +32,229 @@
         "front": 1,
         "midback": 3,
         "lead": 3,
+        "cross": 1
+      }
+    },
+    {
+      "id": "iaasia-20261211-taiwan-life-q3-comprehensive-income",
+      "title": "台湾五大寿险 Q3 综合损益大幅回落　债券评价损失、权益未实现利益缩水 [EN原文]",
+      "summary": "InsuranceAsia 引 CreditSights 报告《TW Lifers 3Q26》称，国泰、富邦、南山、新光、台湾人寿五家第三季综合损益按季大幅下滑：权益投资收益回归常态，美国利率上行带来债券评价损失并实现投资亏损。高毛利传统寿险销售减少，拖累新业务 CSM 增长，但 CSM 释放大致稳定。净值比继续改善；FVOCI 项下权益未实现利益在 10 至 11 月股市回调后明显缩水，公司称 11 月底仍为正数。CreditSights 预期 2027 年再投资收益上升可支撑经常性收益，但美台利差扩大会推高避险成本。",
+      "why": "台湾寿险是「高保证、长久期、重仓海外债」的典型，它的 Q3 报表就是香港分红险在利率上行期的压力测试预演：负债对本地利率敏感，资产对美息敏感。对 IFA 的用处是给客户一个不点名的旁证——保证与分红不是无限承诺，演示利率背后是资产端实打实的评价损益；也提醒团队，谈非保证利益时先讲资产端发生了什么。",
+      "sourceLabel": "InsuranceAsia（引 CreditSights，2026-12-10）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "台湾寿险",
+        "综合损益",
+        "债券评价",
+        "CSM",
+        "利率风险"
+      ],
+      "themes": [
+        "earnings",
+        "rates",
+        "asia"
+      ],
+      "publishedAt": "2026-12-11T06:00:00+08:00",
+      "effectiveAt": "",
+      "score": 60,
+      "originalUrl": "https://insuranceasia.com/insurance/news/taiwans-five-major-life-insurers-suffer-comprehensive-income-slump",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261211-taiwan-life-q3-comprehensive-income",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "artemis-20261211-hiscox-ocelot-re-425m",
+      "title": "Hiscox 拟发 4.25 亿美元 Ocelot Re 2027-1　历来最大巨灾债券、四档覆盖峰值风险临时再保 [EN原文]",
+      "summary": "Artemis 12 月 11 日报道，Hiscox 重回巨灾债券市场，目标 4.25 亿美元，经百慕大特殊目的保险人 Ocelot Re Ltd.（2027-1）发行，覆盖美国与加拿大命名风暴及地震的临时再保（retrocession），为该公司历来规模最大、结构最宽的一笔。四档票据分别提供年度聚合、单次事件、第三及后续事件保障，期限四年至 2030 年底，采用加权 PCS 行业损失指数触发，覆盖百慕大承保实体与劳合社 33、6104 组合。2023-1 的 1.25 亿美元保障今年底到期，本笔属替换加扩容。",
+      "why": "指数触发、多档结构、四年期，这是巨灾债券从「巨灾基金专属」变成主流再保采购工具的写法。香港 2021 年起有 ILS 制度、10 月首宗侧挂车上线、资助计划延至 2028；理解这类交易的结构与定价逻辑，才谈得上判断香港能不能做区域 ILS 发行中心，而不是停留在「欢迎来发债」。",
+      "sourceLabel": "Artemis（ILS 专业媒体，2026-12-11）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "Hiscox",
+        "巨灾债券",
+        "Ocelot Re",
+        "临时再保",
+        "ILS"
+      ],
+      "themes": [
+        "cat",
+        "ils",
+        "reinsurance"
+      ],
+      "publishedAt": "2026-12-11",
+      "effectiveAt": "",
+      "score": 62,
+      "originalUrl": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261211-hiscox-ocelot-re-425m",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 0,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "hkma-20261210-base-rate-4-5-fed-hike",
+      "title": "金管局上调基本利率至 4.5%：美联储 12 月再加息 25 基点　HIBOR 五日移动平均仍为 3.14% [EN原文]",
+      "summary": "金管局 12 月 10 日按预设公式把基本利率由 4.25% 上调 25 基点至 4.5%，跟随美联储 12 月 9 日（美国时间）上调联邦基金目标区间。按公式，基本利率取「联邦基金目标区间下限加 50 基点」（4.5%）与「隔夜及 1 个月 HIBOR 五日移动平均」（3.14%）两者较高者。即银行同业拆息与基准利率之间仍有约 136 基点差距，本地资金面尚未同步收紧。",
+      "why": "联系汇率下香港利率被动跟美，但 HIBOR 没同步，说明本地资金仍偏松。对 IFA 有三条直接传导：一是保费融资的浮动利率成本继续抬升，而上半年这类业务已占新单保费 36%，惠誉 12 月 8 日才警告零售化放大会放大退保与流动性风险；二是分红险非保证利益在利率上行期更难「演示即实现」，客户会追问实现率；三是资金转做定存与短债的诱因增加，储蓄险的对话要更早介入。",
+      "sourceLabel": "香港金管局新闻稿（2026-12-10）[EN原文]",
+      "sourceTier": "official",
+      "tags": [
+        "基本利率",
+        "美联储",
+        "HIBOR",
+        "保费融资",
+        "利率风险"
+      ],
+      "themes": [
+        "interest-rate",
+        "premium-financing"
+      ],
+      "publishedAt": "2026-12-10",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261210-base-rate-4-5-fed-hike",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "prudential-20261210-cantonese-voice-ai-challenge",
+      "title": "保诚与数码港「粤语语音 AI 挑战赛」收官　CreateCol 实时语音代理「Oak」夺冠　将进概念验证",
+      "summary": "保诚与数码港 12 月 10 日公布 6 月合办的「粤语语音 AI 挑战赛」结果：近 100 支队伍报名、30 余支进入网上赛、6 支晋身 11 月底现场总决赛；CreateCol Limited 的「Oak」夺冠并获现场观众票选「最受欢迎粤语 AI 语音奖」，方案结合语音识别、大语言模型与文字转语音做实时粤语互动。另有五家获优异奖，奖项于 Insurtech Insights Asia 2026 颁发。保诚为保监局「人工智能促进计划」核心参与保司之一。",
+      "why": "粤语语音是离前线最近的 AI 落地点：核保问答、销售录音质检、客服分流都靠它。但比赛冠军不等于可上线产品，官方口径也是「参与概念验证、探索商业合作」。对 IFA 的实际含义在未来 12 个月：保司若把粤语语音用在销售过程留痕与质检，团队的话术与录音规范要先立起来，而不是等系统上线才补。",
+      "sourceLabel": "保诚香港新闻稿（2026-12-10）",
+      "sourceTier": "insurer",
+      "tags": [
+        "保诚",
+        "数码港",
+        "粤语语音AI",
+        "Insurtech Insights",
+        "概念验证"
+      ],
+      "themes": [
+        "ai",
+        "insurtech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-10",
+      "effectiveAt": "",
+      "score": 76,
+      "originalUrl": "https://www.prudential.com.hk/tc/about-us/newsroom/prudential-and-cyberport-announce-winners/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=prudential-20261210-cantonese-voice-ai-challenge",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ian-20261210-japan-fsa-captive-regime",
+      "title": "日本 FSA 拟设「轻监管」再保险自保制度　最低资本 1,000 万日元（约 6.2 万美元）[EN原文]",
+      "summary": "InsuranceAsia News 12 月 10 日报道，日本金融厅（FSA）公布再保险专属自保（captive）制度草案，采「轻监管」取向，最低资本要求定为 1,000 万日元（约 6.2 万美元）；据该媒体 12 月 12 日周报，相关法案拟于明年 1 月国会常会提交。原文正文需订阅，资本计量细则、可承保风险范围与税务处理均未公开。",
+      "why": "亚洲主要市场正把专属自保做成「制度产品」。香港这边数目仍在个位数，保监局行政总监张云正 11 月才说「很快到双位数」；日本若以 6 万美元级门槛开闸，中小企与家办系企业的自保需求会被邻近市场先接走。对做跨境架构的同事，这是把日本与香港门槛、税务与资本要求放在同一张表上比较的时点。",
+      "sourceLabel": "InsuranceAsia News（2026-12-10，正文付费）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "日本",
+        "金融厅",
+        "专属自保",
+        "captive",
+        "最低资本"
+      ],
+      "themes": [
+        "captive",
+        "regulation",
+        "asia"
+      ],
+      "publishedAt": "2026-12-10",
+      "effectiveAt": "",
+      "score": 66,
+      "originalUrl": "https://insuranceasianews.com/japans-fsa-draft-proposes-us62000-minimum-capital-for-reinsurance-captives/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261210-japan-fsa-captive-regime",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "ian-20261210-peak-re-swiss-arm-sp-a-minus",
+      "title": "鼎睿再保险瑞士分支获标普 A- 评级　全球扩张推进 [EN原文]",
+      "summary": "InsuranceAsia News 12 月 10 日报道，标普全球评级向鼎睿再保险（Peak Re）的瑞士分支 Peak Reinsurance AG 授予 A- 评级，背景是公司推进全球扩张。原文正文需订阅，评级展望、资本支持安排与业务组合细节未公开。鼎睿总部在香港，由复星国际发起设立，是本地培育的全球再保人之一。",
+      "why": "香港要做区域再保中心，不能只有外来分支，要有「总部在港、评级在身」的本土再保人。瑞士分支拿到 A- 意味着它在欧洲与跨境业务上可用同一张评级名片投标。对前线是间接指标：本地再保生态越厚，保司在承保容量与产品条款上的弹性越大。另需留意，鼎睿联合创办人 Eckart Roth 12 月初离世，管理层与战略延续性值得跟踪。",
+      "sourceLabel": "InsuranceAsia News（2026-12-10，正文付费）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "鼎睿再保险",
+        "Peak Re",
+        "标普",
+        "评级",
+        "香港再保"
+      ],
+      "themes": [
+        "ratings",
+        "reinsurance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-10",
+      "effectiveAt": "",
+      "score": 68,
+      "originalUrl": "https://insuranceasianews.com/peak-res-swiss-arm-assigned-a-rating-by-sp-as-global-expansion-push-gains-momentum/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261210-peak-re-swiss-arm-sp-a-minus",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "artemis-20261210-morningstar-dbrs-2027-renewals",
+      "title": "晨星 DBRS：2027 年 1 月再保续保料再降至少 10%　守住附件点、把峰值风险交给第三方资本 [EN原文]",
+      "summary": "评级机构 Morningstar DBRS 12 月 10 日的市场展望判断，2027 年考验再保人的盈利能力而非资本实力：2026 年首三季全球巨灾保险损失约 920 亿美元，为 2019 年以来同期最低；单一事件损失超 100 亿美元已连续六个季度未出现，次生灾害（欧美强对流）占损失逾半。在 2026 年 1 月与年中分别降价约 12% 与 20% 后，预计 2027 年 1 月续保再降至少 10%，回到 2022 年水平。全球再保资本 2026 上半年创 6,880 亿美元纪录，第三方资本升 9% 至 1,470 亿美元。",
+      "why": "再保价格连续三年下行，短期对保司是成本利好，但也意味着条款在松动：低层与聚合保障的条件已自 2026 年年中起放宽。报告的建议是守住附件点、把峰值风险转给第三方资本。对产品端，巨灾与极端天气相关保障的定价与承保条件在 2027 年有松动空间；对风险端，条款松动期签下的保障，续保时必须重新核对，别把「今年保得到」当成「明年还在」。",
+      "sourceLabel": "Artemis 引 Morningstar DBRS 报告（2026-12-10）[EN原文]",
+      "sourceTier": "pro",
+      "tags": [
+        "再保险",
+        "续保",
+        "晨星DBRS",
+        "第三方资本",
+        "巨灾损失"
+      ],
+      "themes": [
+        "reinsurance",
+        "pricing",
+        "capital"
+      ],
+      "publishedAt": "2026-12-10",
+      "effectiveAt": "",
+      "score": 72,
+      "originalUrl": "https://www.artemis.bm/news/attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261210-morningstar-dbrs-2027-renewals",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
         "cross": 1
       }
     },
@@ -97,230 +320,6 @@
         "midback": 1,
         "lead": 2,
         "cross": 2
-      }
-    },
-    {
-      "id": "artemis-20261209-allianz-sconset-re-ii-231m",
-      "title": "安联设第二只寿险与年金侧挂车 Sconset Re II　日本 T&D 承诺最多 2.31 亿美元 [EN原文]",
-      "summary": "安联已在百慕大注册成立第二只寿险与年金再保侧挂车 Sconset Re II（Sconset Re II Ltd），承接安联北美寿险子公司 Allianz Life 分出的部分固定指数年金（FIA）业务；母公司为 Sconset Reinsurance II Holdings, L.P.。日本 T&D 控股全资子公司 T&D United Capital 已获董事会批准，最多出资 2.31 亿美元（约 371 亿日元），仍待监管批准。首只 Sconset Re 曾承接 40 亿美元 FIA 风险，并由安联旗下 PIMCO 等提供资产管理支持。报道指寿险侧挂车在全球持续扩张，成为再保人与机构资本对接的新通道。",
-      "why": "ILS 不只有巨灾：寿险与年金的长寿、利率风险正在被做成可交易的侧挂车，日本保险集团的钱直接买这一层。对香港的含义是，ILS 生态若只盯巨灾债券，会错过寿险与年金这块更大的资产端需求；对 IFA 的含义是间接但真实——当保证结构与再保成本由第三方资本定价，产品端的「保证」会更贴近市场利率，而不是销售会议上的演示数字。",
-      "sourceLabel": "Artemis（ILS 专业媒体，2026-12-09）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "安联",
-        "侧挂车",
-        "寿险再保",
-        "固定指数年金",
-        "T&D"
-      ],
-      "themes": [
-        "ils",
-        "reinsurance",
-        "capital"
-      ],
-      "publishedAt": "2026-12-09T19:00:00+08:00",
-      "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://www.artemis.bm/news/allianz-gets-up-to-231m-investment-from-td-for-sconset-re-ii-life-reinsurance-sidecar/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261209-allianz-sconset-re-ii-231m",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "ian-20261209-irdai-commission-caps-phased",
-      "title": "印度 IRDAI 传放宽分销改革：拟提高佣金上限、改分阶段推行 [EN原文]",
-      "summary": "InsuranceAsia News 12 月 9 日引述报道称，印度保险监管及发展局（IRDAI）正考虑稀释其分销改革方案，包括提高佣金上限、并把推行改为分阶段。原文正文需订阅，具体上限水平、生效时间与受影响的渠道类别均未公开，此条按标题级事实记录。",
-      "why": "亚洲主要市场对佣金的态度，是香港 IFA 佣金讨论的外部参照。若印度从「压佣金」转向「提高上限＋分阶段」，说明监管更在意渠道生存能力与落地可行性，而不是单纯压价。对本地团队的实际用处：讨论佣金与费用披露时，可以拿区域案例说明「透明化」与「归零」不是同一件事。",
-      "sourceLabel": "InsuranceAsia News（2026-12-09，正文付费）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "IRDAI",
-        "印度",
-        "佣金上限",
-        "分销改革",
-        "监管"
-      ],
-      "themes": [
-        "distribution",
-        "regulation",
-        "asia"
-      ],
-      "publishedAt": "2026-12-09T17:45:00+08:00",
-      "effectiveAt": "",
-      "score": 58,
-      "originalUrl": "https://insuranceasianews.com/irdai-considering-diluting-distribution-overhaul-proposal-including-higher-commission-caps-phased-rollout-report/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261209-irdai-commission-caps-phased",
-      "verifyStatus": "pending",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ian-20261209-munich-re-cyber-recovery",
-      "title": "慕尼黑再保险遭网络攻击　正逐步恢复线上服务 [EN原文]",
-      "summary": "InsuranceAsia News 12 月 9 日报道，慕尼黑再保险（Munich Re）在遭受网络攻击后正恢复线上服务。原文正文需订阅，受影响系统范围、是否涉及客户或理赔数据、以及是否已通报监管机构等细节均未公开。此条仅按标题级事实记录，细节待补。",
-      "why": "保监局行政总监张云正 12 月 2 日才在 Insurtech Insights Asia 公开说行业网络韧性落后、要加快整改；一周后全球最大再保之一被攻，说明这不是中小机构的问题。对本地 IFA 的直接提醒：客户资料、建议书与电子签名平台大多外包给第三方，供应链风险必须写进年度检视，而不是只做内部员工培训。",
-      "sourceLabel": "InsuranceAsia News（2026-12-09，正文付费）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "慕尼黑再保险",
-        "网络攻击",
-        "网络韧性",
-        "第三方风险"
-      ],
-      "themes": [
-        "cyber",
-        "reinsurance",
-        "governance"
-      ],
-      "publishedAt": "2026-12-09T07:56:00+08:00",
-      "effectiveAt": "",
-      "score": 60,
-      "originalUrl": "https://insuranceasianews.com/munich-re-restoring-online-services-after-cyber-attacks/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261209-munich-re-cyber-recovery",
-      "verifyStatus": "pending",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "falcon-20261209-thomas-yau-distribution",
-      "title": "Falcon Insurance 聘大新保险分销主管 Thomas Yau　统领本地分销、核保与业务发展　1 月 4 日履新 [EN原文]",
-      "summary": "据 InsuranceAsia News 12 月 9 日报道，Fairfax Financial Holdings 全资持有的 Falcon Insurance（香港）已任命 Thomas Yau 出任高级职位，负责分销、核保、业务发展及保单行政（原文摘要表述），2027 年 1 月 4 日履新。Yau 现任大新保险（Dah Sing Insurance）分销主管。原文正文需订阅，具体职衔与汇报线未公开。",
-      "why": "中小型本地险企把分销、核保与业务发展收进同一人手上，是典型的「少层级、快决策」打法——目的通常是压缩产品上线与报价时间，抢 IFA 渠道的份额。对前线意味着对接人更集中，谈定制与额度的路径更短；风险是单点依赖，一旦人事再变，合作关系要重来。",
-      "sourceLabel": "InsuranceAsia News（2026-12-09，正文付费）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "Falcon Insurance",
-        "人事",
-        "分销",
-        "Fairfax",
-        "香港"
-      ],
-      "themes": [
-        "people",
-        "distribution",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-09T06:00:00+08:00",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://insuranceasianews.com/hong-kongs-falcon-insurance-taps-thomas-yau-as-head-of-local-distribution/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=falcon-20261209-thomas-yau-distribution",
-      "verifyStatus": "pending",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "blue-20261209-gowealth-guaranteed-savings",
-      "title": "Blue 推 GoWealthGuaranteed 趸缴储蓄：25 年期现金价值全期保证、无非保证红利　主打经纪渠道",
-      "summary": "香港虚拟保险公司 Blue 12 月 9 日推出 GoWealthGuaranteed 储蓄保险计划（简称 GoGuaranteed），25 年保单期、单笔趸缴，全期现金价值固定于合约内、不设非保证红利，另设更换受保人/持有人、指定后备受保人及分拆保单等传承弹性（须审批）。同场推出八周年客户推广，并优化原有遗留讯息服务。Blue 经纪及合作分销主管 Mark Wong 表示，新计划强化公司的经纪分销渠道。实际保证水平以保单条款及建议书为准。",
-      "why": "虚拟险企开始做「全保证、长年期、趸缴」的类定存产品，并明确走经纪渠道——这是对传统保司分红险在「确定性」维度上的正面竞争。对 IFA 的用处：客户在「保证 vs 非保证」之间犹豫时，多了一个可量化参照；但 25 年锁定与提早退保的现金价值折让必须先讲清，否则日后投诉的风险落在中介身上。",
-      "sourceLabel": "Insurance Asia（引 Blue 产品公布）[EN原文]",
-      "sourceTier": "insurer",
-      "tags": [
-        "Blue",
-        "储蓄保险",
-        "保证回报",
-        "虚拟保险",
-        "经纪渠道"
-      ],
-      "themes": [
-        "savings",
-        "guaranteed-returns",
-        "virtual-insurer",
-        "broker-channel"
-      ],
-      "publishedAt": "2026-12-09T05:45:00+08:00",
-      "effectiveAt": "",
-      "score": 76,
-      "originalUrl": "https://insuranceasia.com/insurance/news/blue-expands-savings-insurance-portfolio-guaranteed-returns",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=blue-20261209-gowealth-guaranteed-savings",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "msamlin-20261209-kanata-re-cat-bond",
-      "title": "MS Amlin 首只巨灾债券超额认购五成至 1.5 亿美元　Kanata Re 2026-1 覆盖美加风暴地震与欧洲风灾 [EN原文]",
-      "summary": "Lloyd's 保险公司 MS Amlin 完成首只巨灾债券 Kanata Re 2026-1，规模由原定 1 亿美元上调 50% 至 1.5 亿美元，透过 Gallagher Re 的 Arthur Re 平台发行，提供四年期再保保障，覆盖美国命名风暴、美国与加拿大地震及欧洲风暴。集团在新加坡另有 2021 年起的 Phoenix Re 侧挂计划，经六次年度续期已增至 1.15 亿美元，2027 年新版本筹备中。债券名称取自日语「彼岸」，反映其由日本 MS&AD 保险集团持有。",
-      "why": "ILS/侧挂与巨灾债券的定价与超额认购情况，是亚洲再保供给与巨灾风险定价的先行指标。香港今年 10 月刚迎来首宗侧挂发行，观察这类交易能否延续到港，对做财产与巨灾再保的经纪有参考价值——续保谈判前先知道钱在往哪走。",
-      "sourceLabel": "Insurance Asia [EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "巨灾债券",
-        "MS Amlin",
-        "ILS",
-        "再保险",
-        "侧挂"
-      ],
-      "themes": [
-        "ils",
-        "reinsurance",
-        "cat-bond"
-      ],
-      "publishedAt": "2026-12-09T05:30:00+08:00",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://insuranceasia.com/insurance/news/ms-amlin-secures-150m-in-debut-catastrophe-bond",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=msamlin-20261209-kanata-re-cat-bond",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 2
-      }
-    },
-    {
-      "id": "ia-20261209-annual-report-2025-26",
-      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
-      "summary": "保监局 12 月 9 日发表《2025-26 年报》，主题为「巩固市场韧性 化为竞争优势」，称在宏观经济与地缘政治逆风下，透过审慎监管、行为监管、调查与纪律处分、市场推广及内部能力建设推动市场发展。主席姚建华指国家「十五五」规划把香港定位为国际金融、航运、贸易及创新科技中心，并须以高质人才枢纽为依托，推进「四中心一枢纽」。行政总监张云正表示，来年「行为与文化」应列优先——香港排名上升、吸引区域内客户，保司须推动有价值的产品设计，中介须与保单持有人建立终身关系。年报全文、摘要及动画版已上载官网。",
-      "why": "年报是全年监管取向的官方定调，比单条通函更能预示下一年的检查重点。今年把「行为与文化」写在最前，并点名「有价值的产品设计」与「中介与客户的终身关系」，意味着销售流程留痕、售后回访、产品价值审查会比往年更受关注。对 IFA 的直接含义：把「卖完就走」转成「可复查的长期服务」会是硬要求。",
-      "sourceLabel": "保险业监管局新闻稿（2026-12-09）[EN原文]",
-      "sourceTier": "official",
-      "tags": [
-        "保监局",
-        "年报",
-        "行为与文化",
-        "十五五",
-        "监管取向"
-      ],
-      "themes": [
-        "conduct-culture",
-        "annual-report",
-        "supervision"
-      ],
-      "publishedAt": "2026-12-09",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
       }
     },
     {
@@ -548,6 +547,38 @@
       }
     },
     {
+      "id": "ia-20261209-annual-report-2025-26",
+      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
+      "summary": "保监局 12 月 9 日发表《2025-26 年报》，主题为「巩固市场韧性 化为竞争优势」，称在宏观经济与地缘政治逆风下，透过审慎监管、行为监管、调查与纪律处分、市场推广及内部能力建设推动市场发展。主席姚建华指国家「十五五」规划把香港定位为国际金融、航运、贸易及创新科技中心，并须以高质人才枢纽为依托，推进「四中心一枢纽」。行政总监张云正表示，来年「行为与文化」应列优先——香港排名上升、吸引区域内客户，保司须推动有价值的产品设计，中介须与保单持有人建立终身关系。年报全文、摘要及动画版已上载官网。",
+      "why": "年报是全年监管取向的官方定调，比单条通函更能预示下一年的检查重点。今年把「行为与文化」写在最前，并点名「有价值的产品设计」与「中介与客户的终身关系」，意味着销售流程留痕、售后回访、产品价值审查会比往年更受关注。对 IFA 的直接含义：把「卖完就走」转成「可复查的长期服务」会是硬要求。",
+      "sourceLabel": "保险业监管局新闻稿（2026-12-09）[EN原文]",
+      "sourceTier": "official",
+      "tags": [
+        "保监局",
+        "年报",
+        "行为与文化",
+        "十五五",
+        "监管取向"
+      ],
+      "themes": [
+        "conduct-culture",
+        "annual-report",
+        "supervision"
+      ],
+      "publishedAt": "2026-12-09",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
       "id": "govhk-20261130-18-cyber-measures",
       "title": "港府公布 18 项强化网络安全措施　拟修例引入强制外泄通报与行政罚款",
       "summary": "政府 11 月 30 日公布 18 项措施，分四大范畴：强化防御（12 月起为政府部门高风险系统做 AI 保安扫描，并为中小企及非政府机构高风险系统提供一次性免费扫描；明年上半年推网络安全认证与威胁情报共享）、加强个人资料收集与保留要求、强化事故后处理、公众教育。其中四项需修例：订定资料保留时限政策、直接规管资料处理者、引入限时强制外泄通报、对违规者施加行政罚款，12 月 21 日先在立法会政制事务委员会咨询。",
@@ -608,38 +639,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
-      }
-    },
-    {
-      "id": "govhk-20261206-baptist-hospital-cyber-incident",
-      "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
-      "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
-      "why": "醫療機構外洩與保司外洩同期發生，說明客戶眼中的「病歷保密」已不限於保險公司——私家醫院網站、醫生交表程式都是薄弱環節。衞生署援引《私營醫療機構條例》要求四周交報告，是醫療網絡合作、高端醫療產品溝通時可直接引用的合規案例。",
-      "sourceLabel": "香港特區政府新聞公報（衞生署）",
-      "sourceTier": "official",
-      "tags": [
-        "衞生署",
-        "香港浸信會醫院",
-        "網絡安全",
-        "私營醫療機構條例",
-        "病人資料"
-      ],
-      "themes": [
-        "cyber",
-        "health",
-        "compliance"
-      ],
-      "publishedAt": "2026-12-06T21:45:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261206-baptist-hospital-cyber-incident",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
       }
     }
   ]

@@ -1,9 +1,106 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-12T10:04:34Z",
-  "itemCount": 1906,
+  "generatedAt": "2026-12-12T10:15:46Z",
+  "itemCount": 1913,
   "items": [
+    {
+      "id": "iaasia-20261211-taiwan-life-q3-comprehensive-income",
+      "title": "台湾五大寿险 Q3 综合损益大幅回落　债券评价损失、权益未实现利益缩水 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "earnings",
+        "rates",
+        "asia"
+      ],
+      "publishedAt": "2026-12-11T06:00:00+08:00",
+      "score": 60,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261211-taiwan-life-q3-comprehensive-income",
+      "originalUrl": "https://insuranceasia.com/insurance/news/taiwans-five-major-life-insurers-suffer-comprehensive-income-slump"
+    },
+    {
+      "id": "artemis-20261211-hiscox-ocelot-re-425m",
+      "title": "Hiscox 拟发 4.25 亿美元 Ocelot Re 2027-1　历来最大巨灾债券、四档覆盖峰值风险临时再保 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cat",
+        "ils",
+        "reinsurance"
+      ],
+      "publishedAt": "2026-12-11",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261211-hiscox-ocelot-re-425m",
+      "originalUrl": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/"
+    },
+    {
+      "id": "hkma-20261210-base-rate-4-5-fed-hike",
+      "title": "金管局上调基本利率至 4.5%：美联储 12 月再加息 25 基点　HIBOR 五日移动平均仍为 3.14% [EN原文]",
+      "sourceTier": "official",
+      "themes": [
+        "interest-rate",
+        "premium-financing"
+      ],
+      "publishedAt": "2026-12-10",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261210-base-rate-4-5-fed-hike",
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/"
+    },
+    {
+      "id": "prudential-20261210-cantonese-voice-ai-challenge",
+      "title": "保诚与数码港「粤语语音 AI 挑战赛」收官　CreateCol 实时语音代理「Oak」夺冠　将进概念验证",
+      "sourceTier": "insurer",
+      "themes": [
+        "ai",
+        "insurtech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-10",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=prudential-20261210-cantonese-voice-ai-challenge",
+      "originalUrl": "https://www.prudential.com.hk/tc/about-us/newsroom/prudential-and-cyberport-announce-winners/"
+    },
+    {
+      "id": "ian-20261210-japan-fsa-captive-regime",
+      "title": "日本 FSA 拟设「轻监管」再保险自保制度　最低资本 1,000 万日元（约 6.2 万美元）[EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "captive",
+        "regulation",
+        "asia"
+      ],
+      "publishedAt": "2026-12-10",
+      "score": 66,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261210-japan-fsa-captive-regime",
+      "originalUrl": "https://insuranceasianews.com/japans-fsa-draft-proposes-us62000-minimum-capital-for-reinsurance-captives/"
+    },
+    {
+      "id": "ian-20261210-peak-re-swiss-arm-sp-a-minus",
+      "title": "鼎睿再保险瑞士分支获标普 A- 评级　全球扩张推进 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "ratings",
+        "reinsurance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-10",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261210-peak-re-swiss-arm-sp-a-minus",
+      "originalUrl": "https://insuranceasianews.com/peak-res-swiss-arm-assigned-a-rating-by-sp-as-global-expansion-push-gains-momentum/"
+    },
+    {
+      "id": "artemis-20261210-morningstar-dbrs-2027-renewals",
+      "title": "晨星 DBRS：2027 年 1 月再保续保料再降至少 10%　守住附件点、把峰值风险交给第三方资本 [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "reinsurance",
+        "pricing",
+        "capital"
+      ],
+      "publishedAt": "2026-12-10",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261210-morningstar-dbrs-2027-renewals",
+      "originalUrl": "https://www.artemis.bm/news/attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs/"
+    },
     {
       "id": "ia-cir-20261211-gl36-revised",
       "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",

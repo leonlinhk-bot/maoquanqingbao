@@ -630,19 +630,19 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1906 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1906 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1913 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1913 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1906,
+    "totalItems": 1913,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 390,
+        "count": 391,
         "label": "监管一手"
       },
       {
         "tier": "insurer",
-        "count": 198,
+        "count": 199,
         "label": "保司公告"
       },
       {
@@ -652,12 +652,12 @@
       },
       {
         "tier": "media",
-        "count": 732,
+        "count": 736,
         "label": "媒体报道"
       },
       {
         "tier": "pro",
-        "count": 540,
+        "count": 541,
         "label": "专业解读"
       },
       {
@@ -741,7 +741,7 @@
       },
       {
         "theme": "reinsurance",
-        "count": 166,
+        "count": 169,
         "label": "再保险"
       },
       {
@@ -760,23 +760,23 @@
         "label": "跨境"
       },
       {
+        "theme": "ils",
+        "count": 112,
+        "label": "保险相连证券"
+      },
+      {
         "theme": "firm",
         "count": 112,
         "label": "保司"
       },
       {
-        "theme": "ils",
-        "count": 111,
-        "label": "保险相连证券"
-      },
-      {
         "theme": "ai",
-        "count": 109,
+        "count": 110,
         "label": "人工智能"
       },
       {
         "theme": "capital",
-        "count": 107,
+        "count": 108,
         "label": "capital"
       }
     ],

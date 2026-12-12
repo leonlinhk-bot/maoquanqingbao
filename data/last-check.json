@@ -1,156 +1,158 @@
 {
- "lastCheck": "2026-12-12T09:30:00+08:00",
+ "lastCheck": "2026-12-12T18:15:38+08:00",
  "sources": {
   "ia_press": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-09 21:08 ia-doc-watch（通函/指引 73 条无新增）；新闻稿 HTML 仍 CF 拦截，19:08 已入库 9/12 年报与 8/12 精神健康研究；本窗口无新稿"
+   "note": "2026-12-12 18:08 DS-fetch 新闻稿列表：最新仍为 9/12 年报，本窗口无新稿；通函/指引 ia-doc-watch 74 条无新增（11/12 GL36 已于 09:30 入库）"
   },
   "ia_circular": {
    "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-   "last": "2026-12-12T09:30:00+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "health": "ok",
-   "note": "2026-12-12 09:30 ia-doc-watch：新增 11/12 GL36 修订通函（已入库）；列表页经 DS-fetch 抓取，IA 站点仍 CF 403，PDF 由提取通道读文",
+   "note": "2026-12-12 18:08 DS-fetch 新闻稿列表：最新仍为 9/12 年报，本窗口无新稿；通函/指引 ia-doc-watch 74 条无新增（11/12 GL36 已于 09:30 入库）",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
   },
   "hkma_press": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "aia_news": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "manulife_news": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "prudential_news": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "axa_news": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "sunlife_news": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "insurance_asia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "insurance_business": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "scmp_insurance": {
    "url": "https://www.scmp.com/topics/insurance",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "nfra": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "family_office": {
    "url": "https://www.fstb.gov.hk/en/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "insurtech": {
    "url": "https://www.ia.org.hk/en/aboutus/task_force/",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "insuranceasianews": {
    "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 WP-API：新增 Falcon 人事、慕再网攻、IRDAI 佣金上限（均付费正文，标 pending）"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 WP-API：入库日本自保制度草案、鼎睿瑞士分支 A-（付费正文，标 pending）；人事周报各条已在库，未重复"
   },
   "artemis": {
    "url": "https://www.artemis.bm/news/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 RSS：新增 20:30 阿布扎比 ADGM ILS、19:00 安联 Sconset Re II，均已入库"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 RSS：入库晨星 DBRS 2027 续保展望、Hiscox 4.25 亿美元 Ocelot Re；其余同日巨灾债券（TD/Pelagos/Lancashire/AmFam）未逐条录"
   },
   "nfra_stats": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "ia": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-   "last": "2026-12-12T09:30:00+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-12 09:30 ia-doc-watch：新增 11/12 GL36 修订通函（已入库）；列表页经 DS-fetch 抓取，IA 站点仍 CF 403，PDF 由提取通道读文"
+   "note": "2026-12-12 18:08 DS-fetch 新闻稿列表：最新仍为 9/12 年报，本窗口无新稿；通函/指引 ia-doc-watch 74 条无新增（11/12 GL36 已于 09:30 入库）"
   },
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 新闻稿列表已抓取 352 条链接，无保险相关新稿"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 列表页：10/12 基本利率上调至 4.5%（已入库）；11/12 FPS x UnionPay 支付类，与保险无关未录"
   },
   "aia": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 新闻稿页无新稿（最新仍为 11 月）"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 新闻稿页最新仍为 11/21 全方位医疗伙伴，无新稿"
   },
   "manulife": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "health": "warn",
-   "note": "2026-12-09 21:08 新闻室返回 403，本轮未能核对；最近一条仍为 11/2026"
+   "note": "2026-12-12 18:08 新闻室连上（不再 403），最新仍为 11/16 后偿债券，无保险新稿"
   },
   "prudential": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 新闻室无 12 月新稿"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 新闻室：12/10 数码港粤语语音 AI 挑战赛得奖名单（已入库）"
   },
   "axa": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 新闻室最新为 12/07 基层医疗网络，已在库"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 新闻室最新为 12/07 基层及预防性医疗网络，已在库；InsuranceAsia 10/12 英文版同事件未重复"
   },
   "sunlife": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 新闻室返回 403，本轮未能核对"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 新闻室：12/10 135 周年庆典属企业宣传未录；12/07 高层任命已在库；11/30 资讯安全事件已于 12-02 入库"
   },
   "insuranceasia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 RSS：入库台湾五大寿险 Q3；AXA 医疗网络同 12/07 已入库事件、FWD Private 同 12/08 已入库、保监年报细读稿同 12/09 年报，均未重复"
   },
   "insurancebusinessmag": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 列表页：最新三条（FWD Private、精神健康、655k 追讨）均已在库"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 未取新稿（本轮以 InsuranceAsia/IAN RSS 覆盖）；无待补条目"
   },
   "scmp": {
    "url": "https://www.scmp.com/rss/92/feed",
-   "last": "2026-12-09T21:12:53+08:00",
-   "note": "2026-12-09 21:08 RSS：附带权益税务宽减已入库；Fitch 保费融资稿与 12-08 已入库条目同事件，未重复"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 RSS：NY 市长加税集会／港附带权益稿与 12-09 已入库立法会法案同事件，未重复"
   },
   "fstb": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00",
+   "note": "2026-12-12 18:08 由 govhk RSS 代检，无保险／家办新稿"
   },
   "hkfi": {
    "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "health": "warn",
-   "note": "2026-12-09 21:08 /en/media-centre/press-release 仍 404，站点改版待修 URL"
+   "note": "2026-12-12 18:08 /en/media-centre/press-release 仍 404，站点改版待修 URL"
   },
   "fsc": {
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
-   "last": "2026-12-09T21:12:53+08:00"
+   "last": "2026-12-12T18:15:38+08:00"
   },
   "govhk_press": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "health": "ok",
-   "note": "IA 新闻稿/执法消息的替代路径一"
+   "note": "2026-12-12 18:08 info.gov.hk RSS：12/11-12/12 公报无保险／家办相关"
   },
   "insuraim": {
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T18:15:38+08:00",
    "url": "https://insuraim.com/zh-HK/news",
    "health": "ok",
    "note": "IA 新闻稿/港媒转载的全文镜像，2026-11-24 起作为 IA 站点被拦时的核对通道"
