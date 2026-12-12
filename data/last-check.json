@@ -1,5 +1,5 @@
 {
- "lastCheck": "2026-12-09T21:12:53+08:00",
+ "lastCheck": "2026-12-12T09:30:00+08:00",
  "sources": {
   "ia_press": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
@@ -10,9 +10,9 @@
   },
   "ia_circular": {
    "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T09:30:00+08:00",
    "health": "ok",
-   "note": "2026-12-09 21:08 ia-doc-watch（通函/指引 73 条无新增）；新闻稿 HTML 仍 CF 拦截，19:08 已入库 9/12 年报与 8/12 精神健康研究；本窗口无新稿",
+   "note": "2026-12-12 09:30 ia-doc-watch：新增 11/12 GL36 修订通函（已入库）；列表页经 DS-fetch 抓取，IA 站点仍 CF 403，PDF 由提取通道读文",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
   },
   "hkma_press": {
@@ -79,10 +79,10 @@
   },
   "ia": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-   "last": "2026-12-09T21:12:53+08:00",
+   "last": "2026-12-12T09:30:00+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-09 21:08 ia-doc-watch（通函/指引 73 条无新增）；新闻稿 HTML 仍 CF 拦截，19:08 已入库 9/12 年报与 8/12 精神健康研究；本窗口无新稿"
+   "note": "2026-12-12 09:30 ia-doc-watch：新增 11/12 GL36 修订通函（已入库）；列表页经 DS-fetch 抓取，IA 站点仍 CF 403，PDF 由提取通道读文"
   },
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",

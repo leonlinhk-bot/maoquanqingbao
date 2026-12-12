@@ -1,9 +1,40 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-09T13:12:57Z",
+  "generatedAt": "2026-12-12T01:40:46Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "ia-cir-20261211-gl36-revised",
+      "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
+      "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
+      "why": "资本口径变化会传导到产品定价、分红与万能险的权益配置；前线不必读精算细节，但要预期2027年起保司产品与分红策略微调。",
+      "sourceLabel": "保监局规管通函 2026-12-11",
+      "sourceTier": "official",
+      "tags": [
+        "GL36",
+        "RBC",
+        "资本要求",
+        "基建投资"
+      ],
+      "themes": [
+        "reg",
+        "capital",
+        "rbc"
+      ],
+      "publishedAt": "2026-12-11T09:00:00+08:00",
+      "effectiveAt": "2026-12-31",
+      "score": 92,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cir-20261211-gl36-revised",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
+        "lead": 3,
+        "cross": 1
+      }
+    },
     {
       "id": "artemis-20261209-adgm-synthetic-sidecar-ils",
       "title": "阿布扎比 ADGM 表态建本地 ILS 市场：合成侧挂车入规、下一步咨询巨灾债券 [EN原文]",
@@ -293,39 +324,6 @@
       }
     },
     {
-      "id": "cpihk-20261204-silent-driver-clawback",
-      "title": "太保香港获判追回 65.5 万：车主撞车认罪却不报保险　通知条款属先决条件 [EN原文]",
-      "summary": "香港区域法院 12 月 4 日判令一名车主向中国太平洋保险（香港）偿还 655,463 港元。案情：2021 年 3 月沙田火炭路私家车切线撞的士，车主在警署警诫下承认不小心驾驶、其后在裁判法院认罪，但从未通知保险公司，保司 18 个月后才由对方律师信得知。保单第 18(b) 条要求事故后立即通知并转交索赔与传票，属先决条件。依《汽车保险（第三者风险）条例》，保司仍须先赔第三者：的士司机 28.8 万、乘客 20 万，另加自身律师费 16.7 万；法院逐项审查后认定金额合理，故可全额向违约车主追讨。",
-      "why": "这是一份可直接用于前线教育的本地判例：不报案的代价不只是被拒赔，还会被反向追讨全部赔款与讼费。对做车险与团体车队的同事，是最有说服力的「通知义务」教材——比讲条款有效得多。",
-      "sourceLabel": "Insurance Business Asia [EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "太保香港",
-        "车险",
-        "通知义务",
-        "追偿",
-        "区域法院"
-      ],
-      "themes": [
-        "claims",
-        "motor",
-        "litigation",
-        "policy-conditions"
-      ],
-      "publishedAt": "2026-12-08T22:33:00+08:00",
-      "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/legal-insights/confess-convict-vanish-insurer-claws-back-hk655000-from-silent-driver-600316.aspx",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cpihk-20261204-silent-driver-clawback",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
       "id": "hkma-20261202-joint-warning-data-breach-scams",
       "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
       "summary": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。",
@@ -550,38 +548,6 @@
       }
     },
     {
-      "id": "icac-mpf-intermediary-jailed-40-months-20261126",
-      "title": "强积金中介人伪造「移居内地」证明助客提早提取 460 万　判囚 40 个月",
-      "summary": "廉政公署 11 月 26 日公布：37 岁强积金中介人、富卫人寿（百慕达）时任保险代理黄锦辉，串同三名客户以虚假法定声明及证明文件，讹称移居中国内地并永久离开香港，向永明信托申请提早提取强积金共约 460 万港元，在区域法院被判囚 40 个月；三名客户判囚 12 至 16 个月、缓刑两年。法官指案件涉庞大公众利益、严重损害强积金制度，被告为金钱利益犯案、违反诚信并主导整个计划，须即时监禁。廉署已申请充公其犯罪得益，积金局、富卫及永明信托在调查中提供协助。",
-      "why": "这是保险代理兼强积金中介双重身份下的典型红线案例：客户有资金需求时，「帮你搞个移居证明」是最容易被当作服务的越界动作，而代价是刑责。判决把「文件真伪」与「制度公信力」直接连起来，比任何内部合规手册都有说服力。",
-      "sourceLabel": "香港廉政公署（ICAC）新闻公报",
-      "sourceTier": "official",
-      "tags": [
-        "廉政公署",
-        "强积金",
-        "虚假声明",
-        "中介操守",
-        "判刑"
-      ],
-      "themes": [
-        "compliance",
-        "fraud",
-        "regulation"
-      ],
-      "publishedAt": "2026-11-26",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://icac.org.hk/tc/p/press/index_id_5062.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=icac-mpf-intermediary-jailed-40-months-20261126",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 3,
-        "cross": 2
-      }
-    },
-    {
       "id": "govhk-20261130-18-cyber-measures",
       "title": "港府公布 18 项强化网络安全措施　拟修例引入强制外泄通报与行政罚款",
       "summary": "政府 11 月 30 日公布 18 项措施，分四大范畴：强化防御（12 月起为政府部门高风险系统做 AI 保安扫描，并为中小企及非政府机构高风险系统提供一次性免费扫描；明年上半年推网络安全认证与威胁情报共享）、加强个人资料收集与保留要求、强化事故后处理、公众教育。其中四项需修例：订定资料保留时限政策、直接规管资料处理者、引入限时强制外泄通报、对违规者施加行政罚款，12 月 21 日先在立法会政制事务委员会咨询。",
@@ -642,6 +608,38 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "govhk-20261206-baptist-hospital-cyber-incident",
+      "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
+      "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
+      "why": "醫療機構外洩與保司外洩同期發生，說明客戶眼中的「病歷保密」已不限於保險公司——私家醫院網站、醫生交表程式都是薄弱環節。衞生署援引《私營醫療機構條例》要求四周交報告，是醫療網絡合作、高端醫療產品溝通時可直接引用的合規案例。",
+      "sourceLabel": "香港特區政府新聞公報（衞生署）",
+      "sourceTier": "official",
+      "tags": [
+        "衞生署",
+        "香港浸信會醫院",
+        "網絡安全",
+        "私營醫療機構條例",
+        "病人資料"
+      ],
+      "themes": [
+        "cyber",
+        "health",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-06T21:45:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261206-baptist-hospital-cyber-incident",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
       }
     }
   ]

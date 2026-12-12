@@ -1,9 +1,23 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-09T13:12:57Z",
-  "itemCount": 1905,
+  "generatedAt": "2026-12-12T01:40:46Z",
+  "itemCount": 1906,
   "items": [
+    {
+      "id": "ia-cir-20261211-gl36-revised",
+      "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "capital",
+        "rbc"
+      ],
+      "publishedAt": "2026-12-11T09:00:00+08:00",
+      "score": 92,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cir-20261211-gl36-revised",
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf"
+    },
     {
       "id": "artemis-20261209-adgm-synthetic-sidecar-ils",
       "title": "阿布扎比 ADGM 表态建本地 ILS 市场：合成侧挂车入规、下一步咨询巨灾债券 [EN原文]",
