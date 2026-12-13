@@ -1,9 +1,39 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-12T13:15:18Z",
-  "itemCount": 1913,
+  "generatedAt": "2026-12-13T13:15:30Z",
+  "itemCount": 1915,
   "items": [
+    {
+      "id": "ib-20261211-japan-jics-bermuda-block-reinsurance",
+      "title": "日本 J-ICS 生效催生「整批再保」潮：寿险准备金迁往百慕大　可交易规模估 1,500–3,000 亿美元 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "reinsurance",
+        "capital",
+        "offshore",
+        "apac"
+      ],
+      "publishedAt": "2026-12-11T21:56:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ib-20261211-japan-jics-bermuda-block-reinsurance",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/japans-life-insurers-accelerate-bermuda-reinsurance-push-under-new-capital-rules-600843.aspx"
+    },
+    {
+      "id": "ib-20261211-agentic-ai-submission-triage",
+      "title": "日内瓦协会：智能代理已进入核保分单、理赔与客服生产环境　71% 保司仍要求逐案人工放行 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "ai",
+        "underwriting",
+        "tech",
+        "reg"
+      ],
+      "publishedAt": "2026-12-11T15:45:00+08:00",
+      "score": 71,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ib-20261211-agentic-ai-submission-triage",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/technology/carriers-automate-submission-triage-as-governance-scrutiny-grows-600793.aspx"
+    },
     {
       "id": "iaasia-20261211-taiwan-life-q3-comprehensive-income",
       "title": "台湾五大寿险 Q3 综合损益大幅回落　债券评价损失、权益未实现利益缩水 [EN原文]",

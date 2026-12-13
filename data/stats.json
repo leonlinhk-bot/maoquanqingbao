@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1913 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1913 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1915 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1915 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1913,
+    "totalItems": 1915,
     "sourceTiers": [
       {
         "tier": "official",
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 736,
+        "count": 738,
         "label": "媒体报道"
       },
       {
@@ -736,12 +736,12 @@
       },
       {
         "theme": "reg",
-        "count": 182,
+        "count": 183,
         "label": "监管"
       },
       {
         "theme": "reinsurance",
-        "count": 169,
+        "count": 170,
         "label": "再保险"
       },
       {
@@ -771,12 +771,12 @@
       },
       {
         "theme": "ai",
-        "count": 110,
+        "count": 111,
         "label": "人工智能"
       },
       {
         "theme": "capital",
-        "count": 108,
+        "count": 109,
         "label": "capital"
       }
     ],

@@ -5,8 +5,22 @@
     <link>https://hkmaoquanqingbao.com</link>
     <description>香港保险监管与行业资讯聚合导读 · 每条可回追原文</description>
     <language>zh-Hant</language>
-    <lastBuildDate>2026-12-12T13:15:18Z</lastBuildDate>
+    <lastBuildDate>2026-12-13T13:15:30Z</lastBuildDate>
     <atom:link href="https://hkmaoquanqingbao.com/feed/featured.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>日本 J-ICS 生效催生「整批再保」潮：寿险准备金迁往百慕大　可交易规模估 1,500–3,000 亿美元 [EN原文]</title>
+      <link>https://www.insurancebusinessmag.com/asia/news/life-insurance/japans-life-insurers-accelerate-bermuda-reinsurance-push-under-new-capital-rules-600843.aspx</link>
+      <guid isPermaLink="false">ib-20261211-japan-jics-bermuda-block-reinsurance@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-11T21:56:00+08:00</pubDate>
+      <description><![CDATA[日本金融厅以经济价值为基础的 J-ICS 取代旧偿付能力框架，自 2026 年 3 月 31 日止财政年度起适用，按 99.5% 置信水平校准，对利率、退保与资产负债错配更敏感。整批再保（block reinsurance）因此成为主要资本释放工具：Taiyo Life 与 Fortitude 约 40 亿美元（2025 年 3 月）、日本邮政保险与 Talcott 36 亿美元；2026 年 11 月日本邮政再以约 5.07 亿美元投资 Scor 管理的百慕大载体，覆盖约 188 亿美元准备金的长寿风险。T&D 控股 12 月 8 日董事会批准最多 2.31 亿美元入股 Sconset Reinsurance II（承接安联北美固定指数年金业务一部分）。日本已占百慕大长期再保分入业务的 11%（美国 82%，Biltir 数据）；Freshfields 估计日本约 3 万亿美元寿险准备金中 5–10%（1,500–3,000 亿美元）未来五年可能交易。日本金融厅 2026 年 7 月已修订再保监管指引，收紧交易对手风险与「回拨」（recapture）审查。<br/><br/><strong>为什么重要：</strong>这是香港的镜像案例：本地 RBC 修订 2026-12-31 生效，同样以资本效率为导向。日本经验说明规则一改，整批再保与离岸载体就从个别交易变成结构性需求——理解「离岸再保 → 回拨风险 → 保单履约」这条链，才能判断保司资本动作对产品定价与长期履约的含义。]]></description>
+    </item>
+    <item>
+      <title>日内瓦协会：智能代理已进入核保分单、理赔与客服生产环境　71% 保司仍要求逐案人工放行 [EN原文]</title>
+      <link>https://www.insurancebusinessmag.com/asia/news/technology/carriers-automate-submission-triage-as-governance-scrutiny-grows-600793.aspx</link>
+      <guid isPermaLink="false">ib-20261211-agentic-ai-submission-triage@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-11T15:45:00+08:00</pubDate>
+      <description><![CDATA[日内瓦协会 2026 年 12 月报告调查 53 家保险与再保机构（2026 年 5–8 月，亚太占 26%）：分单（submission triage）、理赔处理、客服是智能代理部署最集中的三条工作流，多数受访者已走出试点进入实际运营。三分之二采用者称有正回报——逾八成生产力提升、约一半成本下降、约四分之一收入增长；但仅约一半认为决策质量或客户体验有改善，原因是多数只把既有流程自动化，未改变决策所依据的信息。71% 的采用者要求最自主的场景仍须逐案人工批准。三年内 42% 预期智能代理成为核心能力、另 34% 预期规模化，瓶颈在流程重构与人才。香港保监局 GenA.I. Sandbox++ 已把主要保司纳入受监督环境并关注自动理赔与客服的操守责任；美国 NAIC 2026 年 3–9 月在 12 州试点 AI 风险评估补充问卷，强调外包不转移保司责任。<br/><br/><strong>为什么重要：</strong>对中介最实际的一条：保司分单自动化后回覆更快，但「为什么被排后、为什么加费」更难追问；AI 参与的拒保或理赔结论，责任仍在保司，而中介的顾问责任与专业弥偿风险随之上升。这也是做 AI 培训时最该讲清的边界——效率提升不等于决策质量提升。]]></description>
+    </item>
     <item>
       <title>保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。</title>
       <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf</link>
@@ -62,20 +76,6 @@
       <guid isPermaLink="false">artemis-20261210-morningstar-dbrs-2027-renewals@hkmaoquanqingbao</guid>
       <pubDate>2026-12-10</pubDate>
       <description><![CDATA[评级机构 Morningstar DBRS 12 月 10 日的市场展望判断，2027 年考验再保人的盈利能力而非资本实力：2026 年首三季全球巨灾保险损失约 920 亿美元，为 2019 年以来同期最低；单一事件损失超 100 亿美元已连续六个季度未出现，次生灾害（欧美强对流）占损失逾半。在 2026 年 1 月与年中分别降价约 12% 与 20% 后，预计 2027 年 1 月续保再降至少 10%，回到 2022 年水平。全球再保资本 2026 上半年创 6,880 亿美元纪录，第三方资本升 9% 至 1,470 亿美元。<br/><br/><strong>为什么重要：</strong>再保价格连续三年下行，短期对保司是成本利好，但也意味着条款在松动：低层与聚合保障的条件已自 2026 年年中起放宽。报告的建议是守住附件点、把峰值风险转给第三方资本。对产品端，巨灾与极端天气相关保障的定价与承保条件在 2027 年有松动空间；对风险端，条款松动期签下的保障，续保时必须重新核对，别把「今年保得到」当成「明年还在」。]]></description>
-    </item>
-    <item>
-      <title>阿布扎比 ADGM 表态建本地 ILS 市场：合成侧挂车入规、下一步咨询巨灾债券 [EN原文]</title>
-      <link>https://www.artemis.bm/news/abu-dhabi-regulator-committed-to-development-of-local-insurance-linked-securities-market/</link>
-      <guid isPermaLink="false">artemis-20261209-adgm-synthetic-sidecar-ils@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-09T20:30:00+08:00</pubDate>
-      <description><![CDATA[阿布扎比全球市场（ADGM）金融服务监管局（FSRA）在最新咨询文件中重申发展本地保险相连证券（ILS）市场的承诺，将「合成侧挂车」（synthetic sidecar）保留在拟议框架内——该结构挂在保司自身资产负债表上、由第三方资本出资，监管方称可低成本转移风险、提升资本效率与资管容量。FSRA 采取分阶段修规，下一步将就涵盖巨灾债券等工具的更完整 ILS 制度另行咨询，并邀请市场就未来咨询议题提出意见。此前一年，FSRA 就保险与再保监管框架更新征集意见，回应普遍支持。<br/><br/><strong>为什么重要：</strong>中东监管把 ILS 从「招商引资口号」推到「写进咨询文件的具体结构」，抢的是同一批发行人与机构资本。香港 2021 年起有 ILS 资助计划、资助期延至 2028，并研究专属自保与 PCC 架构；若阿布扎比先出完整制度（含巨灾债与合成侧挂车），区域发行人会多一个选项。对本地从业者，这是一个观察窗口：香港的 ILS 政策节奏能否跟上。]]></description>
-    </item>
-    <item>
-      <title>立法会通过附带权益税务宽减　基金与家办人员绩效酬金免薪俸税　追溯至 2025 年 4 月 [EN原文]</title>
-      <link>https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest</link>
-      <guid isPermaLink="false">scmp-20261209-carried-interest-tax-break@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-09T19:00:00+08:00</pubDate>
-      <description><![CDATA[香港立法会 12 月 9 日三读通过附带权益（carried interest）税务宽减法案：对冲基金、家族办公室等资产管理机构人员的绩效挂钩酬金，无须缴纳薪俸税，待行政长官签署后生效，并追溯至 2025 年 4 月。财经事务及库务局局长许正宇称，措施有助吸引更多基金与家办落户、把更多全球资本放在香港管理。法案 6 月首次刊宪，同时把税务豁免范围扩至黄金与数字资产。报道引波士顿咨询 5 月报告：香港去年跨境财富规模 2.95 万亿美元，以 0.01 万亿美元之差超越瑞士成全球最大跨境财富中心。罗兵咸永道（PwC）认为扩阔资产类别对家办尤具意义。<br/><br/><strong>为什么重要：</strong>这是香港抢家办与基金管理人的「税后到手」级筹码，不是宣传口号：绩效酬金免薪俸税，直接改变合伙人留在香港的成本。对做高客的 IFA，客户结构里基金合伙人、家办二代的比例会继续上升，而这类客户的决策顺序是「税务身份→资产架构→保险工具」，保险排在第三步。谁先把前两步的对话能力补上，谁才拿得到第三步的额度。]]></description>
     </item>
     <item>
       <title>金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗</title>
