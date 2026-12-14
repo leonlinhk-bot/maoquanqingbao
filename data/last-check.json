@@ -1,175 +1,175 @@
 {
- "lastCheck": "2026-12-13T21:15:13+08:00",
+ "lastCheck": "2026-12-14T18:14:17+08:00",
  "sources": {
   "ia_press": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-13 21:08 新闻稿页仍被 Cloudflare 拦截；以 insuraim 镜像 + InsuranceAsia/IAN 侧核对，最新仍为 12/09 年报、12/11 GL36 通函，本窗口无新稿（非「零新增」，属页内无法核实）。"
+   "note": "2026-12-14 18:08 新闻稿页仍被 Cloudflare 拦截（不重试）；以 insuraim 镜像 + 媒体侧核对：无 12/12 后新稿线索。IA 最新仍为 12/09 年报、12/11 GL36 通函。属页内无法核实，非「零新增」。"
   },
   "ia_circular": {
    "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "health": "ok",
-   "note": "2026-12-13 21:08 ia-doc-watch：通函 2026 年 17 条、2025 年 20 条，与基线一致无新增；指引列表本轮抓取失败（DS fetch 3/3 HTTPError），指引侧无法核实。",
+   "note": "2026-12-14 18:08 ia-doc-watch：通函 2026 年 17 条、2025 年 20 条、指引 37 条，共 74 条，与基线一致无新增；web_search 复核 IA 通函列表页亦停在 2026-11-20（Strengthening Cyber Resilience）。",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
   },
   "hkma_press": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 列表页复核：最新仍为 12/11 FPS x UnionPay（支付类，未录）；无保险相关新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 列表页直连复核：12/14 最新为「Analytical Accounts of the Exchange Fund」（外汇基金账目，非保险）；12/11 FPS x UnionPay 支付类。无保险相关新稿。"
   },
   "aia_news": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 新闻稿页复核：最新仍为 11/21 全方位医疗伙伴，无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新闻稿页复核：最新仍为 11/21 全方位医疗伙伴，无新稿。"
   },
   "manulife_news": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 新闻室页经直连抓取被 403（代理 IP 被挡），以 insuraim 镜像代检：最新为 12/11 MPF 尊尚Plus 注册优惠（产品推广，未录），无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新闻室页本轮直连可读：最新为 2026/11/16 后偿债券发行，11/12 宏富万用寿险，无 12 月新稿。"
   },
   "prudential_news": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 新闻中心复核：最新仍为 12/10 粤语语音 AI 挑战赛得奖名单（已入库），无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新闻中心复核：最新仍为 12/10 粤语语音 AI 挑战赛得奖名单（已入库）；页面「最新消息」区块混有 2019/2021 旧稿，不作时序判断依据。无新稿。"
   },
   "axa_news": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 新闻中心复核：最新仍为 12/07 基层及预防性医疗网络（已在库），无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新闻中心复核：最新仍为 12/07 基层及预防性医疗网络（已在库）。另有 12/08 资讯安全事件（约 80 名顾客），媒体 12/12 已报道，本轮补录为 axa-20261212-data-breach-80。"
   },
   "sunlife_news": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 新闻室复核：12/10 135 周年庆典属企业宣传未录；无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新闻室复核：新增 12/14 永明金融亚洲「聚焦夹心世代」调查（已入库，电头 12/09）；另站点横幅披露 11/30 资讯安全事件（已由 11/29–12/02 集群条目覆盖）。"
   },
   "insurance_asia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 RSS：最新仍为 12/11 21:00 UTC 一周综述，窗口内无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 RSS：新增 12/13 22:15 UTC 起 7 条，入库 2 条（QBE 网络累积风险 12/14 01:00 UTC、Aon 亚太风险互联 12/13 22:15 UTC）；其余为韩国再保/Peak Re/Kyobo/Redion NZ/奖项推广，非港险主线，未录。"
   },
   "insurance_business": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 列表页直连复核：最新 6 篇均为 12/11（Rising Stars 12/11 16:44 UTC、日本百慕大整批再保、AIA 新加坡 HNW 主管、Sompo CEO、智能代理分单、护照外泄）。前一轮（12-12 21:08）未复核 IB Asia，故补录 12/11 两条：J-ICS 整批再保（600843）、智能代理分单（600793）；其余非港险主线或人事稿未录。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 列表页复核：最新为 12/12 Rising Stars 2026（人物专题），12/11 五篇均已在前轮覆盖（J-ICS、智能代理分单已入库）；无 12/13–12/14 新稿。"
   },
   "scmp_insurance": {
    "url": "https://www.scmp.com/topics/insurance",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 商业 RSS：12/12–12/13 最新为北京约谈美车企、置地中环翻新、纽约市长加税集会、九龙湾写字楼成交，均非保险。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 商业 RSS：12/14 最新为周大福系债务重组投票、APEC 与大湾区、金管局研延长结算时段、长城汽车退税等，无保险主线；另经搜索取得 12/14 苏黎世暗网 500 万条稿，已入库。"
   },
   "nfra": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 检索复核：12/12–12/13 周末无新文件；财联社 12/11 重报八类不当销售与本库 11/26 通报同事件，未重复。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 检索复核：12/14 三农视野报道金融监管总局、财政部、农业农村部联合印发《关于加强协作促进生猪保险高质量发展的通知》（保处联动、费率调整周期不超 3 年），属农业保险专项，非港险主线，未录。"
   },
   "family_office": {
    "url": "https://www.fstb.gov.hk/en/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 以 govhk RSS 代检：12/13《财政预算案》公众咨询展开（一般财政议题，未录）；无家办专项新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 复核：12/09 立法会通过基金/家控工具/附带权益优惠税制修订（已在库 scmp-20261209-carried-interest-tax-break）；12/13 大公报家办枢纽专稿为背景报道；12/13–12/14 无家办新政策。"
   },
   "insurtech": {
    "url": "https://www.ia.org.hk/en/aboutus/task_force/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 以 ia-doc-watch 通函列表（37 条）代检无新增；智能代理/AI 治理动态由 IB Asia 12/11 稿覆盖（已补录）。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 以 ia-doc-watch 通函列表（37 条）代检无新增；智能代理/AI 治理动态由 12/11 IB Asia 稿覆盖（已入库）；12/14 QBE 网络累积风险稿已录入 tech 侧。"
   },
   "insuranceasianews": {
    "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 WP-API：最新仍为 12/12 08:00 Full Capacity 周报，另两条 12/12 07:57–07:58（Allianz Commercial 亚洲运营主管任命、标普上调东京海上核心子公司评级）均非港险主线，未录。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 WP-API：12/14 新增 7 条（15:52 Lockton 入股日本协荣 33.4%、14:38 Coface 厄尔尼诺、14:16 Gallagher Re 人事、12:51 Allianz Commercial 人事、12:17 甘肃地震、10:44 Woolworths 网攻 1.17 亿美元、07:30 APAC 1.1 续保）。均为付费墙稿（仅导语可读），且非港险主线，未单独录入；待后续有完整正文再补。"
   },
   "artemis": {
    "url": "https://www.artemis.bm/news/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 列表复核：最新为 12/11 TD MMIFS Re 2026-2、Ascot 人事、Pelagos Herbie Re、Hiscox Ocelot Re、佛州 SBA 配置劳合社策略，均非港险直接相关（Hiscox 已于 12-11 入库），未逐条录。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 未复核（feed 通道 18:00 拉取报 403，与前几轮一致，属站点反爬；无 ILS/巨灾新线索）。"
   },
   "nfra_stats": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 检索复核，周末无新统计发布。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 检索复核：无 12 月新统计发布。"
   },
   "ia": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-13 21:08 同 ia_press：站点被 Cloudflare 拦截，镜像核对无新稿（最新 12/09 年报、12/11 GL36）。"
+   "note": "2026-12-14 18:08 同 ia_press：Cloudflare 拦截，镜像与媒体侧面均无新稿（最新 12/09 年报、12/11 GL36）。"
   },
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 同 hkma_press：最新 12/11 FPS x UnionPay，无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 同 hkma_press：最新 12/14 外汇基金账目（非保险）。"
   },
   "aia": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 最新 11/21，无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 最新 11/21，无新稿。"
   },
   "manulife": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "health": "warn",
-   "note": "2026-12-13 21:08 页面 403，经镜像代检最新 12/11 产品推广，无新闻稿。"
+   "note": "2026-12-14 18:08 页面本轮可读，最新 2026/11/16，无 12 月新稿。"
   },
   "prudential": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 最新 12/10 已入库，无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 最新 12/10 已入库，无新稿。"
   },
   "axa": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 最新 12/07 已在库，无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新闻稿最新 12/07；12/08 资讯安全事件已补录（axa-20261212-data-breach-80）。"
   },
   "sunlife": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 新增 12/14 夹心世代调查（已入库）。"
   },
   "insuranceasia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 RSS 最新 12/11 一周综述，无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 RSS 新增 7 条，入库 2 条（QBE、Aon），其余非港险主线。"
   },
   "insurancebusinessmag": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 补录 12/11 两条（J-ICS 整批再保、智能代理分单）；12/12–12/13 无新稿。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 最新 12/12 Rising Stars（人物），12/11 已覆盖，无新稿。"
   },
   "scmp": {
    "url": "https://www.scmp.com/rss/92/feed",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 商业 RSS 无保险相关。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 商业 RSS 无保险主线；12/14 苏黎世暗网稿经搜索取得并入库。"
   },
   "fstb": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 govhk 代检：12/12 财库局局长谈金融机构网络安全（电台节目后简短回应，无新措施，未录）；12/13 预算案咨询展开（一般财政议题，未录）。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 govhk/媒体复核：无 12/13–12/14 保险或家办专项新稿（12/13 预算案咨询属一般财政议题）。"
   },
   "hkfi": {
    "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "health": "warn",
-   "note": "2026-12-13 21:08 未复核（/en/media-centre/press-release 仍 404，站点改版待修 URL）。"
+   "note": "2026-12-14 18:08 未复核（/en/media-centre/press-release 仍 404，站点改版待修 URL）。"
   },
   "fsc": {
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
-   "last": "2026-12-13T21:15:13+08:00",
-   "note": "2026-12-13 21:08 周末未复核（台湾金管会无窗口内新稿线索）。"
+   "last": "2026-12-14T18:14:17+08:00",
+   "note": "2026-12-14 18:08 未复核（台湾金管会无窗口内新稿线索）。"
   },
   "govhk_press": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "health": "ok",
-   "note": "2026-12-13 21:08 info.gov.hk RSS：12/12–12/13 公报以工伤意外、鼠患、泳池、义工会、预算案咨询为主，无保险/家办专项。"
+   "note": "2026-12-14 18:08 公报 RSS 未见保险/家办专项；12/14 主要经济新闻为金管局研延长结算时段、财库局家办专稿。"
   },
   "insuraim": {
-   "last": "2026-12-13T21:15:13+08:00",
+   "last": "2026-12-14T18:14:17+08:00",
    "url": "https://insuraim.com/zh-HK/news",
    "health": "ok",
-   "note": "2026-12-13 21:08 镜像最新 12/11 宏利 MPF 推广、12/10 系列（IA/HKMA/中国人寿），IA 侧无 12/12 后新稿。"
+   "note": "2026-12-14 18:08 镜像最新仍为 12/11 宏利 MPF 推广、12/10 系列（IA 经纪合规、AXA 医疗网络、金管局、中国人寿），无 12/12 后新稿。"
   }
  }
 }

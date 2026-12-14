@@ -1,9 +1,99 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-14T08:20:18Z",
-  "itemCount": 1916,
+  "generatedAt": "2026-12-14T10:14:20Z",
+  "itemCount": 1922,
   "items": [
+    {
+      "id": "ctf-20261214-hainan-medical-network",
+      "title": "周大福人寿把内地医疗网络延伸至海南：首家覆盖海南德雅医院，含住院直付与陪诊通道",
+      "sourceTier": "insurer",
+      "themes": [
+        "cross-border",
+        "health",
+        "product",
+        "gba"
+      ],
+      "publishedAt": "2026-12-14T17:30:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ctf-20261214-hainan-medical-network",
+      "originalUrl": "https://www.acnnewswire.com/press-release/traditionalchinese/112285/"
+    },
+    {
+      "id": "sunlife-20261214-sandwich-generation-survey",
+      "title": "永明「聚焦夹心世代」调查：两成因照顾家人减少退休供款、三成料延后退休　香港仅两成主动学理财（六市场最低）",
+      "sourceTier": "insurer",
+      "themes": [
+        "family-office",
+        "retirement",
+        "protection-gap",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-14",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261214-sandwich-generation-survey",
+      "originalUrl": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/2026/sunlife-asia-survey-hong-kong-s-sandwich-generation-faces-growing-financial-pressures-amid-dual-caregiving-responsibilities/"
+    },
+    {
+      "id": "scmp-20261214-zurich-darkweb-5m",
+      "title": "苏黎世香港 500 万条客户资料疑暗网 300–600 美元兜售　官方口径仅 38,453 人 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "compliance",
+        "hong-kong",
+        "data"
+      ],
+      "publishedAt": "2026-12-14",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261214-zurich-darkweb-5m",
+      "originalUrl": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web"
+    },
+    {
+      "id": "axa-20261212-data-breach-80",
+      "title": "安盛香港：12 月 8 日发现资讯安全事件　约 80 名顾客个人资料遭未授权查阅",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "compliance",
+        "hong-kong",
+        "data"
+      ],
+      "publishedAt": "2026-12-12",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axa-20261212-data-breach-80",
+      "originalUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421103/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-axa%E5%AE%89%E7%9B%9B-%E9%83%A8%E4%BB%BD%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E6%B6%89%E7%B4%84%E6%95%B880%E5%90%8D%E9%A1%A7%E5%AE%A2"
+    },
+    {
+      "id": "iaasia-20261214-qbe-cyber-accumulation-297",
+      "title": "QBE 估 2027 年 14 个市场重大网络中断事件升至 297 宗　第三方涉入资料外泄倍增至 30% [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "capital",
+        "apac",
+        "market"
+      ],
+      "publishedAt": "2026-12-14T09:00:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261214-qbe-cyber-accumulation-297",
+      "originalUrl": "https://insuranceasia.com/insurance/expert-opinion/can-insurers-cover-cyber-crisis-hits-everyone-once"
+    },
+    {
+      "id": "iaasia-20261214-aon-apac-risk-gap",
+      "title": "Aon：亚太 2025 年自然灾害经济损失至少 760 亿美元　仅约一成有保险 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "climate",
+        "protection-gap",
+        "apac",
+        "catastrophe"
+      ],
+      "publishedAt": "2026-12-14T06:15:00+08:00",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261214-aon-apac-risk-gap",
+      "originalUrl": "https://insuranceasia.com/insurance/news/aon-warns-separate-risk-assessments-leave-asian-firms-exposed"
+    },
     {
       "id": "ib-20261211-japan-jics-bermuda-block-reinsurance",
       "title": "日本 J-ICS 生效催生「整批再保」潮：寿险准备金迁往百慕大　可交易规模估 1,500–3,000 亿美元 [EN原文]",

@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1916 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1916 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1922 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1922 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1916,
+    "totalItems": 1922,
     "sourceTiers": [
       {
         "tier": "official",
@@ -642,7 +642,7 @@
       },
       {
         "tier": "insurer",
-        "count": 200,
+        "count": 202,
         "label": "保司公告"
       },
       {
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 738,
+        "count": 742,
         "label": "媒体报道"
       },
       {
@@ -731,7 +731,7 @@
     "topThemes": [
       {
         "theme": "market",
-        "count": 277,
+        "count": 278,
         "label": "市场"
       },
       {
@@ -746,17 +746,17 @@
       },
       {
         "theme": "compliance",
-        "count": 126,
+        "count": 128,
         "label": "合规"
       },
       {
         "theme": "product",
-        "count": 125,
+        "count": 126,
         "label": "产品"
       },
       {
         "theme": "cross-border",
-        "count": 116,
+        "count": 117,
         "label": "跨境"
       },
       {
@@ -776,13 +776,13 @@
       },
       {
         "theme": "capital",
-        "count": 109,
+        "count": 110,
         "label": "capital"
       }
     ],
     "dateRange": {
-      "sc": "2013-03-05 ~ 2026-12-11",
-      "tc": "2013-03-05 ~ 2026-12-11"
+      "sc": "2013-03-05 ~ 2026-12-14",
+      "tc": "2013-03-05 ~ 2026-12-14"
     }
   },
   "marketData": {

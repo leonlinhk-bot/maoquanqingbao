@@ -1,9 +1,207 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-14T08:20:18Z",
+  "generatedAt": "2026-12-14T10:14:20Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "ctf-20261214-hainan-medical-network",
+      "title": "周大福人寿把内地医疗网络延伸至海南：首家覆盖海南德雅医院，含住院直付与陪诊通道",
+      "summary": "周大福人寿 12 月 14 日宣布，透过授权医疗服务夥伴联合医务集团（UMP）及海南德雅医院，成为首家为合资格客户提供海南德雅医院就医支援的香港保险公司，网络并涵盖上海交大医学院附属瑞金医院海南医院。服务由「尚逸医疗」24 小时热线接入，包括注册护士谘询、医生转介、内地陪诊及 VIP 通道、机场点对点接送、入院前预约，以及符合保单条款并取得预先批核后的住院医疗费用直付。海南德雅医院为博鳌乐城国际医疗旅游先行区首家港资医院。",
+      "why": "大湾区跨境医疗的竞争已从「覆盖多少城市」转到「具体哪家医院、能不能直付」。这条是保司把服务落到单家医院的样本：客户问「北上就医怎么赔、要不要先垫钱」，答案就在直付与预先批核这两个条件上。",
+      "sourceLabel": "周大福人壽新聞稿（亞太商訊／ACN Newswire，2026-12-14）",
+      "sourceTier": "insurer",
+      "tags": [
+        "周大福人寿",
+        "海南德雅医院",
+        "博鳌乐城",
+        "跨境医疗",
+        "住院直付"
+      ],
+      "themes": [
+        "cross-border",
+        "health",
+        "product",
+        "gba"
+      ],
+      "publishedAt": "2026-12-14T17:30:00+08:00",
+      "effectiveAt": "",
+      "score": 78,
+      "originalUrl": "https://www.acnnewswire.com/press-release/traditionalchinese/112285/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ctf-20261214-hainan-medical-network",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 2
+      }
+    },
+    {
+      "id": "iaasia-20261214-qbe-cyber-accumulation-297",
+      "title": "QBE 估 2027 年 14 个市场重大网络中断事件升至 297 宗　第三方涉入资料外泄倍增至 30% [EN原文]",
+      "summary": "QBE 预期新加坡、香港、澳洲、新西兰等 14 个市场的策略性重大网络中断事件，将由 2025 年 236 宗、2026 年 255 宗升至 2027 年 297 宗；全球被勒索软件泄露网站点名的机构由 2020 至 2026 年的 10,050 家再增 14% 至 2027 年 11,490 家。勒索软件平均造成 24 日营运停顿，严重事故复原需 3 至 6 个月；第三方涉入资料外泄比例 2025 年倍升至 30%，77% 企业称 AI 采用速度快于安全管控。慕尼黑再保与 Aon 另识别逾 100 个可同时波及多家受保企业的情境；全球网络险市场料由 2026 年 157 亿美元增至 2030 年 280 亿美元。",
+      "why": "累积风险（accumulation）是网络险最难保的一块：客户各自买足保额，但如果大家用的是同一家云、同一个 SaaS，一次故障就同时触发多张保单。对中介的实际含义是——企业险方案要问「你的关键供应商是谁」，而不只是看保额。",
+      "sourceLabel": "Insurance Asia（引 QBE 亞洲網絡主管 Sam Russell-Vick，2026-11-25 聲明）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "QBE",
+        "网络累积风险",
+        "勒索软件",
+        "第三方依赖",
+        "慕尼黑再保"
+      ],
+      "themes": [
+        "cyber",
+        "capital",
+        "apac",
+        "market"
+      ],
+      "publishedAt": "2026-12-14T09:00:00+08:00",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://insuranceasia.com/insurance/expert-opinion/can-insurers-cover-cyber-crisis-hits-everyone-once",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261214-qbe-cyber-accumulation-297",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 2
+      }
+    },
+    {
+      "id": "iaasia-20261214-aon-apac-risk-gap",
+      "title": "Aon：亚太 2025 年自然灾害经济损失至少 760 亿美元　仅约一成有保险 [EN原文]",
+      "summary": "Aon 12 月 10 日发表《Megatrends：韧性作为策略优势》报告，指贸易、科技、天气与劳动力四股力量在亚太日益互联，企业若分开评估风险，会低估外溢效应。报告引 2026 人力资本趋势研究：74% 亚太机构已部署或试行 AI（全球 73%），但仅 21% 相信能有效招聘及留住 AI 人才（全球 24%）。2026 气候与巨灾洞察报告显示，2025 年亚太自然灾害造成至少 760 亿美元经济损失，其中仅约 70 亿美元（约一成）有保险保障。",
+      "why": "「760 亿美元损失、一成有保险」是保障缺口最硬的一组数字，可直接用于企业险与财产险的风险对话；同一份报告把 AI 人才缺口也算进营运风险，提醒我们卖的不只是保单，是客户的韧性。",
+      "sourceLabel": "Insurance Asia（引 Aon 報告）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "Aon",
+        "保障缺口",
+        "自然灾害",
+        "营业中断",
+        "AI人才"
+      ],
+      "themes": [
+        "climate",
+        "protection-gap",
+        "apac",
+        "catastrophe"
+      ],
+      "publishedAt": "2026-12-14T06:15:00+08:00",
+      "effectiveAt": "",
+      "score": 68,
+      "originalUrl": "https://insuranceasia.com/insurance/news/aon-warns-separate-risk-assessments-leave-asian-firms-exposed",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261214-aon-apac-risk-gap",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "sunlife-20261214-sandwich-generation-survey",
+      "title": "永明「聚焦夹心世代」调查：两成因照顾家人减少退休供款、三成料延后退休　香港仅两成主动学理财（六市场最低）",
+      "summary": "永明金融亚洲综合六个市场三项调查发布「聚焦夹心世代」报告：香港 41% 受访夹心世代指教育开支对财务状况造成显著影响，16% 称育儿支出是过去半年增幅最大的家庭开支；20% 因照顾家人减少或暂停退休储蓄供款、34% 调低退休生活质素期望、30% 预期延后退休；香港仅 20% 主动提升理财知识，为六个受访市场最低。女性角色突出：86% 参与子女医疗决定、93% 参与年迈亲人医疗决策。永明同步推出免费网上理财教育计划「Lighter with Sunlife」。",
+      "why": "这是保障缺口最容易被客户共鸣的切法：问题不是「买不买保险」，而是家庭现金流被两代照顾同时吃掉——教育开支挤走退休供款，结果是「延后退休」。香港理财知识主动学习者比例六市场最低，这不是产品问题，是教育与触达问题。",
+      "sourceLabel": "永明金融（新聞室 2026-12-14 上架；新聞稿電頭 2026-12-09）",
+      "sourceTier": "insurer",
+      "tags": [
+        "夹心世代",
+        "永明",
+        "退休储蓄",
+        "教育开支",
+        "理财教育"
+      ],
+      "themes": [
+        "family-office",
+        "retirement",
+        "protection-gap",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-14",
+      "effectiveAt": "",
+      "score": 76,
+      "originalUrl": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/2026/sunlife-asia-survey-hong-kong-s-sandwich-generation-faces-growing-financial-pressures-amid-dual-caregiving-responsibilities/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261214-sandwich-generation-survey",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 3,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "scmp-20261214-zurich-darkweb-5m",
+      "title": "苏黎世香港 500 万条客户资料疑暗网 300–600 美元兜售　官方口径仅 38,453 人 [EN原文]",
+      "summary": "南华早报 12 月 14 日报道：网络安全公司 Dracosec Research 行政总裁陈靖龙称，暗网有人以 300 至 600 美元兜售声称来自苏黎世保险香港的 500 万条客户资料，涉姓名、电话、出生日期、保单、索偿、账单付款、账户结余及车辆登记等至少九类；其团队抽查的样本每笔均含完整一组资料。苏黎世去年 11 月公布客户网上平台遭未授权存取时，私隐专员公署指约 38,453 人可能受影响。500 万条属卖家说法，未获独立核实。同批暗网兜售亦涉本港冻肉零售商冠兴食品 3,920 名客户。",
+      "why": "官方口径 3.8 万人与暗网声称 500 万条之间的落差，正是前线最难回答的问题。对客只能讲官方已通报的范围，同时把「精准诈骗」防范讲在前面——因为外泄资料越完整，骗徒越能准确说出保单与出生日期。",
+      "sourceLabel": "South China Morning Post [EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "苏黎世",
+        "资料外泄",
+        "暗网",
+        "精准诈骗",
+        "私隐专员公署"
+      ],
+      "themes": [
+        "cyber",
+        "compliance",
+        "hong-kong",
+        "data"
+      ],
+      "publishedAt": "2026-12-14",
+      "effectiveAt": "",
+      "score": 72,
+      "originalUrl": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261214-zurich-darkweb-5m",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 3,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "axa-20261212-data-breach-80",
+      "title": "安盛香港：12 月 8 日发现资讯安全事件　约 80 名顾客个人资料遭未授权查阅",
+      "summary": "安盛香港及澳门表示，12 月 8 日发现一宗涉及非客户直接使用系统的资讯安全事件，导致部分客户及相关理财顾问的部分个人资料在未经授权情况下被查阅。公司已暂停受影响功能、加强系统保安及监察，并向监管机构通报、通知受影响人士，客户服务维持正常。私隐专员公署回复指 12 月 10 日接获通报，初步资料显示约 80 名顾客受影响，可能涉及姓名、电话、电邮、地址及健康资讯，已按既定机制展开循规审查。",
+      "why": "规模只有 80 人，但受影响者包含「理财顾问」——这跟前面几家不同：中介自身的客户名单与联络方式也可能在泄露范围内。11 月中以来至少 7 家保险公司出事，监管已明言收紧恒常网络防御检视，中介的档案管理会被一并审视。",
+      "sourceLabel": "香港01（引安盛香港及澳門公布、私隱專員公署回覆）",
+      "sourceTier": "media",
+      "tags": [
+        "安盛",
+        "资料外泄",
+        "循规审查",
+        "理财顾问",
+        "网络防御"
+      ],
+      "themes": [
+        "cyber",
+        "compliance",
+        "hong-kong",
+        "data"
+      ],
+      "publishedAt": "2026-12-12",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421103/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-axa%E5%AE%89%E7%9B%9B-%E9%83%A8%E4%BB%BD%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E6%B6%89%E7%B4%84%E6%95%B880%E5%90%8D%E9%A1%A7%E5%AE%A2",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axa-20261212-data-breach-80",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
     {
       "id": "ib-20261211-japan-jics-bermuda-block-reinsurance",
       "title": "日本 J-ICS 生效催生「整批再保」潮：寿险准备金迁往百慕大　可交易规模估 1,500–3,000 亿美元 [EN原文]",
@@ -119,197 +317,6 @@
       }
     },
     {
-      "id": "iaasia-20261211-taiwan-life-q3-comprehensive-income",
-      "title": "台湾五大寿险 Q3 综合损益大幅回落　债券评价损失、权益未实现利益缩水 [EN原文]",
-      "summary": "InsuranceAsia 引 CreditSights 报告《TW Lifers 3Q26》称，国泰、富邦、南山、新光、台湾人寿五家第三季综合损益按季大幅下滑：权益投资收益回归常态，美国利率上行带来债券评价损失并实现投资亏损。高毛利传统寿险销售减少，拖累新业务 CSM 增长，但 CSM 释放大致稳定。净值比继续改善；FVOCI 项下权益未实现利益在 10 至 11 月股市回调后明显缩水，公司称 11 月底仍为正数。CreditSights 预期 2027 年再投资收益上升可支撑经常性收益，但美台利差扩大会推高避险成本。",
-      "why": "台湾寿险是「高保证、长久期、重仓海外债」的典型，它的 Q3 报表就是香港分红险在利率上行期的压力测试预演：负债对本地利率敏感，资产对美息敏感。对 IFA 的用处是给客户一个不点名的旁证——保证与分红不是无限承诺，演示利率背后是资产端实打实的评价损益；也提醒团队，谈非保证利益时先讲资产端发生了什么。",
-      "sourceLabel": "InsuranceAsia（引 CreditSights，2026-12-10）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "台湾寿险",
-        "综合损益",
-        "债券评价",
-        "CSM",
-        "利率风险"
-      ],
-      "themes": [
-        "earnings",
-        "rates",
-        "asia"
-      ],
-      "publishedAt": "2026-12-11T06:00:00+08:00",
-      "effectiveAt": "",
-      "score": 60,
-      "originalUrl": "https://insuranceasia.com/insurance/news/taiwans-five-major-life-insurers-suffer-comprehensive-income-slump",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=iaasia-20261211-taiwan-life-q3-comprehensive-income",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "artemis-20261211-hiscox-ocelot-re-425m",
-      "title": "Hiscox 拟发 4.25 亿美元 Ocelot Re 2027-1　历来最大巨灾债券、四档覆盖峰值风险临时再保 [EN原文]",
-      "summary": "Artemis 12 月 11 日报道，Hiscox 重回巨灾债券市场，目标 4.25 亿美元，经百慕大特殊目的保险人 Ocelot Re Ltd.（2027-1）发行，覆盖美国与加拿大命名风暴及地震的临时再保（retrocession），为该公司历来规模最大、结构最宽的一笔。四档票据分别提供年度聚合、单次事件、第三及后续事件保障，期限四年至 2030 年底，采用加权 PCS 行业损失指数触发，覆盖百慕大承保实体与劳合社 33、6104 组合。2023-1 的 1.25 亿美元保障今年底到期，本笔属替换加扩容。",
-      "why": "指数触发、多档结构、四年期，这是巨灾债券从「巨灾基金专属」变成主流再保采购工具的写法。香港 2021 年起有 ILS 制度、10 月首宗侧挂车上线、资助计划延至 2028；理解这类交易的结构与定价逻辑，才谈得上判断香港能不能做区域 ILS 发行中心，而不是停留在「欢迎来发债」。",
-      "sourceLabel": "Artemis（ILS 专业媒体，2026-12-11）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "Hiscox",
-        "巨灾债券",
-        "Ocelot Re",
-        "临时再保",
-        "ILS"
-      ],
-      "themes": [
-        "cat",
-        "ils",
-        "reinsurance"
-      ],
-      "publishedAt": "2026-12-11",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261211-hiscox-ocelot-re-425m",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 0,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "hkma-20261210-base-rate-4-5-fed-hike",
-      "title": "金管局上调基本利率至 4.5%：美联储 12 月再加息 25 基点　HIBOR 五日移动平均仍为 3.14% [EN原文]",
-      "summary": "金管局 12 月 10 日按预设公式把基本利率由 4.25% 上调 25 基点至 4.5%，跟随美联储 12 月 9 日（美国时间）上调联邦基金目标区间。按公式，基本利率取「联邦基金目标区间下限加 50 基点」（4.5%）与「隔夜及 1 个月 HIBOR 五日移动平均」（3.14%）两者较高者。即银行同业拆息与基准利率之间仍有约 136 基点差距，本地资金面尚未同步收紧。",
-      "why": "联系汇率下香港利率被动跟美，但 HIBOR 没同步，说明本地资金仍偏松。对 IFA 有三条直接传导：一是保费融资的浮动利率成本继续抬升，而上半年这类业务已占新单保费 36%，惠誉 12 月 8 日才警告零售化放大会放大退保与流动性风险；二是分红险非保证利益在利率上行期更难「演示即实现」，客户会追问实现率；三是资金转做定存与短债的诱因增加，储蓄险的对话要更早介入。",
-      "sourceLabel": "香港金管局新闻稿（2026-12-10）[EN原文]",
-      "sourceTier": "official",
-      "tags": [
-        "基本利率",
-        "美联储",
-        "HIBOR",
-        "保费融资",
-        "利率风险"
-      ],
-      "themes": [
-        "interest-rate",
-        "premium-financing"
-      ],
-      "publishedAt": "2026-12-10",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261210-base-rate-4-5-fed-hike",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "prudential-20261210-cantonese-voice-ai-challenge",
-      "title": "保诚与数码港「粤语语音 AI 挑战赛」收官　CreateCol 实时语音代理「Oak」夺冠　将进概念验证",
-      "summary": "保诚与数码港 12 月 10 日公布 6 月合办的「粤语语音 AI 挑战赛」结果：近 100 支队伍报名、30 余支进入网上赛、6 支晋身 11 月底现场总决赛；CreateCol Limited 的「Oak」夺冠并获现场观众票选「最受欢迎粤语 AI 语音奖」，方案结合语音识别、大语言模型与文字转语音做实时粤语互动。另有五家获优异奖，奖项于 Insurtech Insights Asia 2026 颁发。保诚为保监局「人工智能促进计划」核心参与保司之一。",
-      "why": "粤语语音是离前线最近的 AI 落地点：核保问答、销售录音质检、客服分流都靠它。但比赛冠军不等于可上线产品，官方口径也是「参与概念验证、探索商业合作」。对 IFA 的实际含义在未来 12 个月：保司若把粤语语音用在销售过程留痕与质检，团队的话术与录音规范要先立起来，而不是等系统上线才补。",
-      "sourceLabel": "保诚香港新闻稿（2026-12-10）",
-      "sourceTier": "insurer",
-      "tags": [
-        "保诚",
-        "数码港",
-        "粤语语音AI",
-        "Insurtech Insights",
-        "概念验证"
-      ],
-      "themes": [
-        "ai",
-        "insurtech",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-10",
-      "effectiveAt": "",
-      "score": 76,
-      "originalUrl": "https://www.prudential.com.hk/tc/about-us/newsroom/prudential-and-cyberport-announce-winners/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=prudential-20261210-cantonese-voice-ai-challenge",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ian-20261210-japan-fsa-captive-regime",
-      "title": "日本 FSA 拟设「轻监管」再保险自保制度　最低资本 1,000 万日元（约 6.2 万美元）[EN原文]",
-      "summary": "InsuranceAsia News 12 月 10 日报道，日本金融厅（FSA）公布再保险专属自保（captive）制度草案，采「轻监管」取向，最低资本要求定为 1,000 万日元（约 6.2 万美元）；据该媒体 12 月 12 日周报，相关法案拟于明年 1 月国会常会提交。原文正文需订阅，资本计量细则、可承保风险范围与税务处理均未公开。",
-      "why": "亚洲主要市场正把专属自保做成「制度产品」。香港这边数目仍在个位数，保监局行政总监张云正 11 月才说「很快到双位数」；日本若以 6 万美元级门槛开闸，中小企与家办系企业的自保需求会被邻近市场先接走。对做跨境架构的同事，这是把日本与香港门槛、税务与资本要求放在同一张表上比较的时点。",
-      "sourceLabel": "InsuranceAsia News（2026-12-10，正文付费）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "日本",
-        "金融厅",
-        "专属自保",
-        "captive",
-        "最低资本"
-      ],
-      "themes": [
-        "captive",
-        "regulation",
-        "asia"
-      ],
-      "publishedAt": "2026-12-10",
-      "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://insuranceasianews.com/japans-fsa-draft-proposes-us62000-minimum-capital-for-reinsurance-captives/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261210-japan-fsa-captive-regime",
-      "verifyStatus": "pending",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "ian-20261210-peak-re-swiss-arm-sp-a-minus",
-      "title": "鼎睿再保险瑞士分支获标普 A- 评级　全球扩张推进 [EN原文]",
-      "summary": "InsuranceAsia News 12 月 10 日报道，标普全球评级向鼎睿再保险（Peak Re）的瑞士分支 Peak Reinsurance AG 授予 A- 评级，背景是公司推进全球扩张。原文正文需订阅，评级展望、资本支持安排与业务组合细节未公开。鼎睿总部在香港，由复星国际发起设立，是本地培育的全球再保人之一。",
-      "why": "香港要做区域再保中心，不能只有外来分支，要有「总部在港、评级在身」的本土再保人。瑞士分支拿到 A- 意味着它在欧洲与跨境业务上可用同一张评级名片投标。对前线是间接指标：本地再保生态越厚，保司在承保容量与产品条款上的弹性越大。另需留意，鼎睿联合创办人 Eckart Roth 12 月初离世，管理层与战略延续性值得跟踪。",
-      "sourceLabel": "InsuranceAsia News（2026-12-10，正文付费）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "鼎睿再保险",
-        "Peak Re",
-        "标普",
-        "评级",
-        "香港再保"
-      ],
-      "themes": [
-        "ratings",
-        "reinsurance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-10",
-      "effectiveAt": "",
-      "score": 68,
-      "originalUrl": "https://insuranceasianews.com/peak-res-swiss-arm-assigned-a-rating-by-sp-as-global-expansion-push-gains-momentum/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ian-20261210-peak-re-swiss-arm-sp-a-minus",
-      "verifyStatus": "pending",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
       "id": "hkma-20261202-joint-warning-data-breach-scams",
       "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
       "summary": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。",
@@ -401,37 +408,6 @@
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "govhk-2025-insurance-sector-receipts-20261130",
-      "title": "2025 年保险业总收益破万亿　达 10,054 亿元、按年升 38%　六大行业之首",
-      "summary": "政府统计处 11 月 30 日公布 2025 年经济活动按年统计调查结果：保险业总收益 10,054 亿元，按年升 38.0%，为六大行业之首；平均每间公司总收益 3.733 亿元（+38.8%）。营运开支及雇员薪酬合计 750 亿元（+2.0%）。全行约 2,700 间公司、8.19 万人从业。",
-      "why": "收入升 38%、成本只升 2%，说明这轮景气是靠新单撑起来的，而不是靠加人加开支。对 IFA：行业在扩张，议价空间在；但同一组数据也会被监管用来追问「钱是花在渠道费用还是客户保障上」，佣金与费用的口径只会更紧。",
-      "sourceLabel": "政府统计处（新闻公报）",
-      "sourceTier": "official",
-      "tags": [
-        "保险业总收益",
-        "政府统计处",
-        "2025年",
-        "万亿"
-      ],
-      "themes": [
-        "hong-kong",
-        "statistics",
-        "market"
-      ],
-      "publishedAt": "2026-11-30T16:30:00+08:00",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202611/30/P2026113000279.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-2025-insurance-sector-receipts-20261130",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
         "midback": 2,
         "lead": 2,
         "cross": 1
@@ -557,6 +533,37 @@
       "score": 88,
       "originalUrl": "https://www.info.gov.hk/gia/general/202612/07/P2026120700426.htm",
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261207-mpf-full-portability-phase1",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "hkma-20261210-base-rate-4-5-fed-hike",
+      "title": "金管局上调基本利率至 4.5%：美联储 12 月再加息 25 基点　HIBOR 五日移动平均仍为 3.14% [EN原文]",
+      "summary": "金管局 12 月 10 日按预设公式把基本利率由 4.25% 上调 25 基点至 4.5%，跟随美联储 12 月 9 日（美国时间）上调联邦基金目标区间。按公式，基本利率取「联邦基金目标区间下限加 50 基点」（4.5%）与「隔夜及 1 个月 HIBOR 五日移动平均」（3.14%）两者较高者。即银行同业拆息与基准利率之间仍有约 136 基点差距，本地资金面尚未同步收紧。",
+      "why": "联系汇率下香港利率被动跟美，但 HIBOR 没同步，说明本地资金仍偏松。对 IFA 有三条直接传导：一是保费融资的浮动利率成本继续抬升，而上半年这类业务已占新单保费 36%，惠誉 12 月 8 日才警告零售化放大会放大退保与流动性风险；二是分红险非保证利益在利率上行期更难「演示即实现」，客户会追问实现率；三是资金转做定存与短债的诱因增加，储蓄险的对话要更早介入。",
+      "sourceLabel": "香港金管局新闻稿（2026-12-10）[EN原文]",
+      "sourceTier": "official",
+      "tags": [
+        "基本利率",
+        "美联储",
+        "HIBOR",
+        "保费融资",
+        "利率风险"
+      ],
+      "themes": [
+        "interest-rate",
+        "premium-financing"
+      ],
+      "publishedAt": "2026-12-10",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261210-base-rate-4-5-fed-hike",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
