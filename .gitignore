@@ -52,3 +52,4 @@ _ia_jina_*.txt
 
 # 内部运维文档（曾误公开：含邮箱与流程说明）
 docs/
+data/_crosscheck/
