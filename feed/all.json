@@ -1,9 +1,24 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-14T10:14:20Z",
-  "itemCount": 1922,
+  "generatedAt": "2026-12-14T13:13:16Z",
+  "itemCount": 1923,
   "items": [
+    {
+      "id": "hkcd-20261214-hkcia-five-year-plan-briefing",
+      "title": "中资保险业协会五年规划解读会：张云正称一般业务撑「四中心」、长期业务推跨境养老与医疗",
+      "sourceTier": "media",
+      "themes": [
+        "five-year-plan",
+        "policy",
+        "reg",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-14T18:13:00+08:00",
+      "score": 66,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkcd-20261214-hkcia-five-year-plan-briefing",
+      "originalUrl": "https://www.hkcd.com.hk/hkcdweb/content/2026/12/14/content_8790586.html"
+    },
     {
       "id": "ctf-20261214-hainan-medical-network",
       "title": "周大福人寿把内地医疗网络延伸至海南：首家覆盖海南德雅医院，含住院直付与陪诊通道",

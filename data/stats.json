@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1922 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1922 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1923 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1923 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1922,
+    "totalItems": 1923,
     "sourceTiers": [
       {
         "tier": "official",
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 742,
+        "count": 743,
         "label": "媒体报道"
       },
       {
@@ -736,7 +736,7 @@
       },
       {
         "theme": "reg",
-        "count": 183,
+        "count": 184,
         "label": "监管"
       },
       {
