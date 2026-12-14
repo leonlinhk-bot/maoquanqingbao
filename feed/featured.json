@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-13T13:15:30Z",
+  "generatedAt": "2026-12-14T08:20:18Z",
   "itemCount": 20,
   "items": [
     {
@@ -69,6 +69,23 @@
         "lead": 2,
         "cross": 1
       }
+    },
+    {
+      "id": "cmb-hk-20261211-pf-prime-rate",
+      "title": "招行香港上调保费融资港元最优惠利率至 5.375%　12 月 11 日起生效",
+      "summary": "招商银行香港分行公告，自 2026 年 12 月 11 日起，该行保费融资贷款的港元最优惠利率由年利率 5.25 厘上调至 5.375 厘，调整后利率于下一个还款日生效。该行上一次调整为 2025 年 11 月 3 日，由 5.375 厘下调至 5.25 厘。",
+      "why": "保费融资的成本传导已从拆息走到银行牌价：1 个月 HIBOR 报 3.645% 创逾一年新高后，银行开始上调 PF 定价。对已做保费融资的客户这是最直接的成本变化信号，对准备做的客户则是重算负利差的时点。",
+      "sourceLabel": "招商银行香港分行公告（2026-12-11）",
+      "sourceTier": "insurer",
+      "tags": [],
+      "themes": [],
+      "publishedAt": "2026-12-11T10:00:00+08:00",
+      "effectiveAt": "",
+      "score": 80,
+      "originalUrl": "https://hk.cmbchina.com/Notice/Detail?guid=fd875594-d90b-4562-9ec2-903172d62f8b",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cmb-hk-20261211-pf-prime-rate",
+      "verifyStatus": "verified",
+      "rolesImpact": {}
     },
     {
       "id": "ia-cir-20261211-gl36-revised",
@@ -293,38 +310,6 @@
       }
     },
     {
-      "id": "artemis-20261210-morningstar-dbrs-2027-renewals",
-      "title": "晨星 DBRS：2027 年 1 月再保续保料再降至少 10%　守住附件点、把峰值风险交给第三方资本 [EN原文]",
-      "summary": "评级机构 Morningstar DBRS 12 月 10 日的市场展望判断，2027 年考验再保人的盈利能力而非资本实力：2026 年首三季全球巨灾保险损失约 920 亿美元，为 2019 年以来同期最低；单一事件损失超 100 亿美元已连续六个季度未出现，次生灾害（欧美强对流）占损失逾半。在 2026 年 1 月与年中分别降价约 12% 与 20% 后，预计 2027 年 1 月续保再降至少 10%，回到 2022 年水平。全球再保资本 2026 上半年创 6,880 亿美元纪录，第三方资本升 9% 至 1,470 亿美元。",
-      "why": "再保价格连续三年下行，短期对保司是成本利好，但也意味着条款在松动：低层与聚合保障的条件已自 2026 年年中起放宽。报告的建议是守住附件点、把峰值风险转给第三方资本。对产品端，巨灾与极端天气相关保障的定价与承保条件在 2027 年有松动空间；对风险端，条款松动期签下的保障，续保时必须重新核对，别把「今年保得到」当成「明年还在」。",
-      "sourceLabel": "Artemis 引 Morningstar DBRS 报告（2026-12-10）[EN原文]",
-      "sourceTier": "pro",
-      "tags": [
-        "再保险",
-        "续保",
-        "晨星DBRS",
-        "第三方资本",
-        "巨灾损失"
-      ],
-      "themes": [
-        "reinsurance",
-        "pricing",
-        "capital"
-      ],
-      "publishedAt": "2026-12-10",
-      "effectiveAt": "",
-      "score": 72,
-      "originalUrl": "https://www.artemis.bm/news/attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=artemis-20261210-morningstar-dbrs-2027-renewals",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
       "id": "hkma-20261202-joint-warning-data-breach-scams",
       "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
       "summary": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。",
@@ -384,6 +369,38 @@
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ia-20261209-annual-report-2025-26",
+      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
+      "summary": "保监局 12 月 9 日发表《2025-26 年报》，主题「巩固市场韧性 化为竞争优势」。截至 2026 年 3 月 31 日：161 家获授权保险公司、123,859 名持牌保险中介。年内对保险公司实地查察 35 次、对经纪公司 15 次，后者发现逾 84 项须采取补救措施的问题；罚款 1,044 万港元、结案调查 38 宗、纪律行动 37 项；接获 1,193 宗新投诉，累计处理 1,539 宗（结案 1,086、转介 57、进行中 396）。另支持 7 家险企在港设立 AI 卓越中心，并开始就 AI 治理框架接触业界。行政总监张云正表示来年「行为与文化」应列优先。",
+      "why": "年报是全年监管取向的官方定调，比单条通函更能预示下一年的检查重点。今年把「行为与文化」写在最前，并点名「有价值的产品设计」与「中介与客户的终身关系」，意味着销售流程留痕、售后回访、产品价值审查会比往年更受关注。对 IFA 的直接含义：把「卖完就走」转成「可复查的长期服务」会是硬要求。",
+      "sourceLabel": "保险业监管局新闻稿（2026-12-09）[EN原文]",
+      "sourceTier": "official",
+      "tags": [
+        "保监局",
+        "年报",
+        "行为与文化",
+        "十五五",
+        "监管取向"
+      ],
+      "themes": [
+        "conduct-culture",
+        "annual-report",
+        "supervision"
+      ],
+      "publishedAt": "2026-12-09",
+      "effectiveAt": "",
+      "score": 90,
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
         "midback": 2,
         "lead": 2,
         "cross": 1
@@ -549,70 +566,6 @@
       }
     },
     {
-      "id": "ia-20261209-annual-report-2025-26",
-      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
-      "summary": "保监局 12 月 9 日发表《2025-26 年报》，主题为「巩固市场韧性 化为竞争优势」，称在宏观经济与地缘政治逆风下，透过审慎监管、行为监管、调查与纪律处分、市场推广及内部能力建设推动市场发展。主席姚建华指国家「十五五」规划把香港定位为国际金融、航运、贸易及创新科技中心，并须以高质人才枢纽为依托，推进「四中心一枢纽」。行政总监张云正表示，来年「行为与文化」应列优先——香港排名上升、吸引区域内客户，保司须推动有价值的产品设计，中介须与保单持有人建立终身关系。年报全文、摘要及动画版已上载官网。",
-      "why": "年报是全年监管取向的官方定调，比单条通函更能预示下一年的检查重点。今年把「行为与文化」写在最前，并点名「有价值的产品设计」与「中介与客户的终身关系」，意味着销售流程留痕、售后回访、产品价值审查会比往年更受关注。对 IFA 的直接含义：把「卖完就走」转成「可复查的长期服务」会是硬要求。",
-      "sourceLabel": "保险业监管局新闻稿（2026-12-09）[EN原文]",
-      "sourceTier": "official",
-      "tags": [
-        "保监局",
-        "年报",
-        "行为与文化",
-        "十五五",
-        "监管取向"
-      ],
-      "themes": [
-        "conduct-culture",
-        "annual-report",
-        "supervision"
-      ],
-      "publishedAt": "2026-12-09",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "govhk-20261130-18-cyber-measures",
-      "title": "港府公布 18 项强化网络安全措施　拟修例引入强制外泄通报与行政罚款",
-      "summary": "政府 11 月 30 日公布 18 项措施，分四大范畴：强化防御（12 月起为政府部门高风险系统做 AI 保安扫描，并为中小企及非政府机构高风险系统提供一次性免费扫描；明年上半年推网络安全认证与威胁情报共享）、加强个人资料收集与保留要求、强化事故后处理、公众教育。其中四项需修例：订定资料保留时限政策、直接规管资料处理者、引入限时强制外泄通报、对违规者施加行政罚款，12 月 21 日先在立法会政制事务委员会咨询。",
-      "why": "这是本轮外泄的政策总回应，也是外泄通报制度六年来第一次真正被推到立法日程。对 IFA 的实义：现在仍属自愿通报，客户资料出事没有法定时限；但修例方向一旦落地，「延迟通报」会从公关问题变成法律责任。别把咨询稿当已经生效的法律，也别当它不会发生。",
-      "sourceLabel": "香港特区政府新闻公报（11 月 30 日）",
-      "sourceTier": "official",
-      "tags": [
-        "18项措施",
-        "强制通报",
-        "私隐条例",
-        "行政罚款",
-        "网络安全"
-      ],
-      "themes": [
-        "cyber",
-        "policy",
-        "privacy"
-      ],
-      "publishedAt": "2026-11-30",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://news.gov.hk/chi/2026/11/20261130/20261130_123735_684.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261130-18-cyber-measures",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 3,
-        "lead": 3,
-        "cross": 3
-      }
-    },
-    {
       "id": "sunlife-20261202-info-security-incident",
       "title": "永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅",
       "summary": "香港永明金融 12 月 2 日在官网刊出「资讯安全事件」通告：11 月 30 日发现有人未经授权查阅其中一个系统，部分人寿及康健客户资料可能被查阅，强积金帐户及客户未受影响。公司称已即时控制、向「相关部门」通报并陆续联络受影响客户，服务如常。通告未公布受影响人数与资料种类，亦未点名通报对象。",
@@ -641,6 +594,38 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "govhk-20261206-baptist-hospital-cyber-incident",
+      "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
+      "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
+      "why": "醫療機構外洩與保司外洩同期發生，說明客戶眼中的「病歷保密」已不限於保險公司——私家醫院網站、醫生交表程式都是薄弱環節。衞生署援引《私營醫療機構條例》要求四周交報告，是醫療網絡合作、高端醫療產品溝通時可直接引用的合規案例。",
+      "sourceLabel": "香港特區政府新聞公報（衞生署）",
+      "sourceTier": "official",
+      "tags": [
+        "衞生署",
+        "香港浸信會醫院",
+        "網絡安全",
+        "私營醫療機構條例",
+        "病人資料"
+      ],
+      "themes": [
+        "cyber",
+        "health",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-06T21:45:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261206-baptist-hospital-cyber-incident",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
       }
     }
   ]
