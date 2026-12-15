@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-15T09:32:38Z",
+  "generatedAt": "2026-12-15T09:32:50Z",
   "itemCount": 20,
   "items": [
     {
@@ -69,6 +69,38 @@
         "midback": 2,
         "lead": 1,
         "cross": 2
+      }
+    },
+    {
+      "id": "insurtech-weibao-samsung-ai-claims-20261214",
+      "title": "腾讯微保×三星财险「AI核赔」上线　平均10秒出结果、门诊结案时效缩至0.1天",
+      "summary": "腾讯微保与三星财险共建的「AI核赔」正式上线：将核赔规则前置，融合大模型、OCR、产品规则库及ICD／医院／医保「三库」，用户提交报案后秒级完成票据识别、核责、风控与理算。平台称平均10秒输出核赔结果、最快4秒，95%案件30秒内完成理算，准确率98%以上；门诊总结案时效由0.6天降至0.1天、赔款最快10分钟到账，大额、复杂及争议案件仍由人工深度介入。AI智能报案已覆盖超百款人身险产品，截至2026年11月累计协助70万件报案。",
+      "why": "这是「规则前置＋人机协同」把核赔从人工比单变成秒级预审的可核数字案例：AI做标准化门诊件、人做疑难争议，正是理赔自动化最该讲清的边界；内地平台＋保司共建模式，对香港保司与中介谈AI理赔分工有直接参考。",
+      "sourceLabel": "经济参考网",
+      "sourceTier": "insurer",
+      "tags": [
+        "腾讯微保",
+        "三星财险",
+        "AI核赔",
+        "理赔自动化",
+        "10秒"
+      ],
+      "themes": [
+        "ai",
+        "claims",
+        "insurtech"
+      ],
+      "publishedAt": "2026-12-14T14:27:00+08:00",
+      "effectiveAt": "",
+      "score": 76,
+      "originalUrl": "http://jjckb.xinhuanet.com/20261214/e94f30209fec4600b26ab3262550d138/c.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insurtech-weibao-samsung-ai-claims-20261214",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
+        "lead": 2,
+        "cross": 1
       }
     },
     {
@@ -297,39 +329,6 @@
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "ib-20261211-japan-jics-bermuda-block-reinsurance",
-      "title": "日本 J-ICS 生效催生「整批再保」潮：寿险准备金迁往百慕大　可交易规模估 1,500–3,000 亿美元 [EN原文]",
-      "summary": "日本金融厅以经济价值为基础的 J-ICS 取代旧偿付能力框架，自 2026 年 3 月 31 日止财政年度起适用，按 99.5% 置信水平校准，对利率、退保与资产负债错配更敏感。整批再保（block reinsurance）因此成为主要资本释放工具：Taiyo Life 与 Fortitude 约 40 亿美元（2025 年 3 月）、日本邮政保险与 Talcott 36 亿美元；2026 年 11 月日本邮政再以约 5.07 亿美元投资 Scor 管理的百慕大载体，覆盖约 188 亿美元准备金的长寿风险。T&D 控股 12 月 8 日董事会批准最多 2.31 亿美元入股 Sconset Reinsurance II（承接安联北美固定指数年金业务一部分）。日本已占百慕大长期再保分入业务的 11%（美国 82%，Biltir 数据）；Freshfields 估计日本约 3 万亿美元寿险准备金中 5–10%（1,500–3,000 亿美元）未来五年可能交易。日本金融厅 2026 年 7 月已修订再保监管指引，收紧交易对手风险与「回拨」（recapture）审查。",
-      "why": "这是香港的镜像案例：本地 RBC 修订 2026-12-31 生效，同样以资本效率为导向。日本经验说明规则一改，整批再保与离岸载体就从个别交易变成结构性需求——理解「离岸再保 → 回拨风险 → 保单履约」这条链，才能判断保司资本动作对产品定价与长期履约的含义。",
-      "sourceLabel": "Insurance Business Asia [EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "J-ICS",
-        "整批再保",
-        "百慕大",
-        "T&D",
-        "回拨风险"
-      ],
-      "themes": [
-        "reinsurance",
-        "capital",
-        "offshore",
-        "apac"
-      ],
-      "publishedAt": "2026-12-11T21:56:00+08:00",
-      "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/life-insurance/japans-life-insurers-accelerate-bermuda-reinsurance-push-under-new-capital-rules-600843.aspx",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ib-20261211-japan-jics-bermuda-block-reinsurance",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
         "midback": 2,
         "lead": 2,
         "cross": 2

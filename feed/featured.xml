@@ -5,7 +5,7 @@
     <link>https://hkmaoquanqingbao.com</link>
     <description>香港保险监管与行业资讯聚合导读 · 每条可回追原文</description>
     <language>zh-Hant</language>
-    <lastBuildDate>2026-12-15T09:32:38Z</lastBuildDate>
+    <lastBuildDate>2026-12-15T09:32:50Z</lastBuildDate>
     <atom:link href="https://hkmaoquanqingbao.com/feed/featured.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>中资保险业协会五年规划解读会：张云正称一般业务撑「四中心」、长期业务推跨境养老与医疗</title>
@@ -20,6 +20,13 @@
       <guid isPermaLink="false">ctf-20261214-hainan-medical-network@hkmaoquanqingbao</guid>
       <pubDate>2026-12-14T17:30:00+08:00</pubDate>
       <description><![CDATA[周大福人寿 12 月 14 日宣布，透过授权医疗服务夥伴联合医务集团（UMP）及海南德雅医院，成为首家为合资格客户提供海南德雅医院就医支援的香港保险公司，网络并涵盖上海交大医学院附属瑞金医院海南医院。服务由「尚逸医疗」24 小时热线接入，包括注册护士谘询、医生转介、内地陪诊及 VIP 通道、机场点对点接送、入院前预约，以及符合保单条款并取得预先批核后的住院医疗费用直付。海南德雅医院为博鳌乐城国际医疗旅游先行区首家港资医院。<br/><br/><strong>为什么重要：</strong>大湾区跨境医疗的竞争已从「覆盖多少城市」转到「具体哪家医院、能不能直付」。这条是保司把服务落到单家医院的样本：客户问「北上就医怎么赔、要不要先垫钱」，答案就在直付与预先批核这两个条件上。]]></description>
+    </item>
+    <item>
+      <title>腾讯微保×三星财险「AI核赔」上线　平均10秒出结果、门诊结案时效缩至0.1天</title>
+      <link>http://jjckb.xinhuanet.com/20261214/e94f30209fec4600b26ab3262550d138/c.html</link>
+      <guid isPermaLink="false">insurtech-weibao-samsung-ai-claims-20261214@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-14T14:27:00+08:00</pubDate>
+      <description><![CDATA[腾讯微保与三星财险共建的「AI核赔」正式上线：将核赔规则前置，融合大模型、OCR、产品规则库及ICD／医院／医保「三库」，用户提交报案后秒级完成票据识别、核责、风控与理算。平台称平均10秒输出核赔结果、最快4秒，95%案件30秒内完成理算，准确率98%以上；门诊总结案时效由0.6天降至0.1天、赔款最快10分钟到账，大额、复杂及争议案件仍由人工深度介入。AI智能报案已覆盖超百款人身险产品，截至2026年11月累计协助70万件报案。<br/><br/><strong>为什么重要：</strong>这是「规则前置＋人机协同」把核赔从人工比单变成秒级预审的可核数字案例：AI做标准化门诊件、人做疑难争议，正是理赔自动化最该讲清的边界；内地平台＋保司共建模式，对香港保司与中介谈AI理赔分工有直接参考。]]></description>
     </item>
     <item>
       <title>QBE 估 2027 年 14 个市场重大网络中断事件升至 297 宗　第三方涉入资料外泄倍增至 30% [EN原文]</title>
@@ -69,13 +76,6 @@
       <guid isPermaLink="false">axa-20261212-data-breach-80@hkmaoquanqingbao</guid>
       <pubDate>2026-12-12</pubDate>
       <description><![CDATA[安盛香港及澳门表示，12 月 8 日发现一宗涉及非客户直接使用系统的资讯安全事件，导致部分客户及相关理财顾问的部分个人资料在未经授权情况下被查阅。公司已暂停受影响功能、加强系统保安及监察，并向监管机构通报、通知受影响人士，客户服务维持正常。私隐专员公署回复指 12 月 10 日接获通报，初步资料显示约 80 名顾客受影响，可能涉及姓名、电话、电邮、地址及健康资讯，已按既定机制展开循规审查。<br/><br/><strong>为什么重要：</strong>规模只有 80 人，但受影响者包含「理财顾问」——这跟前面几家不同：中介自身的客户名单与联络方式也可能在泄露范围内。11 月中以来至少 7 家保险公司出事，监管已明言收紧恒常网络防御检视，中介的档案管理会被一并审视。]]></description>
-    </item>
-    <item>
-      <title>日本 J-ICS 生效催生「整批再保」潮：寿险准备金迁往百慕大　可交易规模估 1,500–3,000 亿美元 [EN原文]</title>
-      <link>https://www.insurancebusinessmag.com/asia/news/life-insurance/japans-life-insurers-accelerate-bermuda-reinsurance-push-under-new-capital-rules-600843.aspx</link>
-      <guid isPermaLink="false">ib-20261211-japan-jics-bermuda-block-reinsurance@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-11T21:56:00+08:00</pubDate>
-      <description><![CDATA[日本金融厅以经济价值为基础的 J-ICS 取代旧偿付能力框架，自 2026 年 3 月 31 日止财政年度起适用，按 99.5% 置信水平校准，对利率、退保与资产负债错配更敏感。整批再保（block reinsurance）因此成为主要资本释放工具：Taiyo Life 与 Fortitude 约 40 亿美元（2025 年 3 月）、日本邮政保险与 Talcott 36 亿美元；2026 年 11 月日本邮政再以约 5.07 亿美元投资 Scor 管理的百慕大载体，覆盖约 188 亿美元准备金的长寿风险。T&D 控股 12 月 8 日董事会批准最多 2.31 亿美元入股 Sconset Reinsurance II（承接安联北美固定指数年金业务一部分）。日本已占百慕大长期再保分入业务的 11%（美国 82%，Biltir 数据）；Freshfields 估计日本约 3 万亿美元寿险准备金中 5–10%（1,500–3,000 亿美元）未来五年可能交易。日本金融厅 2026 年 7 月已修订再保监管指引，收紧交易对手风险与「回拨」（recapture）审查。<br/><br/><strong>为什么重要：</strong>这是香港的镜像案例：本地 RBC 修订 2026-12-31 生效，同样以资本效率为导向。日本经验说明规则一改，整批再保与离岸载体就从个别交易变成结构性需求——理解「离岸再保 → 回拨风险 → 保单履约」这条链，才能判断保司资本动作对产品定价与长期履约的含义。]]></description>
     </item>
     <item>
       <title>保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。</title>

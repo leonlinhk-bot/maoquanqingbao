@@ -1,11 +1,11 @@
 {
   "meta": {
     "product": "猫圈儿港险情报站",
-    "generatedAt": "2026-12-15T17:32:25+08:00",
-    "itemCount": 1929,
+    "generatedAt": "2026-12-15T17:32:47+08:00",
+    "itemCount": 1934,
     "windowNote": {
-      "sc": "本库1929条。",
-      "tc": "本庫1929條。"
+      "sc": "本库1934条。",
+      "tc": "本庫1934條。"
     },
     "sourcesPrimary": [
       "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
@@ -326,6 +326,423 @@
     "ia-20260712-speech"
   ],
   "items": [
+    {
+      "id": "belairdirect-chatgpt-auto-quote-20261211",
+      "clusterCount": 1,
+      "score": 75,
+      "verifyStatus": "pending",
+      "sourceTier": "insurer",
+      "sourceKey": "belairdirect",
+      "title": {
+        "sc": "加拿大belairdirect成首间在ChatGPT内提供车险报价的保司　插件直连报价引擎、投保仍回官网或电话",
+        "tc": "加拿大belairdirect成首間在ChatGPT內提供車險報價的保司　插件直連報價引擎、投保仍回官網或電話"
+      },
+      "summary": {
+        "sc": "Intact Financial旗下belairdirect 12月11日推出ChatGPT插件，成为加拿大首间可在ChatGPT内完成车险报价的保险公司：安大略省单一车辆、单一驾驶人的合资格客户可在对话中逐条回答、核对并确认资料后取得报价；插件直连其安全报价工具，内置所需同意与披露。ChatGPT只做报价，客户仍须转往belairdirect.com或电话完成投保。公司称这是其十年AI投资的延伸，下一步扩至其他省份与家居保险。业界视为保险分销进入「对话式AI入口」的首个北美实例。",
+        "tc": "Intact Financial旗下belairdirect 12月11日推出ChatGPT插件，成為加拿大首間可在ChatGPT內完成車險報價的保險公司：安大略省單一車輛、單一駕駛人的合資格客戶可在對話中逐條回答、核對並確認資料後取得報價；插件直連其安全報價工具，內置所需同意與披露。ChatGPT只做報價，客戶仍須轉往belairdirect.com或電話完成投保。公司稱這是其十年AI投資的延伸，下一步擴至其他省份與家居保險。業界視為保險分銷進入「對話式AI入口」的首個北美實例。"
+      },
+      "why": {
+        "sc": "分销入口的迁移信号：客户已经在ChatGPT里问保险，保司开始把「报价」放进对话界面，但把「成交」留在受监管渠道。对中介的意义不是被替代，而是「被比较的方式」变了——报价透明化后，专业价值要落在解释条款、核保沟通与售后。",
+        "tc": "分銷入口的遷移信號：客戶已經在ChatGPT裡問保險，保司開始把「報價」放進對話界面，但把「成交」留在受監管渠道。對中介的意義不是被替代，而是「被比較的方式」變了——報價透明化後，專業價值要落在解釋條款、核保溝通與售後。"
+      },
+      "actions": {
+        "front": {
+          "sc": "客户拿着ChatGPT报价来问：把「报价≠承保」讲清，重点比条款与除外",
+          "tc": "客戶拿著ChatGPT報價來問：把「報價≠承保」講清，重點比條款與除外"
+        },
+        "midback": {
+          "sc": "渠道合规评估：对话式AI入口的同意、披露与身份验证要求",
+          "tc": "渠道合規評估：對話式AI入口的同意、披露與身份驗證要求"
+        },
+        "lead": {
+          "sc": "关注AI入口对获客与比价流程的重塑",
+          "tc": "關注AI入口對獲客與比價流程的重塑"
+        },
+        "cross": {}
+      },
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 0
+      },
+      "source": {
+        "sc": "belairdirect（CNW）",
+        "lang": "en"
+      },
+      "boards": [
+        "tech",
+        "insurer"
+      ],
+      "themes": [
+        "ai",
+        "distribution",
+        "insurtech"
+      ],
+      "tags": {
+        "sc": [
+          "belairdirect",
+          "ChatGPT",
+          "车险报价",
+          "对话式AI",
+          "分销渠道"
+        ],
+        "tc": [
+          "belairdirect",
+          "ChatGPT",
+          "車險報價",
+          "對話式AI",
+          "分銷渠道"
+        ]
+      },
+      "contentKind": "press",
+      "publishedAt": "2026-12-11",
+      "originalUrl": "https://www.newswire.ca/news-releases/belairdirect-becomes-first-canadian-auto-insurer-to-offer-auto-insurance-quoting-in-chatgpt-827986745.html",
+      "ingestedAt": "2026-12-15T17:32:47+08:00",
+      "contentRole": {
+        "sc": "本站导读",
+        "tc": "本站導讀"
+      },
+      "featured": false,
+      "evergreen": false,
+      "summaryShort": {
+        "sc": "Intact Financial旗下belairdirect 12月11日推出ChatGPT插件，成为加拿大首间可在ChatGPT内完成车险报价的保险公司：安大略省单一车辆、单一驾驶人的合资格客户可在对话中逐条回答、核对并确认资料后取得报价…",
+        "tc": "Intact Financial旗下belairdirect 12月11日推出ChatGPT插件，成為加拿大首間可在ChatGPT內完成車險報價的保險公司：安大略省單一車輛、單一駕駛人的合資格客戶可在對話中逐條回答、核對並確認資料後取得報價…"
+      }
+    },
+    {
+      "id": "veridox-seed-6-5m-ai-claims-fraud-20261201",
+      "clusterCount": 1,
+      "score": 70,
+      "verifyStatus": "pending",
+      "sourceTier": "pro",
+      "sourceKey": "veridox",
+      "title": {
+        "sc": "英国Veridox完成650万美元种子轮　以AI对抗AI伪造理赔证据、设「AI法庭」审查真伪",
+        "tc": "英國Veridox完成650萬美元種子輪　以AI對抗AI偽造理賠證據、設「AI法庭」審查真偽"
+      },
+      "summary": {
+        "sc": "曼彻斯特保险科技Veridox 12月1日宣布完成650万美元种子轮，由NPIF II–PXN Equity Finance领投，Outward VC、Seed X、Haatch参与，累计融资780万美元。平台在理赔材料进入调查员前自动检查文件与图片的元数据、压缩痕迹等，筛出疑似篡改或AI生成的高风险个案；其「AI Courtroom」由控辩双方AI代理各自举证、再由AI「法官」判断证据真伪，最终结论仍由人决定。客户包括加拿大Wawanesa Mutual、第三方理赔管理商及律所Kennedys、DAC Beachcroft。引Aviva 2026年6月数据：其品牌疑似理赔欺诈达2.33亿英镑，诈骗者越来越多使用AI生成图片与文件。",
+        "tc": "曼徹斯特保險科技Veridox 12月1日宣布完成650萬美元種子輪，由NPIF II–PXN Equity Finance領投，Outward VC、Seed X、Haatch參與，累計融資780萬美元。平台在理賠材料進入調查員前自動檢查文件與圖片的元數據、壓縮痕跡等，篩出疑似篡改或AI生成的高風險個案；其「AI Courtroom」由控辯雙方AI代理各自舉證、再由AI「法官」判斷證據真偽，最終結論仍由人決定。客戶包括加拿大Wawanesa Mutual、第三方理賠管理商及律所Kennedys、DAC Beachcroft。引Aviva 2026年6月數據：其品牌疑似理賠欺詐達2.33億英鎊，詐騙者越來越多使用AI生成圖片與文件。"
+      },
+      "why": {
+        "sc": "生成式AI让假照片、假单据的成本趋近于零，理赔风控的攻防已变成「AI对AI」。这个案例把筛查放在调查员之前、把可解释证据留给法庭，正好回答「AI参与拒赔如何自证」；Aviva的2.33亿英镑数字也说明这不是未来问题。",
+        "tc": "生成式AI讓假照片、假單據的成本趨近於零，理賠風控的攻防已變成「AI對AI」。這個案例把篩查放在調查員之前、把可解釋證據留給法庭，正好回答「AI參與拒賠如何自證」；Aviva的2.33億英鎊數字也說明這不是未來問題。"
+      },
+      "actions": {
+        "front": {
+          "sc": "提醒客户：理赔照片与单据请保留原件，AI筛查会看元数据",
+          "tc": "提醒客戶：理賠照片與單據請保留原件，AI篩查會看元數據"
+        },
+        "midback": {
+          "sc": "理赔反欺诈流程评估「材料真伪筛查」环节的投入",
+          "tc": "理賠反欺詐流程評估「材料真偽篩查」環節的投入"
+        },
+        "lead": {
+          "sc": "AI伪造证据对理赔成本与拒赔争议的影响",
+          "tc": "AI偽造證據對理賠成本與拒賠爭議的影響"
+        },
+        "cross": {}
+      },
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 0
+      },
+      "source": {
+        "sc": "Tech.eu / PXN Ventures",
+        "lang": "en"
+      },
+      "boards": [
+        "tech",
+        "market"
+      ],
+      "themes": [
+        "insurtech",
+        "funding",
+        "fraud"
+      ],
+      "tags": {
+        "sc": [
+          "Veridox",
+          "AI伪造",
+          "理赔反欺诈",
+          "种子轮",
+          "AI法庭"
+        ],
+        "tc": [
+          "Veridox",
+          "AI偽造",
+          "理賠反欺詐",
+          "種子輪",
+          "AI法庭"
+        ]
+      },
+      "contentKind": "news",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+      "ingestedAt": "2026-12-15T17:32:47+08:00",
+      "contentRole": {
+        "sc": "本站导读",
+        "tc": "本站導讀"
+      },
+      "featured": false,
+      "evergreen": false,
+      "summaryShort": {
+        "sc": "曼彻斯特保险科技Veridox 12月1日宣布完成650万美元种子轮，由NPIF II–PXN Equity Finance领投，Outward VC、Seed X、Haatch参与，累计融资780万美元。",
+        "tc": "曼徹斯特保險科技Veridox 12月1日宣布完成650萬美元種子輪，由NPIF II–PXN Equity Finance領投，Outward VC、Seed X、Haatch參與，累計融資780萬美元。"
+      }
+    },
+    {
+      "id": "obin-series-a-28m-20261208",
+      "clusterCount": 1,
+      "score": 72,
+      "verifyStatus": "pending",
+      "sourceTier": "pro",
+      "sourceKey": "obin",
+      "title": {
+        "sc": "代理式AI平台Obin完成2,800万美元A轮　纽约人寿战略投资、累计融资3,500万",
+        "tc": "代理式AI平台Obin完成2,800萬美元A輪　紐約人壽戰略投資、累計融資3,500萬"
+      },
+      "summary": {
+        "sc": "纽约金融AI代理平台Obin 12月8日宣布完成2,800万美元A轮，由Peak XV Partners领投，纽约人寿（New York Life）战略投资、旧股东Motive Partners跟投，累计融资3,500万美元。平台面向受监管金融机构，覆盖核保、理赔、组合监控等场景；强调「模型负责阅读、金融编译器负责决定」，让代理在机构自身治理与模型风险框架内运行，强化审计与跨云／跨模型可移植性。纽约人寿CIO Deepa Soni称已将其列为战略AI伙伴。资金用于把代理从试点推入多部门生产环境。",
+        "tc": "紐約金融AI代理平台Obin 12月8日宣布完成2,800萬美元A輪，由Peak XV Partners領投，紐約人壽（New York Life）戰略投資、舊股東Motive Partners跟投，累計融資3,500萬美元。平台面向受監管金融機構，覆蓋核保、理賠、組合監控等場景；強調「模型負責閱讀、金融編譯器負責決定」，讓代理在機構自身治理與模型風險框架內運行，強化審計與跨雲／跨模型可移植性。紐約人壽CIO Deepa Soni稱已將其列為戰略AI夥伴。資金用於把代理從試點推入多部門生產環境。"
+      },
+      "why": {
+        "sc": "保险公司直接下场做战略投资者，选的是「受治理的代理式AI」而非单点工具——反映保司采购逻辑从「买copilot」转向「要能进生产、可审计的代理平台」。对评估香港保司同类采购与供应商格局有参考。",
+        "tc": "保險公司直接下場做戰略投資者，選的是「受治理的代理式AI」而非單點工具——反映保司採購邏輯從「買copilot」轉向「要能進生產、可審計的代理平台」。對評估香港保司同類採購與供應商格局有參考。"
+      },
+      "actions": {
+        "front": {},
+        "midback": {
+          "sc": "代理平台选型看三件事：治理与审计、模型可换、权限边界",
+          "tc": "代理平台選型看三件事：治理與審計、模型可換、權限邊界"
+        },
+        "lead": {
+          "sc": "保险AI融资与保司战略投资动向观察",
+          "tc": "保險AI融資與保司戰略投資動向觀察"
+        },
+        "cross": {}
+      },
+      "rolesImpact": {
+        "front": 0,
+        "midback": 2,
+        "lead": 2,
+        "cross": 0
+      },
+      "source": {
+        "sc": "Obin / Insurance Innovation Reporter",
+        "lang": "en"
+      },
+      "boards": [
+        "tech",
+        "market"
+      ],
+      "themes": [
+        "agentic-ai",
+        "insurtech",
+        "funding"
+      ],
+      "tags": {
+        "sc": [
+          "Obin",
+          "代理式AI",
+          "纽约人寿",
+          "A轮融资",
+          "保险科技"
+        ],
+        "tc": [
+          "Obin",
+          "代理式AI",
+          "紐約人壽",
+          "A輪融資",
+          "保險科技"
+        ]
+      },
+      "contentKind": "news",
+      "publishedAt": "2026-12-08",
+      "originalUrl": "https://www.obin.ai/blog/obin-raises-35m-series-a",
+      "ingestedAt": "2026-12-15T17:32:47+08:00",
+      "contentRole": {
+        "sc": "本站导读",
+        "tc": "本站導讀"
+      },
+      "featured": false,
+      "evergreen": false,
+      "summaryShort": {
+        "sc": "纽约金融AI代理平台Obin 12月8日宣布完成2,800万美元A轮，由Peak XV Partners领投，纽约人寿（New York Life）战略投资、旧股东Motive Partners跟投，累计融资3,500万美元。",
+        "tc": "紐約金融AI代理平台Obin 12月8日宣布完成2,800萬美元A輪，由Peak XV Partners領投，紐約人壽（New York Life）戰略投資、舊股東Motive Partners跟投，累計融資3,500萬美元。"
+      }
+    },
+    {
+      "id": "aihk-know-your-agent-guidelines-20261210",
+      "clusterCount": 1,
+      "score": 72,
+      "verifyStatus": "pending",
+      "sourceTier": "pro",
+      "sourceKey": "aihk",
+      "title": {
+        "sc": "香港人工智能协会发布「认识你的代理」指引　AI代理须建名册、定权限、重大行动留人拍板",
+        "tc": "香港人工智能協會發布「認識你的代理」指引　AI代理須建名冊、定權限、重大行動留人拍板"
+      },
+      "summary": {
+        "sc": "香港人工智能协会（AIHK）在年会上提出自愿性「Know Your Agent」指引：机构须为重要AI代理建立清单、指定责任人，并在部署前审批权限；涉及金融交易、敏感对外通讯等重大行动须获人工授权；同时须备有经测试的暂停代理与故障恢复程序，不应仅因试点成功就下放更大自主权。AXA香港及澳门Gary Ho指，须区分「推进个案」与「影响客户结果的决定」。指引出台之际，金管局金融学院11月报告显示13%金融机构已落地代理式AI、56%计划采用。",
+        "tc": "香港人工智能協會（AIHK）在年會上提出自願性「Know Your Agent」指引：機構須為重要AI代理建立清單、指定責任人，並在部署前審批權限；涉及金融交易、敏感對外通訊等重大行動須獲人工授權；同時須備有經測試的暫停代理與故障恢復程序，不應僅因試點成功就下放更大自主權。AXA香港及澳門Gary Ho指，須區分「推進個案」與「影響客戶結果的決定」。指引出台之際，金管局金融學院11月報告顯示13%金融機構已落地代理式AI、56%計劃採用。"
+      },
+      "why": {
+        "sc": "代理式AI的治理正在从「要不要用」转成「谁能授权它做什么」。AIHK这套「建名册、定权限、人工拍板」三件事，正好是保司与中介落地AI代理时最常漏的环节，也与MAS的「认识你的代理」思路同向，可作为内部AI治理清单的现成框架。",
+        "tc": "代理式AI的治理正在從「要不要用」轉成「誰能授權它做什麼」。AIHK這套「建名冊、定權限、人工拍板」三件事，正好是保司與中介落地AI代理時最常漏的環節，也與MAS的「認識你的代理」思路同向，可作為內部AI治理清單的現成框架。"
+      },
+      "actions": {
+        "front": {
+          "sc": "客户问「AI会不会替你决定」：讲清哪些步骤系统只推进、哪些必须持牌人拍板",
+          "tc": "客戶問「AI會不會替你決定」：講清哪些步驟系統只推進、哪些必須持牌人拍板"
+        },
+        "midback": {
+          "sc": "按「名册—责任人—权限审批—暂停程序」四件套自查团队AI工具",
+          "tc": "按「名冊—責任人—權限審批—暫停程序」四件套自查團隊AI工具"
+        },
+        "lead": {
+          "sc": "把AI代理权限分级写入团队制度，别等监管硬性要求",
+          "tc": "把AI代理權限分級寫入團隊制度，別等監管硬性要求"
+        },
+        "cross": {}
+      },
+      "rolesImpact": {
+        "front": 2,
+        "midback": 3,
+        "lead": 2,
+        "cross": 1
+      },
+      "source": {
+        "sc": "Insurance Business Asia（引 AIHK）",
+        "lang": "en"
+      },
+      "boards": [
+        "reg",
+        "tech"
+      ],
+      "themes": [
+        "ai-governance",
+        "agentic-ai",
+        "reg"
+      ],
+      "tags": {
+        "sc": [
+          "AI代理",
+          "Know Your Agent",
+          "AIHK",
+          "人工监督",
+          "AI治理"
+        ],
+        "tc": [
+          "AI代理",
+          "Know Your Agent",
+          "AIHK",
+          "人工監督",
+          "AI治理"
+        ]
+      },
+      "contentKind": "news",
+      "publishedAt": "2026-12-10",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/technology/hong-kong-ai-guidelines-call-for-human-oversight-of-insurance-decisions-600535.aspx",
+      "ingestedAt": "2026-12-15T17:32:47+08:00",
+      "contentRole": {
+        "sc": "本站导读",
+        "tc": "本站導讀"
+      },
+      "featured": false,
+      "evergreen": false,
+      "summaryShort": {
+        "sc": "香港人工智能协会（AIHK）在年会上提出自愿性「Know Your Agent」指引：机构须为重要AI代理建立清单、指定责任人，并在部署前审批权限；涉及金融交易、敏感对外通讯等重大行动须获人工授权；",
+        "tc": "香港人工智能協會（AIHK）在年會上提出自願性「Know Your Agent」指引：機構須為重要AI代理建立清單、指定責任人，並在部署前審批權限；涉及金融交易、敏感對外通訊等重大行動須獲人工授權；"
+      }
+    },
+    {
+      "id": "insurtech-weibao-samsung-ai-claims-20261214",
+      "clusterCount": 1,
+      "score": 76,
+      "verifyStatus": "pending",
+      "sourceTier": "insurer",
+      "sourceKey": "jjckb",
+      "title": {
+        "sc": "腾讯微保×三星财险「AI核赔」上线　平均10秒出结果、门诊结案时效缩至0.1天",
+        "tc": "騰訊微保×三星財險「AI核賠」上線　平均10秒出結果、門診結案時效縮至0.1天"
+      },
+      "summary": {
+        "sc": "腾讯微保与三星财险共建的「AI核赔」正式上线：将核赔规则前置，融合大模型、OCR、产品规则库及ICD／医院／医保「三库」，用户提交报案后秒级完成票据识别、核责、风控与理算。平台称平均10秒输出核赔结果、最快4秒，95%案件30秒内完成理算，准确率98%以上；门诊总结案时效由0.6天降至0.1天、赔款最快10分钟到账，大额、复杂及争议案件仍由人工深度介入。AI智能报案已覆盖超百款人身险产品，截至2026年11月累计协助70万件报案。",
+        "tc": "騰訊微保與三星財險共建的「AI核賠」正式上線：將核賠規則前置，融合大模型、OCR、產品規則庫及ICD／醫院／醫保「三庫」，用戶提交報案後秒級完成票據識別、核責、風控與理算。平台稱平均10秒輸出核賠結果、最快4秒，95%案件30秒內完成理算，準確率98%以上；門診總結案時效由0.6天降至0.1天、賠款最快10分鐘到賬，大額、複雜及爭議案件仍由人工深度介入。AI智能報案已覆蓋超百款人身險產品，截至2026年11月累計協助70萬件報案。"
+      },
+      "why": {
+        "sc": "这是「规则前置＋人机协同」把核赔从人工比单变成秒级预审的可核数字案例：AI做标准化门诊件、人做疑难争议，正是理赔自动化最该讲清的边界；内地平台＋保司共建模式，对香港保司与中介谈AI理赔分工有直接参考。",
+        "tc": "這是「規則前置＋人機協同」把核賠從人工比單變成秒級預審的可核數字案例：AI做標準化門診件、人做疑難爭議，正是理賠自動化最該講清的邊界；內地平台＋保司共建模式，對香港保司與中介談AI理賠分工有直接參考。"
+      },
+      "actions": {
+        "front": {
+          "sc": "向客户说明AI快赔与人工复核的分工：简单门诊件快、复杂争议仍有人看",
+          "tc": "向客戶說明AI快賠與人工覆核的分工：簡單門診件快、複雜爭議仍有人看"
+        },
+        "midback": {
+          "sc": "对标「报案端AI预审＋核赔端规则前置」的理赔流程设计",
+          "tc": "對標「報案端AI預審＋核賠端規則前置」的理賠流程設計"
+        },
+        "lead": {
+          "sc": "内地平台与保司共建AI核赔的节奏参考",
+          "tc": "內地平台與保司共建AI核賠的節奏參考"
+        },
+        "cross": {}
+      },
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
+        "lead": 2,
+        "cross": 1
+      },
+      "source": {
+        "sc": "经济参考网",
+        "lang": "zh"
+      },
+      "boards": [
+        "tech",
+        "insurer"
+      ],
+      "themes": [
+        "ai",
+        "claims",
+        "insurtech"
+      ],
+      "tags": {
+        "sc": [
+          "腾讯微保",
+          "三星财险",
+          "AI核赔",
+          "理赔自动化",
+          "10秒"
+        ],
+        "tc": [
+          "騰訊微保",
+          "三星財險",
+          "AI核賠",
+          "理賠自動化",
+          "10秒"
+        ]
+      },
+      "contentKind": "press",
+      "publishedAt": "2026-12-14T14:27:00+08:00",
+      "originalUrl": "http://jjckb.xinhuanet.com/20261214/e94f30209fec4600b26ab3262550d138/c.html",
+      "ingestedAt": "2026-12-15T17:32:47+08:00",
+      "contentRole": {
+        "sc": "本站导读",
+        "tc": "本站導讀"
+      },
+      "featured": false,
+      "evergreen": false,
+      "summaryShort": {
+        "sc": "腾讯微保与三星财险共建的「AI核赔」正式上线：将核赔规则前置，融合大模型、OCR、产品规则库及ICD／医院／医保「三库」，用户提交报案后秒级完成票据识别、核责、风控与理算。",
+        "tc": "騰訊微保與三星財險共建的「AI核賠」正式上線：將核賠規則前置，融合大模型、OCR、產品規則庫及ICD／醫院／醫保「三庫」，用戶提交報案後秒級完成票據識別、核責、風控與理算。"
+      }
+    },
     {
       "id": "fstb-20261130-express-trust-beneficial-ownership-consultation",
       "clusterCount": 1,
@@ -4787,7 +5204,7 @@
         "sc": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。",
         "tc": "四家監管機構 12 月 2 日聯合聲明：近周香港及全球多行業機構因網絡安全事故導致資料外洩，預計趨勢持續，不法分子會利用被盜的個人與財務資料冒認服務提供者或金融機構，誘使市民披露更多資料、付款或投資。"
       },
-      "clusterId": "c54"
+      "clusterId": "c59"
     },
     {
       "id": "mpfa-20261203-unregistered-mpf-intermediary-conviction",
@@ -5029,7 +5446,7 @@
         "sc": "WTW《2027 全球医疗趋势调查》显示，香港团体医疗保费成本 2027 年预计升 10.4%（2026 年为 10%）；亚太区升 12.6%，为全球最高。WTW 香港健康与福利主管 Eric Lam 指劳动力成本、医疗服务需求、滥用与高额…",
         "tc": "WTW《2027 全球醫療趨勢調查》顯示，香港團體醫療保費成本 2027 年預計升 10.4%（2026 年為 10%）；亞太區升 12.6%，為全球最高。WTW 香港健康與福利主管 Eric Lam 指勞動力成本、醫療服務需求、濫用與高額…"
       },
-      "clusterId": "c57"
+      "clusterId": "c62"
     },
     {
       "id": "insuranceasia-20261203-hk-ride-hailing-insurers",
@@ -5108,7 +5525,7 @@
         "sc": "保险业联会指，目前逾 10 间香港保险公司提供网约车保障，安排分两类：一张保单同时覆盖商用与私人用途，或在现有私家车保单加购附加保障；两种做法都让车辆在载客与自用之间保持受保。联会指竞争可令附加第三者保障保费低至约 1 万至 1.",
         "tc": "保險業聯會指，目前逾 10 間香港保險公司提供網約車保障，安排分兩類：一張保單同時覆蓋商用與私人用途，或在現有私家車保單加購附加保障；兩種做法都讓車輛在載客與自用之間保持受保。聯會指競爭可令附加第三者保障保費低至約 1 萬至 1."
       },
-      "clusterId": "c58"
+      "clusterId": "c63"
     },
     {
       "id": "insuranceasia-20261203-aon-asia-rates-q3",
@@ -5189,7 +5606,7 @@
         "sc": "怡安《2026 年三季度全球保险市场洞察》指亚洲商险费率跌 1%–10%，中国、香港、印度、韩国、新加坡均见降价，日本例外升 1%–10%。香港责任险与 D&O 跌幅达 11%–20%，财产险与汽车险跌 1%–10%，网络险维持竞争、承保条…",
         "tc": "怡安《2026 年三季度全球保險市場洞察》指亞洲商險費率跌 1%–10%，中國、香港、印度、韓國、新加坡均見降價，日本例外升 1%–10%。香港責任險與 D&O 跌幅達 11%–20%，財產險與汽車險跌 1%–10%，網絡險維持競爭、承保條…"
       },
-      "clusterId": "c59"
+      "clusterId": "c64"
     },
     {
       "id": "insuranceasia-20261203-fitch-apac-2027-outlook",
@@ -6225,7 +6642,7 @@
         "sc": "四家金融监管机构 12 月 2 日联合发稿，指近期全球网络事故已令香港多行业机构资料外泄，并预期持续。骗徒会用窃得的个人及财务资料冒认服务商或金融机构，诱导披露资料、付款、投资或申请服务。",
         "tc": "四家金融監管機構 12 月 2 日聯合發稿，指近期全球網絡事故已令香港多行業機構資料外洩，並預期持續。騙徒會用竊得的個人及財務資料冒認服務商或金融機構，誘導披露資料、付款、投資或申請服務。"
       },
-      "clusterId": "c54"
+      "clusterId": "c59"
     },
     {
       "id": "rthk-20261202-ia-seven-insurers-breach",
@@ -6546,7 +6963,7 @@
         "sc": "怡安《2026 年第三季全球保险市场洞察》指，亚洲商险价格按年跌 1% 至 10%，中国、香港、印度、韩国、新加坡均在区间内，日本逆势升 1% 至 10%。香港的责任险与 D&O 跌幅达 11% 至 20%，财产险跌 1% 至 10%，网络…",
         "tc": "怡安《2026 年第三季全球保險市場洞察》指，亞洲商險價格按年跌 1% 至 10%，中國、香港、印度、韓國、新加坡均在區間內，日本逆勢升 1% 至 10%。香港的責任險與 D&O 跌幅達 11% 至 20%，財產險跌 1% 至 10%，網絡…"
       },
-      "clusterId": "c59"
+      "clusterId": "c64"
     },
     {
       "id": "insuranceasia-20261202-zurich-ai-correlation",
@@ -8154,7 +8571,7 @@
         "sc": "东网 11 月 27 日报道，保险业联会表示现有 12 间保险公司已推出网约车第三者保险保单，数目占私家车保险市场逾 70%，相信供应充足。网约车「人车绑定」、保险公司掌握车主身份，加上服务时间较的士短、风险较低，商用部分保费低至 1 万至…",
         "tc": "東網 11 月 27 日報導，保險業聯會表示現有 12 間保險公司已推出網約車第三者保險保單，數目佔私家車保險市場逾 70%，相信供應充足。網約車「人車綁定」、保險公司掌握車主身份，加上服務時間較的士短、風險較低，商用部分保費低至 1 萬至…"
       },
-      "clusterId": "c58"
+      "clusterId": "c63"
     },
     {
       "id": "govhk-digital-platform-workers-bill-20261127",
@@ -9837,7 +10254,7 @@
         "sc": "Insurance Business Asia 报道 WTW《2027 Global Medical Trends》调查（393 家保险公司 + 180 家经纪、92 国）：全球医疗险成本 2027 年预计升 10.",
         "tc": "Insurance Business Asia 報道 WTW《2027 Global Medical Trends》調查（393 家保險公司 + 180 家經紀、92 國）：全球醫療險成本 2027 年預計升 10."
       },
-      "clusterId": "c57"
+      "clusterId": "c62"
     },
     {
       "clusterCount": 1,
@@ -18629,7 +19046,7 @@
         "sc": "国际海上保险联盟（IUMI）《2026统计报告》（10月23日发布）显示，2025年全球海运险保费升5.5%至426亿美元。货运险升6.9%至242亿美元，受海运贸易量及资产价格推动，中国高价值出口（含AI相关科技产品）增长明显；",
         "tc": "國際海上保險聯盟（IUMI）《2026統計報告》（10月23日發佈）顯示，2025年全球海運險保費升5.5%至426億美元。貨運險升6.9%至242億美元，受海運貿易量及資產價格推動，中國高價值出口（含AI相關科技產品）增長明顯；"
       },
-      "clusterId": "c221"
+      "clusterId": "c226"
     },
     {
       "id": "insuranceasia-20261109-aon-act-coinsurance-35pct",
@@ -26148,7 +26565,7 @@
         "sc": "国际海上保险联盟（IUMI）2026年度统计报告（10月23日发布）：2025年全球水险保费升5.5%至426亿美元。货运险保费同比升6.9%至242亿美元，中国因高价值出口（含 AI 相关技术产品）增长强劲；远洋船壳险升9.",
         "tc": "國際海上保險聯盟（IUMI）2026年度統計報告（10月23日發布）：2025年全球水險保費升5.5%至426億美元。貨運險保費同比升6.9%至242億美元，中國因高價值出口（含 AI 相關技術產品）增長強勁；遠洋船殼險升9."
       },
-      "clusterId": "c221"
+      "clusterId": "c226"
     },
     {
       "id": "ia-apac-reinsurers-margin-sp-20261030",
@@ -30442,7 +30859,7 @@
         "lang": "en"
       },
       "lang": "en",
-      "clusterId": "c361"
+      "clusterId": "c366"
     },
     {
       "id": "ian-lloyds-china-leadership-reshuffle-20261026",
@@ -33535,7 +33952,7 @@
         "sc": "汉诺威再本月推出第七只Acorn Re参数式美国地震巨灾债券，目标由2亿美元两度上调至4.5亿，为Oak Tree Assurance等提供保障，定价指引同步下调。",
         "tc": "漢諾威再本月推出第七隻Acorn Re參數式美國地震巨災債券，目標由2億美元兩度上調至4.5億，為Oak Tree Assurance等提供保障，定價指引同步下調。"
       },
-      "clusterId": "c361"
+      "clusterId": "c366"
     },
     {
       "clusterCount": 1,
@@ -40225,7 +40642,7 @@
         "tc": "本站導讀"
       },
       "ingestedAt": "2026-10-17T00:48:00+08:00",
-      "clusterId": "c477",
+      "clusterId": "c482",
       "summaryShort": {
         "sc": "世界宣明会金融普惠机构 VisionFund 与 Global Parametrics 合作、并由 InsuResilience Solutions Fund 共同出资，为世界宣明会在玻利维亚、巴西、哥伦比亚及秘鲁的办公室设计双灾因参数式中…",
         "tc": "世界宣明會金融普惠機構 VisionFund 與 Global Parametrics 合作、並由 InsuResilience Solutions Fund 共同出資，爲世界宣明會在玻利維亞、巴西、哥倫比亞及祕魯的辦公室設計雙災因參數式中…"
@@ -50728,7 +51145,7 @@
         "date": "2026-10-12",
         "note": "EN原文；IBRD CAR Mexico 2024 (Pacific) 1.75 亿美元"
       },
-      "clusterId": "c593",
+      "clusterId": "c598",
       "summaryShort": {
         "sc": "Artemis 於10月12日報道，引述資產管理公司 Azimut Switzerland 的 ILS 投資專員 Isacco Loconte 分析，指四級颶風 Simon 路徑西移後，似一直停留於國際復興開發銀行（IBRD）「CAR Me…",
         "tc": "Artemis 於10月12日報道，引述資產管理公司 Azimut Switzerland 的 ILS 投資專員 Isacco Loconte 分析，指四級颶風 Simon 路徑西移後，似一直停留於國際復興開發銀行（IBRD）「CAR Me…"
@@ -53112,7 +53529,7 @@
         "sc": "Artemis 10月10日報道：太平洋颶風Simon持續快速增強，美國國家颶風中心指其已達四級（持續風速150英里、中心最低氣壓約938mb），預計周日於墨西哥西南至中西部登陸，令規模1.",
         "tc": "Artemis 10月10日報道：太平洋颶風Simon持續快速增強，美國國家颶風中心指其已達四級（持續風速150英里、中心最低氣壓約938mb），預計周日於墨西哥西南至中西部登陸，令規模1."
       },
-      "clusterId": "c593"
+      "clusterId": "c598"
     },
     {
       "clusterCount": 1,
@@ -55015,7 +55432,7 @@
         "date": "2026-10-09",
         "note": null
       },
-      "clusterId": "c640",
+      "clusterId": "c645",
       "summaryShort": {
         "sc": "Artemis 10月9日報道：颶風 Isaias 最新預測將進一步增強為三級（major）颶風，其後在逼近／登陸前減弱，業界仍預期承保損失會達到單位數十億美元（single-digit billion）水平。",
         "tc": "Artemis 10月9日報道：颶風 Isaias 最新預測將進一步增強為三級（major）颶風，其後在逼近／登陸前減弱，業界仍預期承保損失會達到單位數十億美元（single-digit billion）水平。"
@@ -57735,7 +58152,7 @@
         "sc": "Artemis 10月8日報道：Isaias 已成為2026年大西洋颶風季首個颶風，一夜間增強，預測仍指向可能在墨西哥灣沿岸以二級颶風登陸。再保經紀 Gallagher Re 表示，若以該強度登陸，通常會造成低至中單位數十億美元（low t…",
         "tc": "Artemis 10月8日報道：Isaias 已成為2026年大西洋颶風季首個颶風，一夜間增強，預測仍指向可能在墨西哥灣沿岸以二級颶風登陸。再保經紀 Gallagher Re 表示，若以該強度登陸，通常會造成低至中單位數十億美元（low t…"
       },
-      "clusterId": "c640"
+      "clusterId": "c645"
     },
     {
       "clusterCount": 1,
@@ -63699,7 +64116,7 @@
         "date": "2026-10-06",
         "note": null
       },
-      "clusterId": "c736",
+      "clusterId": "c741",
       "summaryShort": {
         "sc": "Insurance Asia 10月6日報道：因 Tomas Kunzmann 獲委任進入安聯集團（Allianz SE）董事會，安聯公布接任安排——現任 Allianz Direct 行政總裁 Philipp Kroetz 於2026年1…",
         "tc": "Insurance Asia 10月6日報道：因 Tomas Kunzmann 獲委任進入安聯集團（Allianz SE）董事會，安聯公布接任安排——現任 Allianz Direct 行政總裁 Philipp Kroetz 於2026年1…"
@@ -64510,7 +64927,7 @@
         "sc": "Artemis 10月6日報道：VisionFund 與 Global Parametrics 合作，在 InsuResilience Solutions Fund 共同資助下，為玻利維亞、巴西、哥倫比亞等地世界展望會辦事處設計雙險種參數化…",
         "tc": "Artemis 10月6日報道：VisionFund 與 Global Parametrics 合作，在 InsuResilience Solutions Fund 共同資助下，為玻利維亞、巴西、哥倫比亞等地世界展望會辦事處設計雙險種參數化…"
       },
-      "clusterId": "c477"
+      "clusterId": "c482"
     },
     {
       "clusterCount": 1,
@@ -69528,7 +69945,7 @@
         "date": null,
         "note": "EN原文"
       },
-      "clusterId": "c736",
+      "clusterId": "c741",
       "summaryShort": {
         "sc": "Insurance Business Asia 10月2日报道（记者 Jonalyn Cueto）：安联10月1日在慕尼黑公布两项数字化业务人事调动——原 Allianz Direct CEO Philipp Kroetz（46岁）将于20…",
         "tc": "Insurance Business Asia 10月2日報道（記者 Jonalyn Cueto）：安聯10月1日在慕尼黑公佈兩項數字化業務人事調動——原 Allianz Direct CEO Philipp Kroetz（46歲）將於20…"
@@ -80706,7 +81123,7 @@
         "note": "EN原文"
       },
       "originalUrl": "https://www.info.gov.hk/gia/general/202609/25/P2026092500465.htm",
-      "clusterId": "c951",
+      "clusterId": "c956",
       "summaryShort": {
         "sc": "金管局呼吁市民提高警觉，指大新银行有限公司已就「欺詐社交媒体帖文」发出新闻稿并向金管局汇报，相关超链接已上载至金管局网站。金管局重申：银行不会透过短讯或电邮超链接引导客户到其网站进行交易，亦不会以电话、电邮或手机短讯（包括以超链接方式）要求…",
         "tc": "金管局呼吁市民提高警觉，指大新银行有限公司已就「欺詐社交媒体帖文」发出新闻稿并向金管局汇报，相关超链接已上载至金管局网站。金管局重申：银行不会透过短讯或电邮超链接引导客户到其网站进行交易，亦不会以电话、电邮或手机短讯（包括以超链接方式）要求…"
@@ -83168,7 +83585,7 @@
       "featured": false,
       "evergreen": false,
       "ingestedAt": "2026-09-25T02:15:00+08:00",
-      "clusterId": "c951",
+      "clusterId": "c956",
       "summaryShort": {
         "sc": "金管局9月24日发布「Scam alert related to banks」，转述东亚银行、上海商业银行、创兴银行、集友银行等就伪冒网站及网上银行登录画面、钓鱼电邮等发出的提示。",
         "tc": "金管局9月24日發布「Scam alert related to banks」，轉述東亞銀行、上海商業銀行、創興銀行、集友銀行等就偽冒網站及網上銀行登錄畫面、釣魚電郵等發出的提示。"
@@ -86198,7 +86615,7 @@
       },
       "publishedAt": "2026-09-23T18:00:00+08:00",
       "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/09/20260923-5/",
-      "clusterId": "c951",
+      "clusterId": "c956",
       "summaryShort": {
         "sc": "金管局9月23日发布「Scam alert related to banks」，转述东亚银行、上海商业银行、创兴银行、集友银行有关伪冒网站及网上银行登录画面，以及大新银行伪冒网站的提示。",
         "tc": "金管局9月23日發布「Scam alert related to banks」，轉述東亞銀行、上海商業銀行、創興銀行、集友銀行有關偽冒網站及網上銀行登錄畫面，以及大新銀行偽冒網站的提示。"
@@ -90455,7 +90872,7 @@
       },
       "publishedAt": "2026-09-22",
       "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/09/20260922-3/",
-      "clusterId": "c951",
+      "clusterId": "c956",
       "summaryShort": {
         "sc": "香港金融管理局于2026年9月22日发布「Scam alert related to banks」（与银行有关的骗案警示），属例行公众防骗提示，与该局同日刊出的银行同业结算公司欺诈网站提示配套。",
         "tc": "香港金融管理局於2026年9月22日發布「Scam alert related to banks」（與銀行有關的騙案警示），屬例行公眾防騙提示，與該局同日刊出的銀行同業結算公司欺詐網站提示配套。"
@@ -100409,7 +100826,7 @@
       "contentKind": "press",
       "publishedAt": "2026-09-16",
       "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/09/20260916-3/",
-      "clusterId": "c1151",
+      "clusterId": "c1156",
       "summaryShort": {
         "sc": "9月16日，金管局发布「Scam alert related to banks（与银行有关的诈骗提示）」及「HKICL alerts public of fraudulent website（香港银行同业结算有限公司提醒公众提防伪冒网站）」…",
         "tc": "9月16日，金管局發布「Scam alert related to banks（與銀行有關的詐騙提示）」及「HKICL alerts public of fraudulent website（香港銀行同業結算有限公司提醒公眾提防偽冒網站）」…"
@@ -101435,7 +101852,7 @@
       "contentKind": "press",
       "publishedAt": "2026-09-15",
       "originalUrl": "https://gmteight.com/flash/detail/1502684",
-      "clusterId": "c1163",
+      "clusterId": "c1168",
       "summaryShort": {
         "sc": "9月15日，香港保险业联会（HKFI）就「内地对境外保单收益征收20%个人所得税」的市场传闻回复《第一财经》指：截至目前，相关部门并未发布任何官方政策文件或实施细则，联会正持续监测并密切关注事态发展，故不对市场讨论与传闻作任何揣测或评论。",
         "tc": "9月15日，香港保險業聯會（HKFI）就「內地對境外保單收益徵收20%個人所得稅」的市場傳聞回覆《第一財經》指：截至目前，相關部門並未發布任何官方政策文件或實施細則，聯會正持續監測並密切關注事態發展，故不對市場討論與傳聞作任何揣測或評論。"
@@ -101697,7 +102114,7 @@
       "contentKind": "press",
       "publishedAt": "2026-09-15",
       "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/09/20260915-4/",
-      "clusterId": "c1151",
+      "clusterId": "c1156",
       "summaryShort": {
         "sc": "香港金管局9月15日发出警示，提醒公众注意4间银行（东亚银行、上海商业银行、创兴银行、富邦银行（香港））已向金管局通报的伪冒网站及伪冒网上银行登录画面。金管局重申银行不会发送内嵌超链接、引导客户进入银行网站进行交易的短讯或电邮，也不会通过电…",
         "tc": "香港金管局9月15日發出警示，提醒公眾注意4間銀行（東亞銀行、上海商業銀行、創興銀行、富邦銀行（香港））已向金管局通報的偽冒網站及偽冒網上銀行登入畫面。金管局重申銀行不會發送內嵌超連結、引導客戶進入銀行網站進行交易的短訊或電郵，也不會通過電…"
@@ -106561,7 +106978,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1224",
+      "clusterId": "c1229",
       "summaryShort": {
         "sc": "金管局9月10日汇总两家银行骗案通报：星展银行（香港）出现假冒网站、网银登入画面及钓鱼电邮，富邦银行（香港）出现假冒网站及网银登入画面；提醒银行不会以短讯或电邮内嵌链接引导交易，亦不会索取登入密码或一次性验证码。",
         "tc": "金管局9月10日匯總兩家銀行騙案通報：星展銀行（香港）出現假冒網站、網銀登入畫面及釣魚電郵，富邦銀行（香港）出現假冒網站及網銀登入畫面；提醒銀行不會以短訊或電郵內嵌連結引導交易，亦不會索取登入密碼或一次性驗證碼。"
@@ -108050,7 +108467,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局汇总两家银行骗案通报：中银香港出现钓鱼即时短讯，华侨银行（香港）出现假冒网站及网银登入画面；提醒公众银行不会经短信或电邮内嵌链接引导交易，亦不会以电话、电邮或短讯索取登入密码或一次性验证码；",
         "tc": "金管局匯總兩家銀行騙案通報：中銀香港出現釣魚即時短訊，華僑銀行（香港）出現假冒網站及網銀登入畫面；提醒公眾銀行不會經短訊或電郵內嵌連結引導交易，亦不會以電話、電郵或短訊索取登入密碼或一次性驗證碼；"
@@ -108133,7 +108550,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1243",
+      "clusterId": "c1248",
       "summaryShort": {
         "sc": "香港银行同业结算公司（HKICL）发现多个假冒网站（fpshk.cc、fpshkicl.homes、refundrequesthk.xyz等），冒充「买家网上保障」提供FPS转账退款、未授权交易申报等服务，更诱导用户交出证件号码、身份证照片…",
         "tc": "香港銀行同業結算公司（HKICL）發現多個假冒網站（fpshk.cc、fpshkicl.homes、refundrequesthk.xyz等），冒充「買家網上保障」提供FPS轉賬退款、未授權交易申報等服務，更誘導用戶交出證件號碼、身份證照片…"
@@ -109032,7 +109449,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局汇总两家银行骗案通报：中国建设银行（亚洲）出现假冒网站及网银登入画面，瑞士宝盛（Bank Julius Baer）出现假冒网站；提醒公众银行不会经短信或电邮内嵌链接索取密码及一次性验证码，受骗应即联络相关银行并向警方报案。",
         "tc": "金管局匯總兩家銀行騙案通報：中國建設銀行（亞洲）出現假冒網站及網銀登入畫面，瑞士寶盛（Bank Julius Baer）出現假冒網站；提醒公眾銀行不會經短訊或電郵內嵌連結索取密碼及一次性驗證碼，受騙應即聯絡相關銀行並向警方報案。"
@@ -109438,7 +109855,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局汇总五家银行骗案通报：东亚银行、上海商业银行、创兴银行、集友银行及瑞士宝盛（Julius Baer）出现假冒网站及网银登入画面；提醒公众银行不会经短信或电邮内嵌链接索取密码及一次性验证码。",
         "tc": "金管局匯總五家銀行騙案通報：東亞銀行、上海商業銀行、創興銀行、集友銀行及瑞士寶盛（Julius Baer）出現假冒網站及網銀登入畫面；提醒公眾銀行不會經短訊或電郵內嵌連結索取密碼及一次性驗證碼。"
@@ -109521,7 +109938,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1243",
+      "clusterId": "c1248",
       "summaryShort": {
         "sc": "香港银行同业结算公司（HKICL）警示三类假冒网站（含64.176.54.120、zksttgf.xyz、hkrefundplatform.sbs等），冒充「买家网上保障」以退款、异常交易报告为名，诱骗用户上传身份证件、银行资料经FPS转账…",
         "tc": "香港銀行同業結算公司（HKICL）警示三類假冒網站（含64.176.54.120、zksttgf.xyz、hkrefundplatform.sbs等），冒充「買家網上保障」以退款、異常交易報告為名，誘騙用戶上傳身份證件、銀行資料經FPS轉賬…"
@@ -110748,7 +111165,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局汇总三家银行骗案通报：东亚银行、上海商业银行及华侨银行（香港）现假冒网站及网银登入画面；提醒公众银行不会经短讯或电邮内嵌链接引导登入或索取密码及一次性验证码，怀疑受骗应即联络银行并报警。",
         "tc": "金管局匯總三家銀行騙案通報：東亞銀行、上海商業銀行及華僑銀行（香港）現假冒網站及網銀登入畫面；提醒公眾銀行不會經短訊或電郵內嵌連結引導登入或索取密碼及一次性驗證碼，懷疑受騙應即聯絡銀行並報警。"
@@ -111313,7 +111730,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1224",
+      "clusterId": "c1229",
       "summaryShort": {
         "sc": "金管局汇总六家银行骗案通报：中银香港现钓鱼即时讯息、星展现钓鱼电邮，东亚、上海商业银行、创兴及集友均现假冒网站及网银登入画面，提醒公众勿经讯息内嵌链接登入银行或交出密码及一次性验证码。",
         "tc": "金管局匯總六家銀行騙案通報：中銀香港現釣魚即時訊息、星展現釣魚電郵，東亞、上海商業銀行、創興及集友均現假冒網站及網銀登入畫面，提醒公眾勿經訊息內嵌連結登入銀行或交出密碼及一次性驗證碼。"
@@ -111560,7 +111977,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1163",
+      "clusterId": "c1168",
       "summaryShort": {
         "sc": "香港保险业联会9月3日回应「内地拟对境外保单收益征20%个税」传闻：相关部门未发布正式文件或细则，正密切跟进、不作猜测；强调客户保障、传承与资产配置需求仍强，港险产品设计灵活、货币配置多元，市场仍具吸引力。",
         "tc": "香港保險業聯會9月3日回應「內地擬對境外保單收益徵20%個稅」傳聞：相關部門未發布正式文件或細則，正密切跟進、不作猜測；強調客戶保障、傳承與資產配置需求仍強，港險產品設計靈活、貨幣配置多元，市場仍具吸引力。"
@@ -112901,7 +113318,7 @@
       "contentKind": "news",
       "publishedAt": "2026-09-01T06:54:00+08:00",
       "originalUrl": "https://gmt8press.com/flash/detail/1502684",
-      "clusterId": "c1163",
+      "clusterId": "c1168",
       "summaryShort": {
         "sc": "针对「内地将对境外保单收益征收20%个税」传闻，香港保险业联会9月1日回应第一财经称，相关部门尚未发布官方政策文件或实施细节，联会正密切关注事态。联会强调客户保障、财富传承与资产配置需求依然强劲，港险在产品设计、货币配置及传承规划上仍具吸引…",
         "tc": "針對「內地將對境外保單收益徵收20%個稅」傳聞，香港保險業聯會9月1日回應第一財經稱，相關部門尚未發布官方政策文件或實施細節，聯會正密切關注事態。聯會強調客戶保障、財富傳承與資產配置需求依然強勁，港險在產品設計、貨幣配置及傳承規劃上仍具吸引…"
@@ -113211,7 +113628,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局提醒公众留意东亚银行、上海商业银行、创兴银行、集友银行及Ele Bank五间银行发布的诈骗警示，涉及假冒网站及网银登入画面。金管局重申银行不会经短信或电邮内嵌链接引导客户交易，亦不会索取登入密码或一次性验证码，呼吁市民提高警觉。",
         "tc": "金管局提醒公眾留意東亞銀行、上海商業銀行、創興銀行、集友銀行及Ele Bank五間銀行發布的詐騙警示，涉及假冒網站及網銀登入畫面。金管局重申銀行不會經短信或電郵內嵌連結引導客戶交易，亦不會索取登入密碼或一次性驗證碼，呼籲市民提高警覺。"
@@ -115380,7 +115797,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1334",
+      "clusterId": "c1339",
       "summaryShort": {
         "sc": "财政部与金融监管总局联合印发《会计师事务所职业责任保险实施办法》，2027年1月1日施行：涉资本市场及公共利益审计业务的投保额度下限由5000万上调至1亿元，执业年限、行政处罚、涉诉情况等纳入费率浮动机制；",
         "tc": "財政部與金融監管總局聯合印發《會計師事務所職業責任保險實施辦法》，2027年1月1日施行：涉資本市場及公共利益審計業務的投保額度下限由5000萬上調至1億元，執業年限、行政處罰、涉訴情況等納入費率浮動機制；"
@@ -115537,7 +115954,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1334",
+      "clusterId": "c1339",
       "summaryShort": {
         "sc": "财政部、金融监管总局联合印发《会计师事务所职业责任保险实施办法》(财会〔2026〕12号)。从事证券服务及金融企业审计的会计所基本投保额度由5000万元上调至1亿元，合伙人超100名的按每名合伙人100万元计；",
         "tc": "財政部、金融監管總局聯合印發《會計師事務所職業責任保險實施辦法》(財會〔2026〕12號)。從事證券服務及金融企業審計的會計所基本投保額度由5000萬元上調至1億元，合夥人超100名的按每名合夥人100萬元計；"
@@ -116862,7 +117279,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1243",
+      "clusterId": "c1248",
       "summaryShort": {
         "sc": "香港银行同业结算公司(HKICL)发现两个假冒网站仿冒「买家网上保障」，以退款及交易支援为饵，诱FPS用户交出身份证件、电话及银行账户资料，并引导联络冒充客服的骗徒。HKICL提醒公众即时报案。",
         "tc": "香港銀行同業結算公司(HKICL)發現兩個假冒網站仿冒「買家網上保障」，以退款及交易支援為餌，誘FPS用戶交出身份證件、電話及銀行賬戶資料，並引導聯絡冒充客服的騙徒。HKICL提醒公眾即時報案。"
@@ -116940,7 +117357,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局提醒公众留意东亚银行、创兴银行、上海商业银行及交通银行(香港)发出的警示，涉及假冒网站及网上银行登入画面。金管局重申银行不会经短信或电邮附连结引导客户交易，亦不会索取敏感资料，遇可疑应即举报。",
         "tc": "金管局提醒公眾留意東亞銀行、創興銀行、上海商業銀行及交通銀行(香港)發出的警示，涉及假冒網站及網上銀行登入畫面。金管局重申銀行不會經短信或電郵附連結引導客戶交易，亦不會索取敏感資料，遇可疑應即舉報。"
@@ -117099,7 +117516,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1243",
+      "clusterId": "c1248",
       "summaryShort": {
         "sc": "香港银行同业结算公司(HKICL)提示多个假冒网站及连结，冒充「买家网上保障」服务，声称可提供买家退款、未经授权交易报告及网上交易支援，诱骗经转数快(FPS)付款的用户。HKICL提醒公众不会经上述网站索取敏感资料，遇可疑应即举报。",
         "tc": "香港銀行同業結算公司(HKICL)提示多個假冒網站及連結，冒充「買家網上保障」服務，聲稱可提供買家退款、未經授權交易報告及網上交易支援，誘騙經轉數快(FPS)付款的用戶。HKICL提醒公眾不會經上述網站索取敏感資料，遇可疑應即舉報。"
@@ -117180,7 +117597,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1242",
+      "clusterId": "c1247",
       "summaryShort": {
         "sc": "金管局发布诈骗警示汇总，多家银行近日就假冒网站、网上银行登录页面、钓鱼电邮或其它骗案发出新闻稿。金管局提醒公众：银行不会经短信或电邮内嵌链接引导客户进行交易，也不会通过电话、电邮或短信索取登录密码或一次性验证码。",
         "tc": "金管局發佈詐騙警示匯總，多家銀行近日就假冒網站、網上銀行登錄頁面、釣魚電郵或其它騙案發出新聞稿。金管局提醒公眾：銀行不會經短信或電郵內嵌連結引導客戶進行交易，也不會透過電話、電郵或短信索取登錄密碼或一次性驗證碼。"
@@ -126612,7 +127029,7 @@
       "contentKind": "report",
       "publishedAt": "2026-08-07T10:00:00+08:00",
       "originalUrl": "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2026-half-year-financial-report/MunichRe-Media-release-Q2-2026_en.pdf",
-      "clusterId": "c1474",
+      "clusterId": "c1479",
       "summaryShort": {
         "sc": "Munich Re 2026 年上半年集团净利 39.25 亿欧元（+23.5%），创同期纪录；Q2 净利 22 亿欧元，投资回报率 5.5%。集团维持 2026 全年 63 亿欧元目标，但下调再保保险收入预期至 380 亿欧元（原 400…",
         "tc": "Munich Re 2026 年上半年集團淨利 39.25 億歐元（+23.5%），創同期紀錄；Q2 淨利 22 億歐元，投資回報率 5.5%。集團維持 2026 全年 63 億歐元目標。"
@@ -127483,7 +127900,7 @@
       "contentKind": "report",
       "publishedAt": "2026-08-06T10:00:00+08:00",
       "originalUrl": "https://www.swissre.com/media/press-release/pr-20260806-hy-2026-press-release.html",
-      "clusterId": "c1474",
+      "clusterId": "c1479",
       "summaryShort": {
         "sc": "Swiss Re 2026 年上半年净收入 28 亿美元，同比 +9%；财险再保综合成本率 76.7%（上半年），名义价格 -0.2%（计入损失假设上调后实际 -4.6%）；再投资收益率升至 5.2%。",
         "tc": "Swiss Re 2026 年上半年淨收入 28 億美元，同比 +9%；財險再保綜合成本率 76.7%；再投資收益率升至 5.2%。集團維持 2026 全年 45 億美元目標。"
@@ -137269,7 +137686,7 @@
       "contentKind": "press",
       "publishedAt": "2026-07-07T10:00:00+08:00",
       "originalUrl": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1263701&itemId=928",
-      "clusterId": "c1610",
+      "clusterId": "c1615",
       "summaryShort": {
         "sc": "2026 年 7 月 7 日，国家金融监管总局与上海市政府联合发布《关于加快上海国际再保险中心建设的若干措施》。目标是让上海成为亚太再保险交易中心——与香港争夺区域再保险枢纽地位。",
         "tc": "2026 年 7 月 7 日，國家金融監管總局與上海市政府聯合發布《關於加快上海國際再保險中心建設的若干措施》。目標是讓上海成為亞太再保險交易中心——與香港爭奪區域再保險樞紐地位。"
@@ -137344,7 +137761,7 @@
       },
       "featured": false,
       "evergreen": false,
-      "clusterId": "c1610",
+      "clusterId": "c1615",
       "summaryShort": {
         "sc": "2026年7月7日，国家金融监督管理总局联合上海市政府印发《加快上海国际再保险中心建设的若干措施》，提出包括税收优惠、跨境再保险便利化、机构集聚等一揽子政策。此举将深化上海与香港再保险市场的竞合关系，影响亚洲再保险版图。",
         "tc": ""
@@ -141983,7 +142400,7 @@
         "market"
       ],
       "contentKind": "circular",
-      "clusterId": "c1668",
+      "clusterId": "c1673",
       "summaryShort": {
         "sc": "2026年6月5日，金管局发布《持牌保险中介人（属认可机构）就具定期缴款条款的分红保单的报酬结构》通函，与保监局同日通函平行发布。要求银行作为持牌保险中介销售分红保单时，须采用与保监局实务指引一致的佣金分摊安排。",
         "tc": "2026年6月5日，金管局發布《持牌保險中介人（屬認可機構）就具定期繳款條款的分紅保單的報酬結構》通函，與保監局同日通函平行發布。要求銀行作為持牌保險中介銷售分紅保單時，須採用與保監局實務指引一致的佣金分攤安排。"
@@ -142071,7 +142488,7 @@
       ],
       "contentKind": "circular",
       "clusterCount": 2,
-      "clusterId": "c1668",
+      "clusterId": "c1673",
       "summaryShort": {
         "sc": "2026年6月5日，保监局发通函提请业界注意金管局同日通函《持牌保险中介人（属认可机构）就具定期缴款条款的分红保单的报酬结构》。银行渠道的分红报酬亦纳入与「公平待客」一致的分摊逻辑。",
         "tc": "2026年6月5日，保監局發通函提請業界注意金管局同日通函《持牌保險中介人（屬認可機構）就具定期繳款條款的分紅保單的報酬結構》。銀行渠道的分紅報酬亦納入與「公平待客」一致的分攤邏輯。"
@@ -143802,7 +144219,7 @@
       "themes": [
         "market"
       ],
-      "clusterId": "c1690",
+      "clusterId": "c1695",
       "summaryShort": {
         "sc": "保监局2026年5月13日发出《银行业与保险业之间的跨行业背景查核安排》通函，与金管局衔接。首阶段于2026年7月1日实施，覆盖银行及保险机构的寿险从业员，准员工过去七年操守记录可在两行业间共享。",
         "tc": "保監局5月13日發出跨行業背景查核通函"
@@ -143890,7 +144307,7 @@
         "reg"
       ],
       "contentKind": "circular",
-      "clusterId": "c1690",
+      "clusterId": "c1695",
       "summaryShort": {
         "sc": "保监局2026年5月13日发出《银行业与保险业之间的跨行业背景查核安排》通函，与金管局衔接，覆盖长期业务中介在银行与保险机构间跳槽时的主事人查核。",
         "tc": "保監局2026年5月13日發出《銀行業與保險業之間的跨行業背景查核安排》通函，與金管局銜接，覆蓋長期業務中介在銀行與保險機構間跳槽時的主事人查核。"
@@ -144121,7 +144538,7 @@
         "market",
         "reinsurance"
       ],
-      "clusterId": "c1694",
+      "clusterId": "c1699",
       "summaryShort": {
         "sc": "保监局2026年5月8日公布对《保险业（估值及资本）规则》拟议修订的咨询结论。目标在维持审慎的同时，激励保险人投资基建、增强香港作为全球风险管理中心的竞争力。修订涵盖基建投资优惠、离岸再保险宽免、IUL匹配调整等7项。",
         "tc": "保監局5月8日公布RBC修訂諮詢結論，涵蓋基建優惠、離岸再保寬免等7項"
@@ -144210,7 +144627,7 @@
         "reg"
       ],
       "contentKind": "press",
-      "clusterId": "c1694",
+      "clusterId": "c1699",
       "summaryShort": {
         "sc": "保监局2026年5月8日公布对《保险业（估值及资本）规则》拟议修订的咨询结论，目标在维持审慎的同时，激励保险人投资基建、增强香港作为全球风险管理中心的竞争力。",
         "tc": "保監局2026年5月8日公布對《保險業（估值及資本）規則》擬議修訂的諮詢結論，目標在維持審慎的同時，激勵保險人投資基建、增強香港作為全球風險管理中心的競爭力。"
@@ -150569,7 +150986,7 @@
         "market"
       ],
       "contentKind": "press",
-      "clusterId": "c1774",
+      "clusterId": "c1779",
       "summaryShort": {
         "sc": "保监局2026年1月23日公布2025年前三季临时统计：长期业务（不含退休计划）新造保单保费约2645亿港元，同比上升约55.9%；第三季单季新造约907亿，同比约+68.8%。",
         "tc": "保監局2026年1月23日公布2025年前三季臨時統計：長期業務（不含退休計劃）新造保單保費約2645億港元，同比上升約55.9%；第三季單季新造約907億，同比約+68.8%。"
@@ -150657,7 +151074,7 @@
       "themes": [
         "market"
       ],
-      "clusterId": "c1774",
+      "clusterId": "c1779",
       "summaryShort": {
         "sc": "保监局2026年1月23日公布2025年前三季临时统计：长期业务新造保费2644.52亿港元同比+55.9%，其中分红业务新保单保费2262.75亿港元同比+60.1%。终身寿险占比80.5%，储蓄寿险10.6%。",
         "tc": "保監局公布2025前三季統計，分紅保費同比+60%"
@@ -156616,7 +157033,7 @@
       "contentKind": "press",
       "publishedAt": "2025-04-30T10:00:00+08:00",
       "originalUrl": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%20Group%202025%20Q1%20New%20Business%20Highlights%20(Eng).pdf",
-      "clusterId": "c1851",
+      "clusterId": "c1856",
       "summaryShort": {
         "sc": "2025 年 4 月 30 日，友邦集团公布 2025 年首季新业务亮点：VONB 按固定汇率计增长 13%。香港业务在本地及内地访客（MCV）双引擎带动下录得强劲增长，继续保持市场第一。",
         "tc": "2025 年 4 月 30 日，友邦集團公佈 2025 年首季新業務亮點：VONB 按固定匯率計增長 13%。香港業務在本地及內地訪客（MCV）雙引擎帶動下錄得強勁增長。"
@@ -156761,7 +157178,7 @@
       "contentKind": "report",
       "publishedAt": "2025-04-30T10:00:00+08:00",
       "originalUrl": "https://www.aia.com/content/dam/group-wise/zh-hk/docs/investor-relations/2025/AIA%20Group%202025%20Q1%20New%20Business%20Highlights%20(Chi).pdf",
-      "clusterId": "c1851",
+      "clusterId": "c1856",
       "summaryShort": {
         "sc": "友邦保险公布 2025 年第一季新业务摘要：新业务价值 15 亿美元，较 2024 年创纪录的季度上升 13%。集团首席执行官李源祥指增长势头延续，香港业务为核心驱动力之一。",
         "tc": "友邦保險公佈 2025 年第一季新業務摘要：新業務價值 15 億美元，較 2024 年創紀錄的季度上升 13%。集團首席執行官李源祥指增長勢頭延續。"
@@ -162766,8 +163183,9 @@
           "sc": "2026-12-14",
           "tc": "2026-12-14"
         },
-        "itemCount": 6,
+        "itemCount": 7,
         "itemIds": [
+          "insurtech-weibao-samsung-ai-claims-20261214",
           "hkcd-20261214-hkcia-five-year-plan-briefing",
           "ctf-20261214-hainan-medical-network",
           "sunlife-20261214-sandwich-generation-survey",
@@ -162805,8 +163223,9 @@
           "sc": "2026-12-11",
           "tc": "2026-12-11"
         },
-        "itemCount": 6,
+        "itemCount": 7,
         "itemIds": [
+          "belairdirect-chatgpt-auto-quote-20261211",
           "ib-20261211-japan-jics-bermuda-block-reinsurance",
           "ib-20261211-agentic-ai-submission-triage",
           "iaasia-20261211-taiwan-life-q3-comprehensive-income",
@@ -162821,8 +163240,9 @@
           "sc": "2026-12-10",
           "tc": "2026-12-10"
         },
-        "itemCount": 5,
+        "itemCount": 6,
         "itemIds": [
+          "aihk-know-your-agent-guidelines-20261210",
           "hkma-20261210-base-rate-4-5-fed-hike",
           "prudential-20261210-cantonese-voice-ai-challenge",
           "ian-20261210-japan-fsa-captive-regime",
@@ -162855,8 +163275,9 @@
           "sc": "2026-12-08",
           "tc": "2026-12-08"
         },
-        "itemCount": 5,
+        "itemCount": 6,
         "itemIds": [
+          "obin-series-a-28m-20261208",
           "ia-20261208-mental-health-thematic-study",
           "fwd-private-20261208-singapore-family-office",
           "cpihk-20261204-silent-driver-clawback",
@@ -162974,8 +163395,9 @@
           "sc": "2026-12-01",
           "tc": "2026-12-01"
         },
-        "itemCount": 7,
+        "itemCount": 8,
         "itemIds": [
+          "veridox-seed-6-5m-ai-claims-fraud-20261201",
           "sunlife-hk-legacy-gap-survey-20261201",
           "aon-asia-data-centre-facility-20261201",
           "insuranceasia-philippines-bfsi-ransomware-20261201",
@@ -168247,8 +168669,9 @@
           "sc": "2026-W51",
           "tc": "2026-W51"
         },
-        "itemCount": 6,
+        "itemCount": 7,
         "itemIds": [
+          "insurtech-weibao-samsung-ai-claims-20261214",
           "hkcd-20261214-hkcia-five-year-plan-briefing",
           "ctf-20261214-hainan-medical-network",
           "sunlife-20261214-sandwich-generation-survey",
@@ -168263,8 +168686,11 @@
           "sc": "2026-W50",
           "tc": "2026-W50"
         },
-        "itemCount": 38,
+        "itemCount": 41,
         "itemIds": [
+          "belairdirect-chatgpt-auto-quote-20261211",
+          "obin-series-a-28m-20261208",
+          "aihk-know-your-agent-guidelines-20261210",
           "govhk-20261213-budget-2027-28-consultation",
           "bayunion-gba-enterprise-go-global-20261212",
           "axa-20261212-data-breach-80",
@@ -168311,8 +168737,9 @@
           "sc": "2026-W49",
           "tc": "2026-W49"
         },
-        "itemCount": 48,
+        "itemCount": 49,
         "itemIds": [
+          "veridox-seed-6-5m-ai-claims-fraud-20261201",
           "fstb-20261130-express-trust-beneficial-ownership-consultation",
           "govhk-20261202-cies-legco-q17-5116",
           "manulife-20261203-medical-app-breach-pcpd",
@@ -171398,8 +171825,13 @@
           "sc": "2026-12",
           "tc": "2026-12"
         },
-        "itemCount": 85,
+        "itemCount": 90,
         "itemIds": [
+          "belairdirect-chatgpt-auto-quote-20261211",
+          "veridox-seed-6-5m-ai-claims-fraud-20261201",
+          "obin-series-a-28m-20261208",
+          "aihk-know-your-agent-guidelines-20261210",
+          "insurtech-weibao-samsung-ai-claims-20261214",
           "govhk-20261202-cies-legco-q17-5116",
           "govhk-20261213-budget-2027-28-consultation",
           "bayunion-gba-enterprise-go-global-20261212",
@@ -173699,8 +174131,13 @@
           "sc": "2026 年",
           "tc": "2026 年"
         },
-        "itemCount": 1785,
+        "itemCount": 1790,
         "itemIds": [
+          "belairdirect-chatgpt-auto-quote-20261211",
+          "veridox-seed-6-5m-ai-claims-fraud-20261201",
+          "obin-series-a-28m-20261208",
+          "aihk-know-your-agent-guidelines-20261210",
+          "insurtech-weibao-samsung-ai-claims-20261214",
           "fstb-20261130-express-trust-beneficial-ownership-consultation",
           "govhk-20261202-cies-legco-q17-5116",
           "govhk-20261213-budget-2027-28-consultation",
@@ -177370,10 +177807,10 @@
         "tc": "情報密度"
       },
       "subtitle": {
-        "sc": "自动从 1929 条资讯聚合 · sourceKey 标准化完成",
-        "tc": "自動從 1929 條資訊聚合 · sourceKey 標準化完成"
+        "sc": "自动从 1934 条资讯聚合 · sourceKey 标准化完成",
+        "tc": "自動從 1934 條資訊聚合 · sourceKey 標準化完成"
       },
-      "totalItems": 1929,
+      "totalItems": 1934,
       "sourceTiers": [
         {
           "tier": "official",
@@ -177382,7 +177819,7 @@
         },
         {
           "tier": "insurer",
-          "count": 202,
+          "count": 204,
           "label": "保司公告"
         },
         {
@@ -177397,7 +177834,7 @@
         },
         {
           "tier": "pro",
-          "count": 542,
+          "count": 545,
           "label": "专业解读"
         },
         {
@@ -177476,7 +177913,7 @@
         },
         {
           "theme": "reg",
-          "count": 184,
+          "count": 185,
           "label": "监管"
         },
         {
@@ -177500,6 +177937,11 @@
           "label": "跨境"
         },
         {
+          "theme": "ai",
+          "count": 113,
+          "label": "人工智能"
+        },
+        {
           "theme": "ils",
           "count": 112,
           "label": "保险相连证券"
@@ -177508,11 +177950,6 @@
           "theme": "firm",
           "count": 112,
           "label": "保司"
-        },
-        {
-          "theme": "ai",
-          "count": 111,
-          "label": "人工智能"
         },
         {
           "theme": "capital",

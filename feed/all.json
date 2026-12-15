@@ -1,9 +1,79 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-15T09:32:38Z",
-  "itemCount": 1929,
+  "generatedAt": "2026-12-15T09:32:50Z",
+  "itemCount": 1934,
   "items": [
+    {
+      "id": "belairdirect-chatgpt-auto-quote-20261211",
+      "title": "加拿大belairdirect成首间在ChatGPT内提供车险报价的保司　插件直连报价引擎、投保仍回官网或电话",
+      "sourceTier": "insurer",
+      "themes": [
+        "ai",
+        "distribution",
+        "insurtech"
+      ],
+      "publishedAt": "2026-12-11",
+      "score": 75,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=belairdirect-chatgpt-auto-quote-20261211",
+      "originalUrl": "https://www.newswire.ca/news-releases/belairdirect-becomes-first-canadian-auto-insurer-to-offer-auto-insurance-quoting-in-chatgpt-827986745.html"
+    },
+    {
+      "id": "veridox-seed-6-5m-ai-claims-fraud-20261201",
+      "title": "英国Veridox完成650万美元种子轮　以AI对抗AI伪造理赔证据、设「AI法庭」审查真伪",
+      "sourceTier": "pro",
+      "themes": [
+        "insurtech",
+        "funding",
+        "fraud"
+      ],
+      "publishedAt": "2026-12-01",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=veridox-seed-6-5m-ai-claims-fraud-20261201",
+      "originalUrl": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/"
+    },
+    {
+      "id": "obin-series-a-28m-20261208",
+      "title": "代理式AI平台Obin完成2,800万美元A轮　纽约人寿战略投资、累计融资3,500万",
+      "sourceTier": "pro",
+      "themes": [
+        "agentic-ai",
+        "insurtech",
+        "funding"
+      ],
+      "publishedAt": "2026-12-08",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=obin-series-a-28m-20261208",
+      "originalUrl": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+    },
+    {
+      "id": "aihk-know-your-agent-guidelines-20261210",
+      "title": "香港人工智能协会发布「认识你的代理」指引　AI代理须建名册、定权限、重大行动留人拍板",
+      "sourceTier": "pro",
+      "themes": [
+        "ai-governance",
+        "agentic-ai",
+        "reg"
+      ],
+      "publishedAt": "2026-12-10",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aihk-know-your-agent-guidelines-20261210",
+      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/technology/hong-kong-ai-guidelines-call-for-human-oversight-of-insurance-decisions-600535.aspx"
+    },
+    {
+      "id": "insurtech-weibao-samsung-ai-claims-20261214",
+      "title": "腾讯微保×三星财险「AI核赔」上线　平均10秒出结果、门诊结案时效缩至0.1天",
+      "sourceTier": "insurer",
+      "themes": [
+        "ai",
+        "claims",
+        "insurtech"
+      ],
+      "publishedAt": "2026-12-14T14:27:00+08:00",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insurtech-weibao-samsung-ai-claims-20261214",
+      "originalUrl": "http://jjckb.xinhuanet.com/20261214/e94f30209fec4600b26ab3262550d138/c.html"
+    },
     {
       "id": "fstb-20261130-express-trust-beneficial-ownership-consultation",
       "title": "财库局就提升公司和明示信托实益拥有权透明度展开公众咨询：至 2027 年 1 月 29 日　明示信托拟维持不注册、受托人须备存实益拥有人资料",
