@@ -1,9 +1,42 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-15T09:32:50Z",
+  "generatedAt": "2026-12-15T10:11:13Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "insuranceasia-20261215-hk-insurance-salary-guide-2027",
+      "title": "Randstad 2027薪酬指南：香港保险首席精算师月薪最高38,300美元（HK$30万）　全行加薪仅2%–5%",
+      "summary": "Randstad《2027市场展望与薪酬指南》显示，香港保险业首席精算师基本月薪23,000至38,300美元（HK$18万至30万），为业内最高薪职位之一；首席核保HK$17万至25万、首席分销官HK$15万至26万、产品开发主管HK$18万至23万、银保主管HK$11.5万至18万。全港各行业2027年加薪普遍仅2%至5%，转投创收或专业技术岗位者可获20%至25%加幅。",
+      "why": "人才市场的价格信号：在「普调2%–5%」的大环境下，险企仍愿为精算、核保、分销与转型主管付高溢价，反映新资本制度、产品复杂度与跨境业务的稀缺性。招人与留才该按岗位稀缺度分层，而不是一刀切普调；前线主管薪酬区间也可作高端人才转介时的谈资。",
+      "sourceLabel": "Insurance Asia（引 Randstad《2027 market outlook & salary guide》）[EN原文]",
+      "sourceTier": "media",
+      "tags": [
+        "Randstad",
+        "薪酬指南",
+        "精算师",
+        "核保",
+        "人才市场",
+        "2027"
+      ],
+      "themes": [
+        "talent",
+        "market",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-15T05:00:00+08:00",
+      "effectiveAt": "",
+      "score": 64,
+      "originalUrl": "https://insuranceasia.com/insurance/in-focus/hong-kong-insurance-actuaries-could-earn-38300-monthly-randstad",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261215-hk-insurance-salary-guide-2027",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
     {
       "id": "hkcd-20261214-hkcia-five-year-plan-briefing",
       "title": "中资保险业协会五年规划解读会：张云正称一般业务撑「四中心」、长期业务推跨境养老与医疗",
@@ -298,39 +331,6 @@
         "front": 2,
         "midback": 2,
         "lead": 3,
-        "cross": 2
-      }
-    },
-    {
-      "id": "axa-20261212-data-breach-80",
-      "title": "安盛香港：12 月 8 日发现资讯安全事件　约 80 名顾客个人资料遭未授权查阅",
-      "summary": "安盛香港及澳门表示，12 月 8 日发现一宗涉及非客户直接使用系统的资讯安全事件，导致部分客户及相关理财顾问的部分个人资料在未经授权情况下被查阅。公司已暂停受影响功能、加强系统保安及监察，并向监管机构通报、通知受影响人士，客户服务维持正常。私隐专员公署回复指 12 月 10 日接获通报，初步资料显示约 80 名顾客受影响，可能涉及姓名、电话、电邮、地址及健康资讯，已按既定机制展开循规审查。",
-      "why": "规模只有 80 人，但受影响者包含「理财顾问」——这跟前面几家不同：中介自身的客户名单与联络方式也可能在泄露范围内。11 月中以来至少 7 家保险公司出事，监管已明言收紧恒常网络防御检视，中介的档案管理会被一并审视。",
-      "sourceLabel": "香港01（引安盛香港及澳門公布、私隱專員公署回覆）",
-      "sourceTier": "media",
-      "tags": [
-        "安盛",
-        "资料外泄",
-        "循规审查",
-        "理财顾问",
-        "网络防御"
-      ],
-      "themes": [
-        "cyber",
-        "compliance",
-        "hong-kong",
-        "data"
-      ],
-      "publishedAt": "2026-12-12",
-      "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421103/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-axa%E5%AE%89%E7%9B%9B-%E9%83%A8%E4%BB%BD%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E6%B6%89%E7%B4%84%E6%95%B880%E5%90%8D%E9%A1%A7%E5%AE%A2",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axa-20261212-data-breach-80",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
         "cross": 2
       }
     },

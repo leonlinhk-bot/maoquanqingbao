@@ -1,9 +1,23 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-15T09:32:50Z",
-  "itemCount": 1934,
+  "generatedAt": "2026-12-15T10:11:13Z",
+  "itemCount": 1935,
   "items": [
+    {
+      "id": "insuranceasia-20261215-hk-insurance-salary-guide-2027",
+      "title": "Randstad 2027薪酬指南：香港保险首席精算师月薪最高38,300美元（HK$30万）　全行加薪仅2%–5%",
+      "sourceTier": "media",
+      "themes": [
+        "talent",
+        "market",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-15T05:00:00+08:00",
+      "score": 64,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261215-hk-insurance-salary-guide-2027",
+      "originalUrl": "https://insuranceasia.com/insurance/in-focus/hong-kong-insurance-actuaries-could-earn-38300-monthly-randstad"
+    },
     {
       "id": "belairdirect-chatgpt-auto-quote-20261211",
       "title": "加拿大belairdirect成首间在ChatGPT内提供车险报价的保司　插件直连报价引擎、投保仍回官网或电话",
