@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-15T09:31:44Z",
+  "generatedAt": "2026-12-15T09:32:38Z",
   "itemCount": 20,
   "items": [
     {
@@ -204,6 +204,39 @@
       }
     },
     {
+      "id": "govhk-20261213-budget-2027-28-consultation",
+      "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
+      "summary": "财政司司长陈茂波 12 月 13 日宣布就 2027/28 年度《财政预算案》展开公众咨询：香港今年首三季按年增长 5.1%，出口强劲，全年增长有望为五年最快，但各行业增长不均，AI 高速迭代带来机遇与就业、数据及网络安全风险。他表示会确保《香港第一个五年规划》和《施政报告》的政策措施获得相应财政资源，同时审慎理财、务实取舍，保留实力应对外围风险。市民可经 budget.gov.hk、电邮 budget@fstb.gov.hk、电话 2810 3768 等渠道提交意见。",
+      "why": "预算案咨询是家族办公室与跨境财富政策每年唯一的公开表达窗口：今年《施政报告》已提出优化单一家办与附带权益税制，业界（如德勤 11/23）已就「把保单纳入家办合资格资产清单」提出建议。对港险团队而言，这是把「保险在家族财富传承中的角色」写进政策议程的时点；咨询期内提交意见，比预算案公布后表态更有效。",
+      "sourceLabel": "香港政府新闻公报（财政司司长办公室），2026-12-13 12:00",
+      "sourceTier": "official",
+      "tags": [
+        "财政预算案",
+        "公众咨询",
+        "五年规划",
+        "家族办公室",
+        "财富管理"
+      ],
+      "themes": [
+        "budget",
+        "policy",
+        "family-office",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-13T12:00:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261213-budget-2027-28-consultation",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
       "id": "bayunion-gba-enterprise-go-global-20261212",
       "title": "新湾国际发「湾行万里」跨境医疗产品，并定 2027 年战略：服务中资企业出海",
       "summary": "2026 年 12 月 10–11 日，新湾国际联合 MSH China 与中银集团保险在深圳办「中资企业出海综合解决方案发布会」，发布跨境医疗产品「湾行万里」，CEO Alex 同场公布 2027 年战略目标：服务中资企业出海。",
@@ -300,39 +333,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
-      }
-    },
-    {
-      "id": "ib-20261211-agentic-ai-submission-triage",
-      "title": "日内瓦协会：智能代理已进入核保分单、理赔与客服生产环境　71% 保司仍要求逐案人工放行 [EN原文]",
-      "summary": "日内瓦协会 2026 年 12 月报告调查 53 家保险与再保机构（2026 年 5–8 月，亚太占 26%）：分单（submission triage）、理赔处理、客服是智能代理部署最集中的三条工作流，多数受访者已走出试点进入实际运营。三分之二采用者称有正回报——逾八成生产力提升、约一半成本下降、约四分之一收入增长；但仅约一半认为决策质量或客户体验有改善，原因是多数只把既有流程自动化，未改变决策所依据的信息。71% 的采用者要求最自主的场景仍须逐案人工批准。三年内 42% 预期智能代理成为核心能力、另 34% 预期规模化，瓶颈在流程重构与人才。香港保监局 GenA.I. Sandbox++ 已把主要保司纳入受监督环境并关注自动理赔与客服的操守责任；美国 NAIC 2026 年 3–9 月在 12 州试点 AI 风险评估补充问卷，强调外包不转移保司责任。",
-      "why": "对中介最实际的一条：保司分单自动化后回覆更快，但「为什么被排后、为什么加费」更难追问；AI 参与的拒保或理赔结论，责任仍在保司，而中介的顾问责任与专业弥偿风险随之上升。这也是做 AI 培训时最该讲清的边界——效率提升不等于决策质量提升。",
-      "sourceLabel": "Insurance Business Asia [EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "智能代理",
-        "核保分单",
-        "日内瓦协会",
-        "AI治理",
-        "GenA.I. Sandbox"
-      ],
-      "themes": [
-        "ai",
-        "underwriting",
-        "tech",
-        "reg"
-      ],
-      "publishedAt": "2026-12-11T15:45:00+08:00",
-      "effectiveAt": "",
-      "score": 71,
-      "originalUrl": "https://www.insurancebusinessmag.com/asia/news/technology/carriers-automate-submission-triage-as-governance-scrutiny-grows-600793.aspx",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ib-20261211-agentic-ai-submission-triage",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
       }
     },
     {

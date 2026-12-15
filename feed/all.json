@@ -1,9 +1,84 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-15T09:31:44Z",
-  "itemCount": 1924,
+  "generatedAt": "2026-12-15T09:32:38Z",
+  "itemCount": 1929,
   "items": [
+    {
+      "id": "fstb-20261130-express-trust-beneficial-ownership-consultation",
+      "title": "财库局就提升公司和明示信托实益拥有权透明度展开公众咨询：至 2027 年 1 月 29 日　明示信托拟维持不注册、受托人须备存实益拥有人资料",
+      "sourceTier": "official",
+      "themes": [
+        "trust",
+        "aml",
+        "compliance",
+        "family-office"
+      ],
+      "publishedAt": "2026-11-30T17:30:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fstb-20261130-express-trust-beneficial-ownership-consultation",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202611/30/P2026113000341.htm"
+    },
+    {
+      "id": "govhk-20261202-cies-legco-q17-5116",
+      "title": "立法会十七题：新资本投资者入境计划累计接获 5,116 宗申请　3,104 宗获正式批准　已核实投资 968 亿港元、房地产仅 4.9 亿",
+      "sourceTier": "official",
+      "themes": [
+        "cies",
+        "family-office",
+        "wealth-management",
+        "stats"
+      ],
+      "publishedAt": "2026-12-02T12:31:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261202-cies-legco-q17-5116",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/02/P2026120100518.htm"
+    },
+    {
+      "id": "govhk-20261213-budget-2027-28-consultation",
+      "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
+      "sourceTier": "official",
+      "themes": [
+        "budget",
+        "policy",
+        "family-office",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-13T12:00:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261213-budget-2027-28-consultation",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm"
+    },
+    {
+      "id": "etnet-20261123-deloitte-family-office-insurance-assets",
+      "title": "德勤预算前瞻：建议把保单投资纳入家办「合资格资产」清单　指新加坡正研究同类安排　另倡设家办专业认可资格",
+      "sourceTier": "pro",
+      "themes": [
+        "family-office",
+        "taxation",
+        "insurance",
+        "benchmark"
+      ],
+      "publishedAt": "2026-11-23T17:09:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=etnet-20261123-deloitte-family-office-insurance-assets",
+      "originalUrl": "https://www.etnet.com.hk/www/tc/news/news-article.php?category=hongkongaffairs&newsid=417787"
+    },
+    {
+      "id": "gzns-20261111-nansha-hkmacao-insurance-medical-window",
+      "title": "南沙「港澳保险医疗服务窗口」进驻人才一站式政务服务大厅　提供保单咨询、理赔辅导、就医对接与康养转介",
+      "sourceTier": "official",
+      "themes": [
+        "gba",
+        "cross-border",
+        "health",
+        "service"
+      ],
+      "publishedAt": "2026-11-11",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=gzns-20261111-nansha-hkmacao-insurance-medical-window",
+      "originalUrl": "http://www.gzns.gov.cn/zwgk/zwdt/content/mpost_11072777.html"
+    },
     {
       "id": "bayunion-gba-enterprise-go-global-20261212",
       "title": "新湾国际发「湾行万里」跨境医疗产品，并定 2027 年战略：服务中资企业出海",

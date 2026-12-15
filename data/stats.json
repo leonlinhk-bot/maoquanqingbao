@@ -630,14 +630,14 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1924 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1924 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1929 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1929 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1924,
+    "totalItems": 1929,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 391,
+        "count": 395,
         "label": "监管一手"
       },
       {
@@ -657,7 +657,7 @@
       },
       {
         "tier": "pro",
-        "count": 541,
+        "count": 542,
         "label": "专业解读"
       },
       {
@@ -746,7 +746,7 @@
       },
       {
         "theme": "compliance",
-        "count": 128,
+        "count": 129,
         "label": "合规"
       },
       {
@@ -756,7 +756,7 @@
       },
       {
         "theme": "cross-border",
-        "count": 118,
+        "count": 119,
         "label": "跨境"
       },
       {
