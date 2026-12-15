@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-14T13:13:16Z",
+  "generatedAt": "2026-12-15T09:31:44Z",
   "itemCount": 20,
   "items": [
     {
@@ -204,6 +204,39 @@
       }
     },
     {
+      "id": "bayunion-gba-enterprise-go-global-20261212",
+      "title": "新湾国际发「湾行万里」跨境医疗产品，并定 2027 年战略：服务中资企业出海",
+      "summary": "2026 年 12 月 10–11 日，新湾国际联合 MSH China 与中银集团保险在深圳办「中资企业出海综合解决方案发布会」，发布跨境医疗产品「湾行万里」，CEO Alex 同场公布 2027 年战略目标：服务中资企业出海。",
+      "why": "第二梯队经纪行把明年主轴押在「中资企业出海」：团体医疗 + 董责险 + 税务 + 信托打包卖给企业主，并向企业家个人/高管延伸。对同业：对手不再只抢 IFA，而是在抢企业客户入口——员工跨境医疗、外派保障一次配齐，个人保单自然跟着进来。",
+      "sourceLabel": "新湾国际官网新闻稿 · 事件 2026年12月10–11日、发布 12月12日",
+      "sourceTier": "broker",
+      "tags": [
+        "新湾国际",
+        "湾行万里",
+        "企业出海",
+        "2027战略",
+        "MSH",
+        "中银集团保险"
+      ],
+      "themes": [
+        "distribution",
+        "cross-border",
+        "health"
+      ],
+      "publishedAt": "2026-12-12",
+      "effectiveAt": "",
+      "score": 74,
+      "originalUrl": "https://www.bay-union.com.hk/news/40000035204",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=bayunion-gba-enterprise-go-global-20261212",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 3,
+        "cross": 2
+      }
+    },
+    {
       "id": "axa-20261212-data-breach-80",
       "title": "安盛香港：12 月 8 日发现资讯安全事件　约 80 名顾客个人资料遭未授权查阅",
       "summary": "安盛香港及澳门表示，12 月 8 日发现一宗涉及非客户直接使用系统的资讯安全事件，导致部分客户及相关理财顾问的部分个人资料在未经授权情况下被查阅。公司已暂停受影响功能、加强系统保安及监察，并向监管机构通报、通知受影响人士，客户服务维持正常。私隐专员公署回复指 12 月 10 日接获通报，初步资料显示约 80 名顾客受影响，可能涉及姓名、电话、电邮、地址及健康资讯，已按既定机制展开循规审查。",
@@ -301,23 +334,6 @@
         "lead": 2,
         "cross": 1
       }
-    },
-    {
-      "id": "cmb-hk-20261211-pf-prime-rate",
-      "title": "招行香港上调保费融资港元最优惠利率至 5.375%　12 月 11 日起生效",
-      "summary": "招商银行香港分行公告，自 2026 年 12 月 11 日起，该行保费融资贷款的港元最优惠利率由年利率 5.25 厘上调至 5.375 厘，调整后利率于下一个还款日生效。该行上一次调整为 2025 年 11 月 3 日，由 5.375 厘下调至 5.25 厘。",
-      "why": "保费融资的成本传导已从拆息走到银行牌价：1 个月 HIBOR 报 3.645% 创逾一年新高后，银行开始上调 PF 定价。对已做保费融资的客户这是最直接的成本变化信号，对准备做的客户则是重算负利差的时点。",
-      "sourceLabel": "招商银行香港分行公告（2026-12-11）",
-      "sourceTier": "insurer",
-      "tags": [],
-      "themes": [],
-      "publishedAt": "2026-12-11T10:00:00+08:00",
-      "effectiveAt": "",
-      "score": 80,
-      "originalUrl": "https://hk.cmbchina.com/Notice/Detail?guid=fd875594-d90b-4562-9ec2-903172d62f8b",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cmb-hk-20261211-pf-prime-rate",
-      "verifyStatus": "verified",
-      "rolesImpact": {}
     },
     {
       "id": "ia-cir-20261211-gl36-revised",
@@ -445,38 +461,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "ndrc-order49-outbound-investment-effective-20261201",
-      "title": "发改委 49 号令今日生效　居民个人纳入对外投资口径、境外再投资报告取消 3 亿美元门槛",
-      "summary": "《对外投资管理办法》（发改委 2026 年第 49 号令，共 76 条六章）2026 年 12 月 1 日起施行，2017 年 11 号令同时废止，配套格式文本（2026 年版）同日生效。与旧规相比：投资者范围明确写入境内企业、其他组织与「居民个人」；境外再投资报告取消 3 亿美元金额门槛、提前期改为 10 个工作日；备案环节可参照核准程序征求意见或委托评估；年度报告截止日由 3 月 31 日延至 6 月 30 日；「数据」纳入中方投资额资产类型。",
-      "why": "过去讲「内地客买港险」的合规边界，主要谈外汇与税务；从今天起多了一条：居民个人已被写进对外投资的投资者定义，凡是用境外公司、信托或 SPV 持有保单的架构，形式上已落入申报视野。律所口径普遍认为「个人自持保单原则上不属对外投资」，但架构持有需个案确认——这条边界以前是模糊的，现在是白纸黑字。",
-      "sourceLabel": "国家发改委（2026 年第 49 号令）",
-      "sourceTier": "official",
-      "tags": [
-        "对外投资",
-        "49号令",
-        "发改委",
-        "境外架构",
-        "合规"
-      ],
-      "themes": [
-        "cross-border",
-        "compliance",
-        "china"
-      ],
-      "publishedAt": "2026-12-01",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261022_1408298.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ndrc-order49-outbound-investment-effective-20261201",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
       }
     },
     {
@@ -635,6 +619,38 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "govhk-20261206-baptist-hospital-cyber-incident",
+      "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
+      "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
+      "why": "醫療機構外洩與保司外洩同期發生，說明客戶眼中的「病歷保密」已不限於保險公司——私家醫院網站、醫生交表程式都是薄弱環節。衞生署援引《私營醫療機構條例》要求四周交報告，是醫療網絡合作、高端醫療產品溝通時可直接引用的合規案例。",
+      "sourceLabel": "香港特區政府新聞公報（衞生署）",
+      "sourceTier": "official",
+      "tags": [
+        "衞生署",
+        "香港浸信會醫院",
+        "網絡安全",
+        "私營醫療機構條例",
+        "病人資料"
+      ],
+      "themes": [
+        "cyber",
+        "health",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-06T21:45:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261206-baptist-hospital-cyber-incident",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
       }
     }
   ]

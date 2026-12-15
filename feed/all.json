@@ -1,9 +1,23 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-14T13:13:16Z",
-  "itemCount": 1923,
+  "generatedAt": "2026-12-15T09:31:44Z",
+  "itemCount": 1924,
   "items": [
+    {
+      "id": "bayunion-gba-enterprise-go-global-20261212",
+      "title": "新湾国际发「湾行万里」跨境医疗产品，并定 2027 年战略：服务中资企业出海",
+      "sourceTier": "broker",
+      "themes": [
+        "distribution",
+        "cross-border",
+        "health"
+      ],
+      "publishedAt": "2026-12-12",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=bayunion-gba-enterprise-go-global-20261212",
+      "originalUrl": "https://www.bay-union.com.hk/news/40000035204"
+    },
     {
       "id": "hkcd-20261214-hkcia-five-year-plan-briefing",
       "title": "中资保险业协会五年规划解读会：张云正称一般业务撑「四中心」、长期业务推跨境养老与医疗",
