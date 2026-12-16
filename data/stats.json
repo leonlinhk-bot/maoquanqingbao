@@ -630,14 +630,14 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1935 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1935 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1939 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1939 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1935,
+    "totalItems": 1939,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 395,
+        "count": 397,
         "label": "监管一手"
       },
       {
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 744,
+        "count": 746,
         "label": "媒体报道"
       },
       {
@@ -746,7 +746,7 @@
       },
       {
         "theme": "compliance",
-        "count": 129,
+        "count": 130,
         "label": "合规"
       },
       {
@@ -756,7 +756,7 @@
       },
       {
         "theme": "cross-border",
-        "count": 119,
+        "count": 120,
         "label": "跨境"
       },
       {
@@ -781,8 +781,8 @@
       }
     ],
     "dateRange": {
-      "sc": "2013-03-05 ~ 2026-12-15",
-      "tc": "2013-03-05 ~ 2026-12-15"
+      "sc": "2013-03-05 ~ 2026-12-16",
+      "tc": "2013-03-05 ~ 2026-12-16"
     }
   },
   "marketData": {

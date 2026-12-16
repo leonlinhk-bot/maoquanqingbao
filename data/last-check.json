@@ -1,180 +1,180 @@
 {
-  "lastCheck": "2026-12-15T18:11:09+08:00",
+  "lastCheck": "2026-12-16T18:20:42+08:00",
   "sources": {
     "ia_press": {
       "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "health": "ok",
       "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-      "note": "2026-12-15 18:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致；媒体与镜像侧本轮无新稿线索。属页内无法核实，非「零新增」。"
+      "note": "2026-12-16 18:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致，无新增；媒体侧本轮无 IA 新稿线索。属页内无法核实，非「零新增」。"
     },
     "ia_circular": {
       "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "health": "ok",
-      "note": "2026-12-15 18:08 ia-doc-watch：通函 2026 年 17 条、2025 年 20 条、指引 37 条，共 74 条，与基线一致无新增。",
+      "note": "2026-12-16 18:08 ia-doc-watch：通函 2026 年 17 条、2025 年 20 条、指引 37 条，共 74 条，与基线一致无新增。",
       "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
     },
     "hkma_press": {
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 Open API 20 条复核：12/15 三条为 HKEX×金管局衍生产品收市后交易数码支付、外汇基金票据投标结果、金管局与国际商会签全球贸易融资中心协议；均非保险。无保险相关新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 Open API 20 条：12/16 一条「香港年金公司与乐善堂办公众教育推退休规划」（已入库，govhk 中文版）；12/15 三条为 HKEX×金管局数码支付、外汇基金票据投标、金管局与国际商会协议；均非新增保险稿。"
     },
     "aia_news": {
       "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 新闻稿页复核：首屏最新仍为 11/21「全方位医疗伙伴」，无新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 新闻稿页复核：首屏最新仍为 11/21「全方位医疗伙伴」，无新稿。"
     },
     "manulife_news": {
       "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 未复核（距上轮 17:32 仅 36 分钟；该页本机直连常被 Akamai 挡）。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 未复核（该页本机直连常被 Akamai 挡；feed 通道无新增）。"
     },
     "prudential_news": {
       "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 未复核（距上轮 36 分钟；页面 JS 渲染，18:00 feed 通道无新增）。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 未复核（页面 JS 渲染，feed 通道无新增）。"
     },
     "axa_news": {
       "url": "https://www.axa.com.hk/zh/news-room/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 新闻中心复核：最新仍为 12/07 基层及预防性医疗网络（已在库），无新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 新闻中心复核：最新仍为 12/07 基层及预防性医疗网络（已在库），无新稿。"
     },
     "sunlife_news": {
       "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 新闻室复核：最新仍为 12/14 夹心世代调查（已在库），无新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 新闻室复核：无新稿（上轮 12/14 夹心世代调查已在库）。"
     },
     "insurance_asia": {
       "url": "https://insuranceasia.com/rss.xml",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 RSS：12/15 05:00 批次 6 条；入 1 条香港保险薪酬指南（Randstad），其余 5 条为台湾／菲律宾／澳洲／新加坡，非港未录。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 RSS：12/16 06:00 批次 7 条，唯一涉港为 CTF Life 海南德雅医院医疗网络（与库内 12/14 ctflife 条同一事件，不重复录），其余为新加坡／柬埔寨／菲律宾／日本，非港未录。"
     },
     "insurance_business": {
       "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 列表页复核：首屏为 5-Star MBA 等推广稿，无 12/15 保险新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 列表页复核：无 12/16 香港保险新稿。"
     },
     "scmp_insurance": {
       "url": "https://www.scmp.com/topics/insurance",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 商业 RSS：最新 17:00 香港黄金交易所、15:00 宁波外贸、14:30 State Street 亚太人事，均非保险主线。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 商业 RSS 直连超时（与前几轮一致）；经搜索未见 12/16 港险新稿。"
     },
     "nfra": {
       "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 无窗口内港险相关新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 无窗口内港险相关新稿。"
     },
     "family_office": {
       "url": "https://www.fstb.gov.hk/en/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 17:32 月度扫描（窗口 11/01–12/15）已入 5 条：明示信托实益拥有权咨询、CIES 5,116 宗、2027/28 预算案咨询、德勤倡保单入家办合资格资产、南沙港澳保险医疗服务窗口。12/15 18:08 无新增。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 无新增（12/15 月度扫描 5 条已在库）。"
     },
     "insurtech": {
       "url": "https://www.ia.org.hk/en/aboutus/task_force/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 17:32 月度AI与保险科技扫描已入 5 条（微保×三星AI核赔、AIHK Know Your Agent、Obin A轮、Veridox种子轮、belairdirect ChatGPT报价）。12/15 18:08 无新增。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 无新增（12/15 月度扫描 5 条已在库）。"
     },
     "insuranceasianews": {
       "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 WP-API：12/15 有 6 条新稿（MSIG Asia 工程核保主管、Kiwi General 9 款商业险、Canopius 精算主管、ARPC 巨灾池费率、Beazley 网络险、Capco AI 观点），均非香港／亚太人事与区域议题，18:00 feed 通道港区 feed 判 0 新增。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 WP-API 15 条：12/16 八条为 Swiss Re 巨灾损失、AIG 新加坡/日本、Gallagher、McLarens、Symetra、Specialist Risk、Miller——均非港或人事；12/15 六条已在库或无港区议题。港区 feed 判 0 新增。"
     },
     "artemis": {
       "url": "https://www.artemis.bm/news/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 未复核（feed 403，与前几轮一致）。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 未复核（feed 403，与前几轮一致）。"
     },
     "nfra_stats": {
       "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 无 12 月新统计发布。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 无 12 月新统计发布。"
     },
     "ia": {
       "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "health": "ok",
       "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-      "note": "2026-12-15 18:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致；媒体与镜像侧本轮无新稿线索。属页内无法核实，非「零新增」。"
+      "note": "2026-12-16 18:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致，无新增；媒体侧本轮无 IA 新稿线索。属页内无法核实，非「零新增」。"
     },
     "hkma": {
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 Open API 20 条复核：12/15 三条为 HKEX×金管局衍生产品收市后交易数码支付、外汇基金票据投标结果、金管局与国际商会签全球贸易融资中心协议；均非保险。无保险相关新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 Open API 20 条：12/16 一条「香港年金公司与乐善堂办公众教育推退休规划」（已入库，govhk 中文版）；12/15 三条为 HKEX×金管局数码支付、外汇基金票据投标、金管局与国际商会协议；均非新增保险稿。"
     },
     "aia": {
       "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 新闻稿页复核：首屏最新仍为 11/21「全方位医疗伙伴」，无新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 新闻稿页复核：首屏最新仍为 11/21「全方位医疗伙伴」，无新稿。"
     },
     "manulife": {
       "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "health": "warn",
-      "note": "2026-12-15 18:08 未复核（距上轮 17:32 仅 36 分钟；该页本机直连常被 Akamai 挡）。"
+      "note": "2026-12-16 18:08 未复核（该页本机直连常被 Akamai 挡；feed 通道无新增）。"
     },
     "prudential": {
       "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 未复核（距上轮 36 分钟；页面 JS 渲染，18:00 feed 通道无新增）。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 未复核（页面 JS 渲染，feed 通道无新增）。"
     },
     "axa": {
       "url": "https://www.axa.com.hk/zh/news-room/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 新闻中心复核：最新仍为 12/07 基层及预防性医疗网络（已在库），无新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 新闻中心复核：最新仍为 12/07 基层及预防性医疗网络（已在库），无新稿。"
     },
     "sunlife": {
       "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 新闻室复核：最新仍为 12/14 夹心世代调查（已在库），无新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 新闻室复核：无新稿（上轮 12/14 夹心世代调查已在库）。"
     },
     "insuranceasia": {
       "url": "https://insuranceasia.com/rss.xml",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 RSS：12/15 05:00 批次 6 条；入 1 条香港保险薪酬指南（Randstad），其余 5 条为台湾／菲律宾／澳洲／新加坡，非港未录。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 RSS：12/16 06:00 批次 7 条，唯一涉港为 CTF Life 海南德雅医院医疗网络（与库内 12/14 ctflife 条同一事件，不重复录），其余为新加坡／柬埔寨／菲律宾／日本，非港未录。"
     },
     "insurancebusinessmag": {
       "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 列表页复核：首屏为 5-Star MBA 等推广稿，无 12/15 保险新稿。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 列表页复核：无 12/16 香港保险新稿。"
     },
     "scmp": {
       "url": "https://www.scmp.com/rss/92/feed",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 商业 RSS：最新 17:00 香港黄金交易所、15:00 宁波外贸、14:30 State Street 亚太人事，均非保险主线。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 商业 RSS 直连超时（与前几轮一致）；经搜索未见 12/16 港险新稿。"
     },
     "fstb": {
       "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 17:32 月度家办与跨境政策扫描已入 5 条（同 family_office）；12/15 18:08 无新增。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 无新增（12/15 月度扫描 5 条已在库）。"
     },
     "hkfi": {
       "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "health": "warn",
-      "note": "2026-12-15 18:08 未复核（/en/media-centre/press-release 仍 404）。"
+      "note": "2026-12-16 18:08 未复核（/en/media-centre/press-release 仍 404）。"
     },
     "fsc": {
       "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 未复核（台湾金管会无窗口内新稿线索）。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 未复核（台湾金管会无窗口内新稿线索）。"
     },
     "govhk_press": {
       "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "health": "ok",
-      "note": "2026-12-15 18:08 公报 RSS 17:30–18:04 新增：警务处出席国际刑警创新峰会、HKEX×金管局数码支付、外汇基金票据投标、立法会环境事务委员会视察——均非保险或家办专项。"
+      "note": "2026-12-16 18:08 公报 RSS 12/15 18:04–12/16 17:45 新增约 40 条：入 1 条（12:15 香港年金公司×乐善堂退休规划公众教育）；其余为创科致辞、失踪人口、车牌拍卖、日本水产检测、港汇指数、e-道、私烟等，非保险。"
     },
     "insuraim": {
-      "last": "2026-12-15T18:11:09+08:00",
+      "last": "2026-12-16T18:20:42+08:00",
       "url": "https://insuraim.com/zh-HK/news",
       "health": "ok",
-      "note": "2026-12-15 18:08 未复核（距上轮 36 分钟）。"
+      "note": "2026-12-16 18:08 未复核。"
     },
     "hkcd": {
       "url": "https://www.hkcd.com.hk/",
-      "last": "2026-12-15T18:11:09+08:00",
-      "note": "2026-12-15 18:08 未复核（12/14 中资保险业协会五年规划解读会已入库）。"
+      "last": "2026-12-16T18:20:42+08:00",
+      "note": "2026-12-16 18:08 未复核。"
     }
   }
 }

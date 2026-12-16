@@ -1,9 +1,111 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-15T10:11:13Z",
+  "generatedAt": "2026-12-16T10:20:46Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "govhk-20261216-hkmca-lok-sin-tong-retirement-education",
+      "title": "香港年金公司×乐善堂合办公众教育：逾千人参与、设「湾区安老院舍参观日」　推大湾区跨境养老与退休理财资讯",
+      "summary": "香港按揭证券公司全资拥有的香港年金公司与九龙乐善堂自2026年初起合办公众教育及外展活动，累计参与逾1,000人次：年金公司持牌年金顾问在乐善堂长者邻舍中心两场讲座拆解「香港年金计划」迷思，乐善堂分享两间广州安老院舍及大湾区医疗配套，并介绍社会福利署「广东院舍照顾服务计划」；另为年金客户安排「湾区安老院舍参观日」实地参观广州院舍。行政总裁梁灵智称要传递终身年金及长寿风险管理的重要性，双方将继续探索合作。",
+      "why": "公营年金在做「跨境养老」的渠道教育：不是卖产品，而是把院舍、医疗配套、社署资助计划一起讲。对前线最有用的是「广东院舍照顾服务计划」这条官方路径——客户问「退休后住内地靠什么」，现在有一个可核实的制度答案，而不只是保险产品。",
+      "sourceLabel": "香港政府新闻公报（代香港金融管理局发出），2026-12-16 12:15",
+      "sourceTier": "official",
+      "tags": [
+        "香港年金公司",
+        "乐善堂",
+        "退休规划",
+        "跨境养老",
+        "广东院舍照顾服务计划",
+        "终身年金"
+      ],
+      "themes": [
+        "annuity",
+        "retirement",
+        "cross-border",
+        "gba"
+      ],
+      "publishedAt": "2026-12-16T12:15:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/16/P2026121600246.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261216-hkmca-lok-sin-tong-retirement-education",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "stheadline-20261216-boc-life-gilbert-lee-ceo",
+      "title": "据报李文龙过档中银人寿任执行总裁　接替明年退休的邓子平　恒生确认12月16日起离任",
+      "summary": "本地传媒引述消息：恒生银行行政总裁办公室主任、恒生（中国）副董事长李文龙（Gilbert Lee，49岁）将转投中银香港旗下中银人寿任执行总裁，接替「登六」及明年起退休的邓子平；他昨为恒生最后工作日、最快16日到任，职级等同总经理，向中银副总裁陈文汇报。恒生发言人确认李文龙16日起离任、寻求外部发展机遇，恒生指数公司执行董事长由石元良接任；中银人寿回应称设有完善管理机制及继任计划。",
+      "why": "中银人寿换帅，新任来自银行体系而非保险，且正值人民币业务与湾区布局推进期。行方伙伴的执行层变动，通常会传导到产品与渠道政策——值得在下一轮合作沟通里确认节奏有没有变。",
+      "sourceLabel": "星岛日报（2026-12-16 11:13，引述本地传媒消息）",
+      "sourceTier": "media",
+      "tags": [
+        "中银人寿",
+        "李文龙",
+        "邓子平",
+        "恒生银行",
+        "人事变动",
+        "银行保险"
+      ],
+      "themes": [
+        "people",
+        "leadership",
+        "bancassurance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-16T11:13:00+08:00",
+      "effectiveAt": "",
+      "score": 66,
+      "originalUrl": "https://www.stheadline.com/realtime-finance/3648549/%E6%9D%8E%E5%AE%B6%E8%B6%85%E9%95%B7%E5%AD%90%E6%9D%8E%E6%96%87%E9%BE%8D%E6%93%9A%E5%A0%B1%E9%81%8E%E6%AA%94%E4%B8%AD%E9%8A%80%E4%BA%BA%E5%A3%BD%E4%BB%BB%E5%9F%B7%E8%A1%8C%E7%B8%BD%E8%A3%81-%E6%81%92%E7%94%9F%E9%9B%A2%E4%BB%BB%E5%B0%8B%E6%B1%82%E7%99%BC%E5%B1%95%E6%A9%9F%E9%81%87",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261216-boc-life-gilbert-lee-ceo",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "stheadline-20261216-blue-cross-ceo-interview-gba-travel",
+      "title": "蓝十字上半年毛保费+10.1%胜市场（+3.1%）　大湾区旅游保毛保费增1.08倍、明年推升级版；18–29岁投保人+15%",
+      "summary": "蓝十字（亚太）保险首席执行官谢佩兰专访（12月16日）：上半年整体毛保费按年升10.1%，优于市场平均3.1%；非医疗保险、旅游保险、汽车保险毛保费分别升25.4%、17%及约90%；团体医疗综合方案保单数升34%；截至11月18至29岁投保人按年增15%。大湾区旅游保险毛保费升1.08倍、全年保障计划占62%，明年推升级版大湾区旅游保并提升自愿医保体验；公司已为友邦财务策划顾问提供AI助手查阅蓝十字资讯及报价。",
+      "why": "一般险的增长结构样本：增量来自汽车险、团体医疗与湾区旅游保，而非传统医疗险。三条线正好对应「年轻客、企业客、跨境客」，可作为团队做一般险陌生开发时的选题优先级参考；蓝十字属友邦旗下，AI助手给集团顾问查报价，也是集团内交叉销售数字化的现成例子。",
+      "sourceLabel": "星岛日报（专访，2026-12-16 06:00）",
+      "sourceTier": "media",
+      "tags": [
+        "蓝十字",
+        "谢佩兰",
+        "大湾区旅游保",
+        "汽车保险",
+        "团体医疗",
+        "一般保险"
+      ],
+      "themes": [
+        "general-insurance",
+        "gba",
+        "growth",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-16T06:00:00+08:00",
+      "effectiveAt": "",
+      "score": 64,
+      "originalUrl": "https://www.stheadline.com/realtime-finance/3648504/%E8%97%8D%E5%8D%81%E5%AD%97%E5%81%9A%E5%A5%BD%E9%96%8B%E9%96%80%E5%9B%9B%E4%BF%9D%E5%90%B8%E5%B9%B4%E8%BC%95%E5%AE%A2-%E4%BF%9D%E8%B2%BB%E5%A2%9E%E9%95%B7%E9%81%A0%E5%8B%9D%E5%B8%82%E5%A0%B4-CEO%E7%A8%B1%E4%BB%A5%E5%AE%A2%E7%82%BA%E5%85%88%E7%94%9F%E6%84%8F%E5%94%94%E4%BD%BF%E8%BF%BD",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261216-blue-cross-ceo-interview-gba-travel",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
     {
       "id": "insuranceasia-20261215-hk-insurance-salary-guide-2027",
       "title": "Randstad 2027薪酬指南：香港保险首席精算师月薪最高38,300美元（HK$30万）　全行加薪仅2%–5%",
@@ -33,6 +135,40 @@
       "rolesImpact": {
         "front": 1,
         "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "sfc-20261215-circular-client-data-breach",
+      "title": "证监会通函：持牌机构知悉客户资料外泄须立即上报　列明通知客户5项内容、API零信任与第三方管理要求",
+      "summary": "证监会12月15日向持牌法团、虚拟资产服务提供者及有联系实体发出通函（26EC86）：知悉客户资料实际或怀疑外泄须立即向证监会报告，并在切实可行范围内尽快通知受影响客户，初步通知须列明事发经过、被泄露资料种类、潜在风险后果、客户应采取的措施、联络渠道共5项。背景：私隐专员公署今年1月1日至11月29日接获339宗外泄通知（按年+51%），其中165宗涉黑客入侵（去年同期76宗）；证监会首11个月接获约10宗持牌机构外泄报告。通函另列出资料清单、加密、多因素认证、API零信任、审计日志、第三方供应商通报等实务要求。",
+      "why": "保险业10月中至12月初已至少7家保司资料外泄，监管回应先从证监会落地：这份通函等于是「外泄后怎么报、怎么通知客户」的现成模板。保监局尚未发同类通则，保险中介可先按此对标自查——尤其「通知客户的5项内容」和「第三方供应商须即时通报」两条，是日后被追问时最直接的依据。",
+      "sourceLabel": "证监会（通函 26EC86，2026-12-15）",
+      "sourceTier": "official",
+      "tags": [
+        "证监会",
+        "资料外泄",
+        "通函",
+        "持牌机构",
+        "第三方供应商",
+        "零信任"
+      ],
+      "themes": [
+        "cyber",
+        "compliance",
+        "regulation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-15",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://apps.sfc.hk/edistributionWeb/gateway/TC/circular/intermediaries/supervision/doc?refNo=26EC86",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sfc-20261215-circular-client-data-breach",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
         "lead": 2,
         "cross": 1
       }
@@ -203,138 +339,6 @@
       }
     },
     {
-      "id": "sunlife-20261214-sandwich-generation-survey",
-      "title": "永明「聚焦夹心世代」调查：两成因照顾家人减少退休供款、三成料延后退休　香港仅两成主动学理财（六市场最低）",
-      "summary": "永明金融亚洲综合六个市场三项调查发布「聚焦夹心世代」报告：香港 41% 受访夹心世代指教育开支对财务状况造成显著影响，16% 称育儿支出是过去半年增幅最大的家庭开支；20% 因照顾家人减少或暂停退休储蓄供款、34% 调低退休生活质素期望、30% 预期延后退休；香港仅 20% 主动提升理财知识，为六个受访市场最低。女性角色突出：86% 参与子女医疗决定、93% 参与年迈亲人医疗决策。永明同步推出免费网上理财教育计划「Lighter with Sunlife」。",
-      "why": "这是保障缺口最容易被客户共鸣的切法：问题不是「买不买保险」，而是家庭现金流被两代照顾同时吃掉——教育开支挤走退休供款，结果是「延后退休」。香港理财知识主动学习者比例六市场最低，这不是产品问题，是教育与触达问题。",
-      "sourceLabel": "永明金融（新聞室 2026-12-14 上架；新聞稿電頭 2026-12-09）",
-      "sourceTier": "insurer",
-      "tags": [
-        "夹心世代",
-        "永明",
-        "退休储蓄",
-        "教育开支",
-        "理财教育"
-      ],
-      "themes": [
-        "family-office",
-        "retirement",
-        "protection-gap",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-14",
-      "effectiveAt": "",
-      "score": 76,
-      "originalUrl": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/2026/sunlife-asia-survey-hong-kong-s-sandwich-generation-faces-growing-financial-pressures-amid-dual-caregiving-responsibilities/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261214-sandwich-generation-survey",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "scmp-20261214-zurich-darkweb-5m",
-      "title": "苏黎世香港 500 万条客户资料疑暗网 300–600 美元兜售　官方口径仅 38,453 人 [EN原文]",
-      "summary": "南华早报 12 月 14 日报道：网络安全公司 Dracosec Research 行政总裁陈靖龙称，暗网有人以 300 至 600 美元兜售声称来自苏黎世保险香港的 500 万条客户资料，涉姓名、电话、出生日期、保单、索偿、账单付款、账户结余及车辆登记等至少九类；其团队抽查的样本每笔均含完整一组资料。苏黎世去年 11 月公布客户网上平台遭未授权存取时，私隐专员公署指约 38,453 人可能受影响。500 万条属卖家说法，未获独立核实。同批暗网兜售亦涉本港冻肉零售商冠兴食品 3,920 名客户。",
-      "why": "官方口径 3.8 万人与暗网声称 500 万条之间的落差，正是前线最难回答的问题。对客只能讲官方已通报的范围，同时把「精准诈骗」防范讲在前面——因为外泄资料越完整，骗徒越能准确说出保单与出生日期。",
-      "sourceLabel": "South China Morning Post [EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "苏黎世",
-        "资料外泄",
-        "暗网",
-        "精准诈骗",
-        "私隐专员公署"
-      ],
-      "themes": [
-        "cyber",
-        "compliance",
-        "hong-kong",
-        "data"
-      ],
-      "publishedAt": "2026-12-14",
-      "effectiveAt": "",
-      "score": 72,
-      "originalUrl": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261214-zurich-darkweb-5m",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "govhk-20261213-budget-2027-28-consultation",
-      "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
-      "summary": "财政司司长陈茂波 12 月 13 日宣布就 2027/28 年度《财政预算案》展开公众咨询：香港今年首三季按年增长 5.1%，出口强劲，全年增长有望为五年最快，但各行业增长不均，AI 高速迭代带来机遇与就业、数据及网络安全风险。他表示会确保《香港第一个五年规划》和《施政报告》的政策措施获得相应财政资源，同时审慎理财、务实取舍，保留实力应对外围风险。市民可经 budget.gov.hk、电邮 budget@fstb.gov.hk、电话 2810 3768 等渠道提交意见。",
-      "why": "预算案咨询是家族办公室与跨境财富政策每年唯一的公开表达窗口：今年《施政报告》已提出优化单一家办与附带权益税制，业界（如德勤 11/23）已就「把保单纳入家办合资格资产清单」提出建议。对港险团队而言，这是把「保险在家族财富传承中的角色」写进政策议程的时点；咨询期内提交意见，比预算案公布后表态更有效。",
-      "sourceLabel": "香港政府新闻公报（财政司司长办公室），2026-12-13 12:00",
-      "sourceTier": "official",
-      "tags": [
-        "财政预算案",
-        "公众咨询",
-        "五年规划",
-        "家族办公室",
-        "财富管理"
-      ],
-      "themes": [
-        "budget",
-        "policy",
-        "family-office",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-13T12:00:00+08:00",
-      "effectiveAt": "",
-      "score": 85,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261213-budget-2027-28-consultation",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "bayunion-gba-enterprise-go-global-20261212",
-      "title": "新湾国际发「湾行万里」跨境医疗产品，并定 2027 年战略：服务中资企业出海",
-      "summary": "2026 年 12 月 10–11 日，新湾国际联合 MSH China 与中银集团保险在深圳办「中资企业出海综合解决方案发布会」，发布跨境医疗产品「湾行万里」，CEO Alex 同场公布 2027 年战略目标：服务中资企业出海。",
-      "why": "第二梯队经纪行把明年主轴押在「中资企业出海」：团体医疗 + 董责险 + 税务 + 信托打包卖给企业主，并向企业家个人/高管延伸。对同业：对手不再只抢 IFA，而是在抢企业客户入口——员工跨境医疗、外派保障一次配齐，个人保单自然跟着进来。",
-      "sourceLabel": "新湾国际官网新闻稿 · 事件 2026年12月10–11日、发布 12月12日",
-      "sourceTier": "broker",
-      "tags": [
-        "新湾国际",
-        "湾行万里",
-        "企业出海",
-        "2027战略",
-        "MSH",
-        "中银集团保险"
-      ],
-      "themes": [
-        "distribution",
-        "cross-border",
-        "health"
-      ],
-      "publishedAt": "2026-12-12",
-      "effectiveAt": "",
-      "score": 74,
-      "originalUrl": "https://www.bay-union.com.hk/news/40000035204",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=bayunion-gba-enterprise-go-global-20261212",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 3,
-        "cross": 2
-      }
-    },
-    {
       "id": "ia-cir-20261211-gl36-revised",
       "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
       "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
@@ -363,38 +367,6 @@
         "midback": 3,
         "lead": 3,
         "cross": 1
-      }
-    },
-    {
-      "id": "hkma-20261202-joint-warning-data-breach-scams",
-      "title": "金管局、证监会、保监局、积金局联合呼吁：资料外泄后严防假冒金融机构诈骗",
-      "summary": "四家监管机构 12 月 2 日联合声明：近周香港及全球多行业机构因网络安全事故导致资料外泄，预计趋势持续，不法分子会利用被盗的个人与财务资料冒认服务提供者或金融机构，诱使市民披露更多资料、付款或投资。声明列出六项自保要点（不共用密码、启用多重认证、只经官方渠道核实、谨慎分享个人资料、核对交易纪录、即时报案），并要求受监管机构维持多层网安控制、公平待客、及时协助受害客户。",
-      "why": "这是本轮外泄事件中规格最高的官方口径（四局联合），也是唯一可以直接拿给客户看的文本。要点：风险已从「资料外泄」转向「用外泄资料做二次诈骗」，且监管明讲金融机构要「公平待客、及时协助」——客户若在自家保司出事，这条可作沟通依据。",
-      "sourceLabel": "香港金融管理局（与证监会、保监局、积金局联合发布）",
-      "sourceTier": "official",
-      "tags": [
-        "资料外泄",
-        "诈骗",
-        "四局联合",
-        "网络韧性",
-        "客户沟通"
-      ],
-      "themes": [
-        "cyber",
-        "fraud",
-        "regulation"
-      ],
-      "publishedAt": "2026-12-02",
-      "effectiveAt": "",
-      "score": 90,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261202-joint-warning-data-breach-scams",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 3,
-        "cross": 2
       }
     },
     {
@@ -460,38 +432,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "ia-20261202-four-regulators-scam-warning",
-      "title": "金管局、证监会、保监局、积金局联合发稿：资料外泄后严防精准诈骗　六项自保提醒",
-      "summary": "四家金融监管机构 12 月 2 日联合发稿，指近期全球网络事故已令香港多行业机构资料外泄，并预期持续。骗徒会用窃得的个人及财务资料冒认服务商或金融机构，诱导披露资料、付款、投资或申请服务。四局提醒：不同应用勿共用密码、尽可能启用双因素认证、只经官方核实渠道回应；接获外泄通知应尽速改密码或停用服务；可疑交易即向机构及警方举报，并可用私隐公署防骗热线。稿件同时要求受监管机构维持多层网安控制、公平待客并加快通报。",
-      "why": "这是四家监管机构罕见的联合署名稿件，意味着这轮外泄已从「个别公司事故」升级为跨行业金融稳定议题。对前线最实际的用处：客户把「自称保险公司打来、能说出身份证号」当可信凭证，而稿件明确写了「对方能提供个人资料，不构成免核实理由」——这句话可以直接拿去做客户沟通的锚。",
-      "sourceLabel": "香港保险业监管局（与金管局、证监会、积金局联合发稿）",
-      "sourceTier": "official",
-      "tags": [
-        "资料外泄",
-        "防诈骗",
-        "四局联合",
-        "双因素认证",
-        "客户保护"
-      ],
-      "themes": [
-        "cyber",
-        "compliance",
-        "client-protection"
-      ],
-      "publishedAt": "2026-12-02",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261202.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261202-four-regulators-scam-warning",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
       }
     },
     {
@@ -590,37 +530,6 @@
       }
     },
     {
-      "id": "sunlife-20261202-info-security-incident",
-      "title": "永明金融公告资讯安全事件：有人未经授权查阅系统　人寿及康健客户资料可能被查阅",
-      "summary": "香港永明金融 12 月 2 日在官网刊出「资讯安全事件」通告：11 月 30 日发现有人未经授权查阅其中一个系统，部分人寿及康健客户资料可能被查阅，强积金帐户及客户未受影响。公司称已即时控制、向「相关部门」通报并陆续联络受影响客户，服务如常。通告未公布受影响人数与资料种类，亦未点名通报对象。",
-      "why": "这是本轮外泄中第一家主动在官网挂通告、但把口径压到最低的保司——「可能被查阅」不写成「已确认外泄」，「相关部门」不点名。前线要分清：这是官方原话，可引用；受影响名单与人数监管方尚未公布，不可推测。",
-      "sourceLabel": "香港永明金融（官方客户通告）",
-      "sourceTier": "insurer",
-      "tags": [
-        "永明金融",
-        "资讯安全事件",
-        "资料外泄",
-        "客户通告"
-      ],
-      "themes": [
-        "cyber",
-        "data-privacy",
-        "insurer-risk"
-      ],
-      "publishedAt": "2026-12-02",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.sunlife.com.hk/zh-hant/client-support/information-security-message/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sunlife-20261202-info-security-incident",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
       "id": "govhk-20261206-baptist-hospital-cyber-incident",
       "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
       "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
@@ -650,6 +559,103 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
+      }
+    },
+    {
+      "id": "hkma-20261207-offshore-rmb-7day-liquidity-tender",
+      "title": "金管局推离岸人民币 7 日流动资金招标　额度 100 亿元　12 月 23 日起每周一次",
+      "summary": "金管局 12 月 7 日宣布推出离岸人民币（RMB）7 日流动资金招标机制，为认可机构提供常设短端人民币流动性渠道。总额度人民币 100 亿元；自 2026 年 12 月 23 日起每周一次竞争性招标，中标机构透过债务工具中央结算系统三方回购取得 7 日资金。金管局称资金来自与人民银行的常设安排；招标时间表按季公布。参与者须为人民币业务流动资金安排的参加行，并已完成三方回购实操或演练。运作细节见金管局通函（BRDR 20261202-2-EN）。",
+      "why": "对保险业的间接含义大于直接含义：离岸人民币短端流动性制度化，有助稳定人民币计价资产与负债的融资环境，也会影响银行提供人民币相关财富与保费安排的成本曲线。做多币种储蓄/年金与跨境资产配置时，这是资金面背景板，不是产品新闻。",
+      "sourceLabel": "香港金融管理局新闻稿",
+      "sourceTier": "official",
+      "tags": [
+        "金管局",
+        "离岸人民币",
+        "流动性",
+        "招标",
+        "多币种"
+      ],
+      "themes": [
+        "rmb",
+        "liquidity",
+        "hkma"
+      ],
+      "publishedAt": "2026-12-07T17:00:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261207-offshore-rmb-7day-liquidity-tender",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "govhk-20261213-budget-2027-28-consultation",
+      "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
+      "summary": "财政司司长陈茂波 12 月 13 日宣布就 2027/28 年度《财政预算案》展开公众咨询：香港今年首三季按年增长 5.1%，出口强劲，全年增长有望为五年最快，但各行业增长不均，AI 高速迭代带来机遇与就业、数据及网络安全风险。他表示会确保《香港第一个五年规划》和《施政报告》的政策措施获得相应财政资源，同时审慎理财、务实取舍，保留实力应对外围风险。市民可经 budget.gov.hk、电邮 budget@fstb.gov.hk、电话 2810 3768 等渠道提交意见。",
+      "why": "预算案咨询是家族办公室与跨境财富政策每年唯一的公开表达窗口：今年《施政报告》已提出优化单一家办与附带权益税制，业界（如德勤 11/23）已就「把保单纳入家办合资格资产清单」提出建议。对港险团队而言，这是把「保险在家族财富传承中的角色」写进政策议程的时点；咨询期内提交意见，比预算案公布后表态更有效。",
+      "sourceLabel": "香港政府新闻公报（财政司司长办公室），2026-12-13 12:00",
+      "sourceTier": "official",
+      "tags": [
+        "财政预算案",
+        "公众咨询",
+        "五年规划",
+        "家族办公室",
+        "财富管理"
+      ],
+      "themes": [
+        "budget",
+        "policy",
+        "family-office",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-13T12:00:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261213-budget-2027-28-consultation",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "manulife-20261203-medical-app-breach-pcpd",
+      "title": "宏利香港醫生交表應用程式遭未授權存取　私隱公署循規審查　涉 6.86 萬客戶及 6,578 名經紀",
+      "summary": "宏利香港表示 12 月 3 日發現一個主要供醫生提交表格及醫療資料、非供客戶直接使用的應用程式遭未授權存取，事件不涉密碼資料；私隱專員公署 12 月 4 日接報，初步涉約 68,667 名客戶及 6,578 名經紀的個人資料。宏利已封鎖外部存取、停用該程式並向香港及澳門執法、私隱及監管機構通報，稱核心系統與服務未受影響；公署已展開循規審查。",
+      "why": "這是近期香港保司連環資料外洩事故中，首次明確波及代理人（6,578 名）的一宗——前線自己就是受影響者，比客戶更難置身事外。事故發生在「非客戶端、非核心」的醫療交表程式，正好說明風險不在核心系統而在邊緣應用與第三方接口；同類影子系統在港多數保司與中介都存在。",
+      "sourceLabel": "香港電台（引宏利香港、私隱專員公署；另見文匯報、經濟日報同日報道）",
+      "sourceTier": "media",
+      "tags": [
+        "宏利香港",
+        "資料外洩",
+        "私隱專員公署",
+        "醫療交表程式",
+        "代理人資料"
+      ],
+      "themes": [
+        "cyber",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-06T01:59:00+08:00",
+      "effectiveAt": "",
+      "score": 84,
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880487-20261206.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=manulife-20261203-medical-app-breach-pcpd",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 3,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
       }
     }
   ]
