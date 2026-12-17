@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1939 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1939 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1943 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1943 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1939,
+    "totalItems": 1943,
     "sourceTiers": [
       {
         "tier": "official",
@@ -642,7 +642,7 @@
       },
       {
         "tier": "insurer",
-        "count": 204,
+        "count": 205,
         "label": "保司公告"
       },
       {
@@ -652,12 +652,12 @@
       },
       {
         "tier": "media",
-        "count": 746,
+        "count": 748,
         "label": "媒体报道"
       },
       {
         "tier": "pro",
-        "count": 545,
+        "count": 546,
         "label": "专业解读"
       },
       {
@@ -756,7 +756,7 @@
       },
       {
         "theme": "cross-border",
-        "count": 120,
+        "count": 121,
         "label": "跨境"
       },
       {
@@ -781,8 +781,8 @@
       }
     ],
     "dateRange": {
-      "sc": "2013-03-05 ~ 2026-12-16",
-      "tc": "2013-03-05 ~ 2026-12-16"
+      "sc": "2013-03-05 ~ 2026-12-17",
+      "tc": "2013-03-05 ~ 2026-12-17"
     }
   },
   "marketData": {

@@ -1,9 +1,69 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-16T10:20:46Z",
-  "itemCount": 1939,
+  "generatedAt": "2026-12-17T10:12:27Z",
+  "itemCount": 1943,
   "items": [
+    {
+      "id": "yflife-20261216-yf-life-private-hnw-brand",
+      "title": "云锋金融推高端保险品牌 YF Life Private　点名服务家族办公室、主信托　同日万通保险×胡润启动传承需求白皮书",
+      "sourceTier": "insurer",
+      "themes": [
+        "hnw",
+        "wealth-transfer",
+        "family-office",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-16T19:25:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=yflife-20261216-yf-life-private-hnw-brand",
+      "originalUrl": "https://www.media-outreach.com/news/hong-kong/2026/12/16/508475/yf-life-private%e6%ad%a3%e5%bc%8f%e7%99%bb%e5%a0%b4%e3%80%80%e9%96%8b%e5%95%9f%e4%b8%96%e4%bb%a3%e8%b2%a1%e5%af%8c%e8%a6%8f%e5%8a%83%e6%96%b0%e7%af%87%e7%ab%a0/"
+    },
+    {
+      "id": "mpfa-20261217-mpf-fee-cut-six-moves",
+      "title": "积金局推「减费六招」：强积金平均总收费拟 2030-31 年度降至 0.8%（-44%）　设成员服务费上限 40 点子、DIS 上限 85→58 点子",
+      "sourceTier": "media",
+      "themes": [
+        "mpf",
+        "fees",
+        "retirement",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-17T17:44:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=mpfa-20261217-mpf-fee-cut-six-moves",
+      "originalUrl": "https://www.stheadline.com/investment/3649127/%E7%A9%8D%E9%87%91%E5%B1%80%E6%8E%A8%E6%B8%9B%E8%B2%BB%E5%85%AD%E6%8B%9B-%E5%86%805%E5%B9%B4%E6%B8%9B%E5%B9%8544-%E5%BB%BA%E8%AD%B0%E8%A8%AD%E6%88%90%E5%93%A1%E6%9C%8D%E5%8B%99%E8%B2%BB%E4%B8%8A%E9%99%90"
+    },
+    {
+      "id": "nuanwa-20261217-hk-sea-health-protection-risk-observations",
+      "title": "暖哇科技：香港及东南亚健康保障险三大转变　放宽既往症投保＋网上核保＋跨境就医　主张做「端到端」风险管理",
+      "sourceTier": "pro",
+      "themes": [
+        "insurtech",
+        "health",
+        "underwriting",
+        "cross-border"
+      ],
+      "publishedAt": "2026-12-17T10:30:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=nuanwa-20261217-hk-sea-health-protection-risk-observations",
+      "originalUrl": "https://www.prnewswire.com/apac/zh/news-releases/-302970065.html"
+    },
+    {
+      "id": "cls-20261216-mainland-8-life-insurers-par-guarantee-rate-1-5",
+      "title": "内地 8 家头部寿险银保分红险保证利率 2027-03-01 起降至 1.5%　第 10 年 IRR 超 2.2% 产品 2027-01-07 前停售",
+      "sourceTier": "media",
+      "themes": [
+        "mainland",
+        "participating",
+        "interest-rate",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-16T18:20:00+08:00",
+      "score": 66,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cls-20261216-mainland-8-life-insurers-par-guarantee-rate-1-5",
+      "originalUrl": "https://www.cls.cn/detail/2563944"
+    },
     {
       "id": "sfc-20261215-circular-client-data-breach",
       "title": "证监会通函：持牌机构知悉客户资料外泄须立即上报　列明通知客户5项内容、API零信任与第三方管理要求",
