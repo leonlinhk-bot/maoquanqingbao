@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1943 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1943 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1944 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1944 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1943,
+    "totalItems": 1944,
     "sourceTiers": [
       {
         "tier": "official",
@@ -642,7 +642,7 @@
       },
       {
         "tier": "insurer",
-        "count": 205,
+        "count": 206,
         "label": "保司公告"
       },
       {
@@ -751,7 +751,7 @@
       },
       {
         "theme": "product",
-        "count": 126,
+        "count": 127,
         "label": "产品"
       },
       {
