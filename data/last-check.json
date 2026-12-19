@@ -1,180 +1,180 @@
 {
-  "lastCheck": "2026-12-17T21:12:10+08:00",
-  "sources": {
-    "ia_press": {
-      "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "health": "ok",
-      "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-      "note": "2026-12-17 21:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致，无新增；本轮搜索无 IA 新稿线索。属页内无法核实，非「零新增」。"
-    },
-    "ia_circular": {
-      "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-      "last": "2026-12-17T21:12:10+08:00",
-      "health": "ok",
-      "note": "2026-12-17 21:08 ia-doc-watch：通函 2026 年 17 条、2025 年 20 条、指引 37 条，共 74 条，与基线一致无新增。",
-      "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
-    },
-    "hkma_press": {
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 Open API：最新仍为 12/16 香港年金×乐善堂（已在库）；无 12/17 新增保险稿。"
-    },
-    "aia_news": {
-      "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
-    },
-    "manulife_news": {
-      "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（该页本机直连常被 Akamai 挡；feed 通道无新增）。"
-    },
-    "prudential_news": {
-      "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（页面 JS 渲染，feed 通道无新增）。"
-    },
-    "axa_news": {
-      "url": "https://www.axa.com.hk/zh/news-room/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
-    },
-    "sunlife_news": {
-      "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
-    },
-    "insurance_asia": {
-      "url": "https://insuranceasia.com/rss.xml",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 RSS：窗口内 0 条，最新仍 12/16 22:30 UTC（12/17 06:30 HKT）。"
-    },
-    "insurance_business": {
-      "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 列表页最新 12/16，无 12/17 香港保险新稿。"
-    },
-    "scmp_insurance": {
-      "url": "https://www.scmp.com/topics/insurance",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 topics/insurance 最新仍为 12/11 理大×GUM 团体医疗索赔；无新稿。"
-    },
-    "nfra": {
-      "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 无窗口内港险相关新稿。"
-    },
-    "family_office": {
-      "url": "https://www.fstb.gov.hk/en/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 无窗口内新增（云锋 YF Life Private 已在库）。"
-    },
-    "insurtech": {
-      "url": "https://www.ia.org.hk/en/aboutus/task_force/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 无窗口内新增（暖哇科技已在库）。"
-    },
-    "insuranceasianews": {
-      "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 WP-API 窗口内 2 条：韩国 Register×Hyundai Marine×Beazley 海运网络险 MOU、Takaful Malaysia 新 CEO —— 均非港；feed 判 0 新增。"
-    },
-    "artemis": {
-      "url": "https://www.artemis.bm/news/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 拉取失败 403（与前几轮一致）。"
-    },
-    "nfra_stats": {
-      "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 无 12 月新统计发布。"
-    },
-    "ia": {
-      "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-      "last": "2026-12-17T21:12:10+08:00",
-      "health": "ok",
-      "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-      "note": "2026-12-17 21:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致，无新增；本轮搜索无 IA 新稿线索。属页内无法核实，非「零新增」。"
-    },
-    "hkma": {
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 Open API：最新仍为 12/16 香港年金×乐善堂（已在库）；无 12/17 新增保险稿。"
-    },
-    "aia": {
-      "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
-    },
-    "manulife": {
-      "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-      "last": "2026-12-17T21:12:10+08:00",
-      "health": "warn",
-      "note": "2026-12-17 21:08 未复核（该页本机直连常被 Akamai 挡；feed 通道无新增）。"
-    },
-    "prudential": {
-      "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（页面 JS 渲染，feed 通道无新增）。"
-    },
-    "axa": {
-      "url": "https://www.axa.com.hk/zh/news-room/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
-    },
-    "sunlife": {
-      "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
-    },
-    "insuranceasia": {
-      "url": "https://insuranceasia.com/rss.xml",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 RSS：窗口内 0 条，最新仍 12/16 22:30 UTC（12/17 06:30 HKT）。"
-    },
-    "insurancebusinessmag": {
-      "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 列表页最新 12/16，无 12/17 香港保险新稿。"
-    },
-    "scmp": {
-      "url": "https://www.scmp.com/rss/92/feed",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 topics/insurance 最新仍为 12/11 理大×GUM 团体医疗索赔；无新稿。"
-    },
-    "fstb": {
-      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 无新增（12/15 月度扫描 5 条已在库）。"
-    },
-    "hkfi": {
-      "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
-      "last": "2026-12-17T21:12:10+08:00",
-      "health": "warn",
-      "note": "2026-12-17 21:08 未复核（/en/media-centre/press-release 仍 404）。"
-    },
-    "fsc": {
-      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（台湾金管会无窗口内新稿线索）。"
-    },
-    "govhk_press": {
-      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "last": "2026-12-17T21:12:10+08:00",
-      "health": "ok",
-      "note": "2026-12-17 21:08 公报 RSS 18:12–21:08 六条：发展局广州深圳访问、氢能源工作小组、观塘社区客厅、海关内河船走私、哈萨克斯坦免签修订、乐龄科技博览 —— 非保险，未录。"
-    },
-    "insuraim": {
-      "last": "2026-12-17T21:12:10+08:00",
-      "url": "https://insuraim.com/zh-HK/news",
-      "health": "ok",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口）。"
-    },
-    "hkcd": {
-      "url": "https://www.hkcd.com.hk/",
-      "last": "2026-12-17T21:12:10+08:00",
-      "note": "2026-12-17 21:08 未复核（3 小时短窗口）。"
-    }
+ "lastCheck": "2026-12-19T09:00:00+08:00",
+ "sources": {
+  "ia_press": {
+   "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "health": "ok",
+   "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
+   "note": "2026-12-17 21:08 新闻稿页仍被 Cloudflare 拦截（不重试）；ia-doc-watch 通函/指引 74 条与基线一致，无新增；本轮搜索无 IA 新稿线索。属页内无法核实，非「零新增」。"
+  },
+  "ia_circular": {
+   "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
+   "last": "2026-12-19T09:00:00+08:00",
+   "health": "ok",
+   "note": "2026-12-19 09:00 ia-doc-watch：新增 12/18 两条通函（网络安全测试与事故通报、GL32集团流动性）已入库；列表页 CF 403，改用 web_extract 取列表（拿到直链），正文与全部附件已抓取",
+   "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
+  },
+  "hkma_press": {
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 Open API：最新仍为 12/16 香港年金×乐善堂（已在库）；无 12/17 新增保险稿。"
+  },
+  "aia_news": {
+   "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
+  },
+  "manulife_news": {
+   "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（该页本机直连常被 Akamai 挡；feed 通道无新增）。"
+  },
+  "prudential_news": {
+   "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（页面 JS 渲染，feed 通道无新增）。"
+  },
+  "axa_news": {
+   "url": "https://www.axa.com.hk/zh/news-room/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
+  },
+  "sunlife_news": {
+   "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
+  },
+  "insurance_asia": {
+   "url": "https://insuranceasia.com/rss.xml",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 RSS：窗口内 0 条，最新仍 12/16 22:30 UTC（12/17 06:30 HKT）。"
+  },
+  "insurance_business": {
+   "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 列表页最新 12/16，无 12/17 香港保险新稿。"
+  },
+  "scmp_insurance": {
+   "url": "https://www.scmp.com/topics/insurance",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 topics/insurance 最新仍为 12/11 理大×GUM 团体医疗索赔；无新稿。"
+  },
+  "nfra": {
+   "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 无窗口内港险相关新稿。"
+  },
+  "family_office": {
+   "url": "https://www.fstb.gov.hk/en/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 无窗口内新增（云锋 YF Life Private 已在库）。"
+  },
+  "insurtech": {
+   "url": "https://www.ia.org.hk/en/aboutus/task_force/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 无窗口内新增（暖哇科技已在库）。"
+  },
+  "insuranceasianews": {
+   "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 WP-API 窗口内 2 条：韩国 Register×Hyundai Marine×Beazley 海运网络险 MOU、Takaful Malaysia 新 CEO —— 均非港；feed 判 0 新增。"
+  },
+  "artemis": {
+   "url": "https://www.artemis.bm/news/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 拉取失败 403（与前几轮一致）。"
+  },
+  "nfra_stats": {
+   "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 无 12 月新统计发布。"
+  },
+  "ia": {
+   "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
+   "last": "2026-12-19T09:00:00+08:00",
+   "health": "ok",
+   "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
+   "note": "2026-12-19 09:00 ia-doc-watch：新增 12/18 两条通函（网络安全测试与事故通报、GL32集团流动性）已入库；列表页 CF 403，改用 web_extract 取列表（拿到直链），正文与全部附件已抓取"
+  },
+  "hkma": {
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 Open API：最新仍为 12/16 香港年金×乐善堂（已在库）；无 12/17 新增保险稿。"
+  },
+  "aia": {
+   "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
+  },
+  "manulife": {
+   "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
+   "last": "2026-12-17T21:12:10+08:00",
+   "health": "warn",
+   "note": "2026-12-17 21:08 未复核（该页本机直连常被 Akamai 挡；feed 通道无新增）。"
+  },
+  "prudential": {
+   "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（页面 JS 渲染，feed 通道无新增）。"
+  },
+  "axa": {
+   "url": "https://www.axa.com.hk/zh/news-room/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
+  },
+  "sunlife": {
+   "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口；feed 通道无新增）。"
+  },
+  "insuranceasia": {
+   "url": "https://insuranceasia.com/rss.xml",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 RSS：窗口内 0 条，最新仍 12/16 22:30 UTC（12/17 06:30 HKT）。"
+  },
+  "insurancebusinessmag": {
+   "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 列表页最新 12/16，无 12/17 香港保险新稿。"
+  },
+  "scmp": {
+   "url": "https://www.scmp.com/rss/92/feed",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 topics/insurance 最新仍为 12/11 理大×GUM 团体医疗索赔；无新稿。"
+  },
+  "fstb": {
+   "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 无新增（12/15 月度扫描 5 条已在库）。"
+  },
+  "hkfi": {
+   "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
+   "last": "2026-12-17T21:12:10+08:00",
+   "health": "warn",
+   "note": "2026-12-17 21:08 未复核（/en/media-centre/press-release 仍 404）。"
+  },
+  "fsc": {
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（台湾金管会无窗口内新稿线索）。"
+  },
+  "govhk_press": {
+   "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+   "last": "2026-12-17T21:12:10+08:00",
+   "health": "ok",
+   "note": "2026-12-17 21:08 公报 RSS 18:12–21:08 六条：发展局广州深圳访问、氢能源工作小组、观塘社区客厅、海关内河船走私、哈萨克斯坦免签修订、乐龄科技博览 —— 非保险，未录。"
+  },
+  "insuraim": {
+   "last": "2026-12-17T21:12:10+08:00",
+   "url": "https://insuraim.com/zh-HK/news",
+   "health": "ok",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口）。"
+  },
+  "hkcd": {
+   "url": "https://www.hkcd.com.hk/",
+   "last": "2026-12-17T21:12:10+08:00",
+   "note": "2026-12-17 21:08 未复核（3 小时短窗口）。"
   }
+ }
 }

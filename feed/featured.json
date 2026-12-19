@@ -1,9 +1,76 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-17T13:12:14Z",
+  "generatedAt": "2026-12-19T01:08:26Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "ia-cyber-testing-incident-notification-20261218",
+      "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
+      "summary": "12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。",
+      "why": "这是11月20日《强化网络韧性》通函的下一步：上一份讲「对照GL20逐项自查」，这一份直接给出时限与频次——24小时通报、14天根因报告、高危险企每周扫描。对经纪的含义是保司的问询与安全评估会更快更硬，第三方接口与系统供应商的资料要求也会加码。",
+      "sourceLabel": "保监局规管通函 2026-12-18",
+      "sourceTier": "official",
+      "tags": [
+        "网络保安",
+        "渗透测试",
+        "事故通报",
+        "漏洞扫描",
+        "GL20",
+        "CRAF"
+      ],
+      "themes": [
+        "reg",
+        "cyber",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T09:00:00+08:00",
+      "effectiveAt": "",
+      "score": 92,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cyber-testing-incident-notification-20261218",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 3,
+        "lead": 3,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ia-group-liquidity-gl32-casi-20261218",
+      "title": "保监局发 GL32 集团流动性风险管理配套文件　更新 CASI 模板与压力情景，2027 年 7 月起适用",
+      "summary": "12月18日致指定保险控股公司（DIHC）行政总裁通函：随函发出《集团流动性风险管理良好做法》附件1（Base/Stressed LCR 计算、多时间跨度监测、自设风险情景与反向压力测试、应急资金计划CFP演练、第二道防线意见、内控测试）；更新流动性相关CASI模板（季报QR03a/b/c、年报AR05）及保监局指定压力情景（利率+130基点、股楼-20%、信用息差+90基点、15%保单即时退保、新单-30%）。新模板自2027年7月1日起适用：季报首个报告日2027-09-30（11-30截止）、年报2027-12-31（2028-03-31截止）；可自2026-12-31起提前采用；须于2027-04-30前提交FY2026流动性压力测试结果。",
+      "why": "对象是指定保险控股公司（DIHC），不是经纪，对前线无直接动作。但这是集团层面流动性监管口径的定型：Stressed LCR、CFP 与指定压力情景（含15%即时退保）会逐层传导到集团的资本、派息与分红策略，高客做集团财务规划时值得知道监管怎么对集团「上压力」。",
+      "sourceLabel": "保监局规管通函 2026-12-18（致DIHC）",
+      "sourceTier": "official",
+      "tags": [
+        "GL32",
+        "集团监管",
+        "流动性风险",
+        "CASI",
+        "压力测试"
+      ],
+      "themes": [
+        "reg",
+        "capital",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T09:00:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_18122026.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-group-liquidity-gl32-casi-20261218",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
     {
       "id": "hangseng-20261217-harvest-power-lifetime-monthly-income",
       "title": "恒生保险推「恒·赏息」终身入息计划　最快第 13 个月结日起派非保证每月入息、第 5 个保单周年日起派 10 次保证奖赏",
@@ -278,73 +345,6 @@
       }
     },
     {
-      "id": "insuranceasia-20261215-hk-insurance-salary-guide-2027",
-      "title": "Randstad 2027薪酬指南：香港保险首席精算师月薪最高38,300美元（HK$30万）　全行加薪仅2%–5%",
-      "summary": "Randstad《2027市场展望与薪酬指南》显示，香港保险业首席精算师基本月薪23,000至38,300美元（HK$18万至30万），为业内最高薪职位之一；首席核保HK$17万至25万、首席分销官HK$15万至26万、产品开发主管HK$18万至23万、银保主管HK$11.5万至18万。全港各行业2027年加薪普遍仅2%至5%，转投创收或专业技术岗位者可获20%至25%加幅。",
-      "why": "人才市场的价格信号：在「普调2%–5%」的大环境下，险企仍愿为精算、核保、分销与转型主管付高溢价，反映新资本制度、产品复杂度与跨境业务的稀缺性。招人与留才该按岗位稀缺度分层，而不是一刀切普调；前线主管薪酬区间也可作高端人才转介时的谈资。",
-      "sourceLabel": "Insurance Asia（引 Randstad《2027 market outlook & salary guide》）[EN原文]",
-      "sourceTier": "media",
-      "tags": [
-        "Randstad",
-        "薪酬指南",
-        "精算师",
-        "核保",
-        "人才市场",
-        "2027"
-      ],
-      "themes": [
-        "talent",
-        "market",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-15T05:00:00+08:00",
-      "effectiveAt": "",
-      "score": 64,
-      "originalUrl": "https://insuranceasia.com/insurance/in-focus/hong-kong-insurance-actuaries-could-earn-38300-monthly-randstad",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=insuranceasia-20261215-hk-insurance-salary-guide-2027",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "sfc-20261215-circular-client-data-breach",
-      "title": "证监会通函：持牌机构知悉客户资料外泄须立即上报　列明通知客户5项内容、API零信任与第三方管理要求",
-      "summary": "证监会12月15日向持牌法团、虚拟资产服务提供者及有联系实体发出通函（26EC86）：知悉客户资料实际或怀疑外泄须立即向证监会报告，并在切实可行范围内尽快通知受影响客户，初步通知须列明事发经过、被泄露资料种类、潜在风险后果、客户应采取的措施、联络渠道共5项。背景：私隐专员公署今年1月1日至11月29日接获339宗外泄通知（按年+51%），其中165宗涉黑客入侵（去年同期76宗）；证监会首11个月接获约10宗持牌机构外泄报告。通函另列出资料清单、加密、多因素认证、API零信任、审计日志、第三方供应商通报等实务要求。",
-      "why": "保险业10月中至12月初已至少7家保司资料外泄，监管回应先从证监会落地：这份通函等于是「外泄后怎么报、怎么通知客户」的现成模板。保监局尚未发同类通则，保险中介可先按此对标自查——尤其「通知客户的5项内容」和「第三方供应商须即时通报」两条，是日后被追问时最直接的依据。",
-      "sourceLabel": "证监会（通函 26EC86，2026-12-15）",
-      "sourceTier": "official",
-      "tags": [
-        "证监会",
-        "资料外泄",
-        "通函",
-        "持牌机构",
-        "第三方供应商",
-        "零信任"
-      ],
-      "themes": [
-        "cyber",
-        "compliance",
-        "regulation",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-15",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://apps.sfc.hk/edistributionWeb/gateway/TC/circular/intermediaries/supervision/doc?refNo=26EC86",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sfc-20261215-circular-client-data-breach",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 3,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
       "id": "ia-cir-20261211-gl36-revised",
       "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
       "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
@@ -504,6 +504,40 @@
       }
     },
     {
+      "id": "sfc-20261215-circular-client-data-breach",
+      "title": "证监会通函：持牌机构知悉客户资料外泄须立即上报　列明通知客户5项内容、API零信任与第三方管理要求",
+      "summary": "证监会12月15日向持牌法团、虚拟资产服务提供者及有联系实体发出通函（26EC86）：知悉客户资料实际或怀疑外泄须立即向证监会报告，并在切实可行范围内尽快通知受影响客户，初步通知须列明事发经过、被泄露资料种类、潜在风险后果、客户应采取的措施、联络渠道共5项。背景：私隐专员公署今年1月1日至11月29日接获339宗外泄通知（按年+51%），其中165宗涉黑客入侵（去年同期76宗）；证监会首11个月接获约10宗持牌机构外泄报告。通函另列出资料清单、加密、多因素认证、API零信任、审计日志、第三方供应商通报等实务要求。",
+      "why": "保险业10月中至12月初已至少7家保司资料外泄，监管回应先从证监会落地：这份通函等于是「外泄后怎么报、怎么通知客户」的现成模板。保监局尚未发同类通则，保险中介可先按此对标自查——尤其「通知客户的5项内容」和「第三方供应商须即时通报」两条，是日后被追问时最直接的依据。",
+      "sourceLabel": "证监会（通函 26EC86，2026-12-15）",
+      "sourceTier": "official",
+      "tags": [
+        "证监会",
+        "资料外泄",
+        "通函",
+        "持牌机构",
+        "第三方供应商",
+        "零信任"
+      ],
+      "themes": [
+        "cyber",
+        "compliance",
+        "regulation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-15",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://apps.sfc.hk/edistributionWeb/gateway/TC/circular/intermediaries/supervision/doc?refNo=26EC86",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sfc-20261215-circular-client-data-breach",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
       "id": "govhk-20261206-baptist-hospital-cyber-incident",
       "title": "衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取",
       "summary": "衞生署 12 月 6 日表示，12 月 4 日接獲香港浸信會醫院通報，指其網站部分個人資料於上月遭未授權存取，涉姓名、性別、出生日期、電話、通訊地址及電郵地址。署方已展開調查，要求院方四星期內提交詳細調查報告，並會審視其有否違反《私營醫療機構條例》或《實務守則》，按需要採取規管行動。",
@@ -627,38 +661,6 @@
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "fitch-20261208-hk-life-premium-financing-lapse-liquidity",
-      "title": "惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]",
-      "summary": "惠誉 12 月 8 日评论指，2026 上半年港寿险保费融资占新造保费回升至 36%（2024 年约 12%），支撑新业务，但会抬升退保与流动性风险。传统用户以高净值长期分红保单为主，抗息能力较强；现更多透过银行理财与家族传承包装卖给零售客，负担能力与保证金缓冲较弱。利率急升会压缩保单预期回报与借贷成本利差，促发提前退保或转单；境外低息货币（如瑞郎）融资更添汇兑与 LTV 触发风险。保监局与金管局已启动联合查察，并点名个别产品杠杆逾 9 倍、门槛下移吸中产。惠誉认为其评级险企流动性仍健康、暂不预期退保率显著超定价假设，但会按敞口规模与压力测试质素跟踪。",
-      "why": "这不是旧闻复读：评级机构把保监局已公布的 36% 占比，翻译成对寿险资产负债表的具体压力路径——零售化 → 集群退保 → 流动性。对 IFA 最有用的是「谁更危险」的分层：高净值 + 港币贷美元保单仍相对稳；零售 + 境外低息货币贷才是投诉与声誉风险的高发区。联合查察未出结果前，销售端已可主动收紧合适性话术。",
-      "sourceLabel": "Fitch Ratings 非评级行动评论（Hong Kong, 08 Dec 2026）[EN原文]",
-      "sourceTier": "pro",
-      "tags": [
-        "保费融资",
-        "惠誉",
-        "退保风险",
-        "流动性",
-        "联合查察"
-      ],
-      "themes": [
-        "premium-financing",
-        "lapse-risk",
-        "liquidity"
-      ],
-      "publishedAt": "2026-12-08T13:50:00+08:00",
-      "effectiveAt": "",
-      "score": 82,
-      "originalUrl": "https://www.fitchratings.com/research/banks/hong-kong-life-insurers-face-lapse-liquidity-risk-from-premium-financing-rebound-08-12-2026",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fitch-20261208-hk-life-premium-financing-lapse-liquidity",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
         "midback": 2,
         "lead": 2,
         "cross": 2

@@ -5,8 +5,22 @@
     <link>https://hkmaoquanqingbao.com</link>
     <description>香港保险监管与行业资讯聚合导读 · 每条可回追原文</description>
     <language>zh-Hant</language>
-    <lastBuildDate>2026-12-17T13:12:14Z</lastBuildDate>
+    <lastBuildDate>2026-12-19T01:08:26Z</lastBuildDate>
     <atom:link href="https://hkmaoquanqingbao.com/feed/featured.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报</title>
+      <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf</link>
+      <guid isPermaLink="false">ia-cyber-testing-incident-notification-20261218@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-18T09:00:00+08:00</pubDate>
+      <description><![CDATA[12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。<br/><br/><strong>为什么重要：</strong>这是11月20日《强化网络韧性》通函的下一步：上一份讲「对照GL20逐项自查」，这一份直接给出时限与频次——24小时通报、14天根因报告、高危险企每周扫描。对经纪的含义是保司的问询与安全评估会更快更硬，第三方接口与系统供应商的资料要求也会加码。]]></description>
+    </item>
+    <item>
+      <title>保监局发 GL32 集团流动性风险管理配套文件　更新 CASI 模板与压力情景，2027 年 7 月起适用</title>
+      <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_18122026.pdf</link>
+      <guid isPermaLink="false">ia-group-liquidity-gl32-casi-20261218@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-18T09:00:00+08:00</pubDate>
+      <description><![CDATA[12月18日致指定保险控股公司（DIHC）行政总裁通函：随函发出《集团流动性风险管理良好做法》附件1（Base/Stressed LCR 计算、多时间跨度监测、自设风险情景与反向压力测试、应急资金计划CFP演练、第二道防线意见、内控测试）；更新流动性相关CASI模板（季报QR03a/b/c、年报AR05）及保监局指定压力情景（利率+130基点、股楼-20%、信用息差+90基点、15%保单即时退保、新单-30%）。新模板自2027年7月1日起适用：季报首个报告日2027-09-30（11-30截止）、年报2027-12-31（2028-03-31截止）；可自2026-12-31起提前采用；须于2027-04-30前提交FY2026流动性压力测试结果。<br/><br/><strong>为什么重要：</strong>对象是指定保险控股公司（DIHC），不是经纪，对前线无直接动作。但这是集团层面流动性监管口径的定型：Stressed LCR、CFP 与指定压力情景（含15%即时退保）会逐层传导到集团的资本、派息与分红策略，高客做集团财务规划时值得知道监管怎么对集团「上压力」。]]></description>
+    </item>
     <item>
       <title>恒生保险推「恒·赏息」终身入息计划　最快第 13 个月结日起派非保证每月入息、第 5 个保单周年日起派 10 次保证奖赏</title>
       <link>https://www.hangseng.com/zh-hk/personal/insurance-mpf/retirement-wealth-education/harvest-power/</link>
@@ -64,20 +78,6 @@
       <description><![CDATA[蓝十字（亚太）保险首席执行官谢佩兰专访（12月16日）：上半年整体毛保费按年升10.1%，优于市场平均3.1%；非医疗保险、旅游保险、汽车保险毛保费分别升25.4%、17%及约90%；团体医疗综合方案保单数升34%；截至11月18至29岁投保人按年增15%。大湾区旅游保险毛保费升1.08倍、全年保障计划占62%，明年推升级版大湾区旅游保并提升自愿医保体验；公司已为友邦财务策划顾问提供AI助手查阅蓝十字资讯及报价。<br/><br/><strong>为什么重要：</strong>一般险的增长结构样本：增量来自汽车险、团体医疗与湾区旅游保，而非传统医疗险。三条线正好对应「年轻客、企业客、跨境客」，可作为团队做一般险陌生开发时的选题优先级参考；蓝十字属友邦旗下，AI助手给集团顾问查报价，也是集团内交叉销售数字化的现成例子。]]></description>
     </item>
     <item>
-      <title>Randstad 2027薪酬指南：香港保险首席精算师月薪最高38,300美元（HK$30万）　全行加薪仅2%–5%</title>
-      <link>https://insuranceasia.com/insurance/in-focus/hong-kong-insurance-actuaries-could-earn-38300-monthly-randstad</link>
-      <guid isPermaLink="false">insuranceasia-20261215-hk-insurance-salary-guide-2027@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-15T05:00:00+08:00</pubDate>
-      <description><![CDATA[Randstad《2027市场展望与薪酬指南》显示，香港保险业首席精算师基本月薪23,000至38,300美元（HK$18万至30万），为业内最高薪职位之一；首席核保HK$17万至25万、首席分销官HK$15万至26万、产品开发主管HK$18万至23万、银保主管HK$11.5万至18万。全港各行业2027年加薪普遍仅2%至5%，转投创收或专业技术岗位者可获20%至25%加幅。<br/><br/><strong>为什么重要：</strong>人才市场的价格信号：在「普调2%–5%」的大环境下，险企仍愿为精算、核保、分销与转型主管付高溢价，反映新资本制度、产品复杂度与跨境业务的稀缺性。招人与留才该按岗位稀缺度分层，而不是一刀切普调；前线主管薪酬区间也可作高端人才转介时的谈资。]]></description>
-    </item>
-    <item>
-      <title>证监会通函：持牌机构知悉客户资料外泄须立即上报　列明通知客户5项内容、API零信任与第三方管理要求</title>
-      <link>https://apps.sfc.hk/edistributionWeb/gateway/TC/circular/intermediaries/supervision/doc?refNo=26EC86</link>
-      <guid isPermaLink="false">sfc-20261215-circular-client-data-breach@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-15</pubDate>
-      <description><![CDATA[证监会12月15日向持牌法团、虚拟资产服务提供者及有联系实体发出通函（26EC86）：知悉客户资料实际或怀疑外泄须立即向证监会报告，并在切实可行范围内尽快通知受影响客户，初步通知须列明事发经过、被泄露资料种类、潜在风险后果、客户应采取的措施、联络渠道共5项。背景：私隐专员公署今年1月1日至11月29日接获339宗外泄通知（按年+51%），其中165宗涉黑客入侵（去年同期76宗）；证监会首11个月接获约10宗持牌机构外泄报告。通函另列出资料清单、加密、多因素认证、API零信任、审计日志、第三方供应商通报等实务要求。<br/><br/><strong>为什么重要：</strong>保险业10月中至12月初已至少7家保司资料外泄，监管回应先从证监会落地：这份通函等于是「外泄后怎么报、怎么通知客户」的现成模板。保监局尚未发同类通则，保险中介可先按此对标自查——尤其「通知客户的5项内容」和「第三方供应商须即时通报」两条，是日后被追问时最直接的依据。]]></description>
-    </item>
-    <item>
       <title>保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。</title>
       <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf</link>
       <guid isPermaLink="false">ia-cir-20261211-gl36-revised@hkmaoquanqingbao</guid>
@@ -113,6 +113,13 @@
       <description><![CDATA[金管局 12 月 10 日按预设公式把基本利率由 4.25% 上调 25 基点至 4.5%，跟随美联储 12 月 9 日（美国时间）上调联邦基金目标区间。按公式，基本利率取「联邦基金目标区间下限加 50 基点」（4.5%）与「隔夜及 1 个月 HIBOR 五日移动平均」（3.14%）两者较高者。即银行同业拆息与基准利率之间仍有约 136 基点差距，本地资金面尚未同步收紧。<br/><br/><strong>为什么重要：</strong>联系汇率下香港利率被动跟美，但 HIBOR 没同步，说明本地资金仍偏松。对 IFA 有三条直接传导：一是保费融资的浮动利率成本继续抬升，而上半年这类业务已占新单保费 36%，惠誉 12 月 8 日才警告零售化放大会放大退保与流动性风险；二是分红险非保证利益在利率上行期更难「演示即实现」，客户会追问实现率；三是资金转做定存与短债的诱因增加，储蓄险的对话要更早介入。]]></description>
     </item>
     <item>
+      <title>证监会通函：持牌机构知悉客户资料外泄须立即上报　列明通知客户5项内容、API零信任与第三方管理要求</title>
+      <link>https://apps.sfc.hk/edistributionWeb/gateway/TC/circular/intermediaries/supervision/doc?refNo=26EC86</link>
+      <guid isPermaLink="false">sfc-20261215-circular-client-data-breach@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-15</pubDate>
+      <description><![CDATA[证监会12月15日向持牌法团、虚拟资产服务提供者及有联系实体发出通函（26EC86）：知悉客户资料实际或怀疑外泄须立即向证监会报告，并在切实可行范围内尽快通知受影响客户，初步通知须列明事发经过、被泄露资料种类、潜在风险后果、客户应采取的措施、联络渠道共5项。背景：私隐专员公署今年1月1日至11月29日接获339宗外泄通知（按年+51%），其中165宗涉黑客入侵（去年同期76宗）；证监会首11个月接获约10宗持牌机构外泄报告。通函另列出资料清单、加密、多因素认证、API零信任、审计日志、第三方供应商通报等实务要求。<br/><br/><strong>为什么重要：</strong>保险业10月中至12月初已至少7家保司资料外泄，监管回应先从证监会落地：这份通函等于是「外泄后怎么报、怎么通知客户」的现成模板。保监局尚未发同类通则，保险中介可先按此对标自查——尤其「通知客户的5项内容」和「第三方供应商须即时通报」两条，是日后被追问时最直接的依据。]]></description>
+    </item>
+    <item>
       <title>衞生署跟進香港浸信會醫院網絡安全事件　部分病人個人資料遭未授權存取</title>
       <link>https://www.info.gov.hk/gia/general/202612/06/P2026120600622.htm</link>
       <guid isPermaLink="false">govhk-20261206-baptist-hospital-cyber-incident@hkmaoquanqingbao</guid>
@@ -139,13 +146,6 @@
       <guid isPermaLink="false">manulife-20261203-medical-app-breach-pcpd@hkmaoquanqingbao</guid>
       <pubDate>2026-12-06T01:59:00+08:00</pubDate>
       <description><![CDATA[宏利香港表示 12 月 3 日發現一個主要供醫生提交表格及醫療資料、非供客戶直接使用的應用程式遭未授權存取，事件不涉密碼資料；私隱專員公署 12 月 4 日接報，初步涉約 68,667 名客戶及 6,578 名經紀的個人資料。宏利已封鎖外部存取、停用該程式並向香港及澳門執法、私隱及監管機構通報，稱核心系統與服務未受影響；公署已展開循規審查。<br/><br/><strong>为什么重要：</strong>這是近期香港保司連環資料外洩事故中，首次明確波及代理人（6,578 名）的一宗——前線自己就是受影響者，比客戶更難置身事外。事故發生在「非客戶端、非核心」的醫療交表程式，正好說明風險不在核心系統而在邊緣應用與第三方接口；同類影子系統在港多數保司與中介都存在。]]></description>
-    </item>
-    <item>
-      <title>惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]</title>
-      <link>https://www.fitchratings.com/research/banks/hong-kong-life-insurers-face-lapse-liquidity-risk-from-premium-financing-rebound-08-12-2026</link>
-      <guid isPermaLink="false">fitch-20261208-hk-life-premium-financing-lapse-liquidity@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-08T13:50:00+08:00</pubDate>
-      <description><![CDATA[惠誉 12 月 8 日评论指，2026 上半年港寿险保费融资占新造保费回升至 36%（2024 年约 12%），支撑新业务，但会抬升退保与流动性风险。传统用户以高净值长期分红保单为主，抗息能力较强；现更多透过银行理财与家族传承包装卖给零售客，负担能力与保证金缓冲较弱。利率急升会压缩保单预期回报与借贷成本利差，促发提前退保或转单；境外低息货币（如瑞郎）融资更添汇兑与 LTV 触发风险。保监局与金管局已启动联合查察，并点名个别产品杠杆逾 9 倍、门槛下移吸中产。惠誉认为其评级险企流动性仍健康、暂不预期退保率显著超定价假设，但会按敞口规模与压力测试质素跟踪。<br/><br/><strong>为什么重要：</strong>这不是旧闻复读：评级机构把保监局已公布的 36% 占比，翻译成对寿险资产负债表的具体压力路径——零售化 → 集群退保 → 流动性。对 IFA 最有用的是「谁更危险」的分层：高净值 + 港币贷美元保单仍相对稳；零售 + 境外低息货币贷才是投诉与声誉风险的高发区。联合查察未出结果前，销售端已可主动收紧合适性话术。]]></description>
     </item>
   </channel>
 </rss>

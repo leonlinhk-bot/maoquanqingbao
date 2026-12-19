@@ -1,9 +1,39 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-17T13:12:14Z",
-  "itemCount": 1944,
+  "generatedAt": "2026-12-19T01:08:26Z",
+  "itemCount": 1946,
   "items": [
+    {
+      "id": "ia-cyber-testing-incident-notification-20261218",
+      "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "cyber",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T09:00:00+08:00",
+      "score": 92,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cyber-testing-incident-notification-20261218",
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf"
+    },
+    {
+      "id": "ia-group-liquidity-gl32-casi-20261218",
+      "title": "保监局发 GL32 集团流动性风险管理配套文件　更新 CASI 模板与压力情景，2027 年 7 月起适用",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "capital",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T09:00:00+08:00",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-group-liquidity-gl32-casi-20261218",
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_18122026.pdf"
+    },
     {
       "id": "hangseng-20261217-harvest-power-lifetime-monthly-income",
       "title": "恒生保险推「恒·赏息」终身入息计划　最快第 13 个月结日起派非保证每月入息、第 5 个保单周年日起派 10 次保证奖赏",
