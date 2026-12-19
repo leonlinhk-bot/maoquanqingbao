@@ -1,9 +1,51 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-19T10:40:33Z",
-  "itemCount": 1949,
+  "generatedAt": "2026-12-19T11:03:22Z",
+  "itemCount": 1952,
   "items": [
+    {
+      "id": "bayunion-cpic-elite-partner-20261218",
+      "title": "新湾国际获国寿海外 2026 年度 Elite Partner Award；同日保司发布三大旗舰新品",
+      "sourceTier": "broker",
+      "themes": [
+        "benchmark",
+        "channel",
+        "partnership"
+      ],
+      "publishedAt": "2026-12-18",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=bayunion-cpic-elite-partner-20261218",
+      "originalUrl": "https://www.bay-union.com.hk/news/40000035365"
+    },
+    {
+      "id": "ziyu-aia-ppp-20261120",
+      "title": "资遇保险经纪三度蝉联友邦香港「卓越伙伴会」PPP 顶级认证",
+      "sourceTier": "broker",
+      "themes": [
+        "benchmark",
+        "brand",
+        "channel"
+      ],
+      "publishedAt": "2026-11-20T10:00:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ziyu-aia-ppp-20261120",
+      "originalUrl": "https://www.instagram.com/p/Df9S4CuE0j2"
+    },
+    {
+      "id": "ziyu-hni-summit-20261202",
+      "title": "资遇办 11 月「远见者峰会」：赛马会包厢 + 家族治理议题圈层化高净值客户",
+      "sourceTier": "broker",
+      "themes": [
+        "conference",
+        "high-net-worth",
+        "channel"
+      ],
+      "publishedAt": "2026-12-02T10:00:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ziyu-hni-summit-20261202",
+      "originalUrl": "https://www.instagram.com/p/DgcNbjAk6h0/"
+    },
     {
       "id": "aia-alta-family-longevity-office-opens-20261218",
       "title": "友邦峻宇家族健康管理办公室开幕　伙新加坡 Chi Longevity 香港独家合作　高净值「极臻长寿指数」认知74分、准备度仅54分",
