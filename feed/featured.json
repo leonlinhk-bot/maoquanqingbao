@@ -1,9 +1,77 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-19T01:08:26Z",
+  "generatedAt": "2026-12-19T10:40:33Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "aia-alta-family-longevity-office-opens-20261218",
+      "title": "友邦峻宇家族健康管理办公室开幕　伙新加坡 Chi Longevity 香港独家合作　高净值「极臻长寿指数」认知74分、准备度仅54分",
+      "summary": "友邦香港及澳门旗下高净值客户品牌「友邦峻宇」（AIA Alta）12月18日宣布，友邦峻宇家族健康管理办公室（AIA Alta Family Longevity Office）正式开幕，设于中环友邦金融中心11楼，自称市场首创、以实证为本的健康长寿统筹平台。设两个专属空间：Longevity Laborium（精准诊断、身体及认知评估、关键生物年龄指标与特定生物标记）与 Longevity Explorium（体能及认知训练、体验与工作坊）；透过与新加坡 Chi Longevity（Andrea B. Maier 教授共同创立）在香港的独家合作，配专属健康教练，按「评估、解读、个人化、追踪及优化」四步走。同日引用「友邦峻宇高净值极臻长寿指数」（香港及内地328名受访者，其中201名可投资资产100万美元以上）：认知度74分、准备度54分。友邦网页显示服务自2027年1月4日起提供。",
+      "why": "高净值客户的议题正从「买什么产品」扩到「长寿＋健康＋财富」打包服务；保司把服务做成实体中心（生物年龄评估、专属健康教练），是家办／高客经营概念的一次升级，也与10月8日宣布合作是同一条线的落地。谈传承与长期照护时可作开场，但服务属健康管理、非保险给付，不要说成理赔或收益承诺。",
+      "sourceLabel": "友邦新闻稿（Media OutReach 转发）2026-12-18；友邦香港官网 AIA Alta 专页",
+      "sourceTier": "insurer",
+      "tags": [
+        "友邦峻宇",
+        "AIA Alta",
+        "健康长寿",
+        "Chi Longevity",
+        "高净值",
+        "家族办公室"
+      ],
+      "themes": [
+        "hnw",
+        "firm",
+        "product",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T23:58:00+08:00",
+      "effectiveAt": "",
+      "score": 80,
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/18/2020191/%E5%8F%8B%E9%82%A6%E5%B3%BB%E5%AE%87%E5%AE%B6%E6%97%8F%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%AD%A3%E5%BC%8F%E9%96%8B%E5%B9%95-%E5%8A%A9%E9%AB%98%E6%B7%A8%E5%80%BC%E5%AE%B6/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-alta-family-longevity-office-opens-20261218",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "stheadline-20261218-bluecross-cyberattack-digital-platforms-suspended",
+      "title": "蓝十字保险遭网络攻击　所有电子平台及应用程序暂停　未交代是否已通报监管　方保侨促保监局公布全行排查结果",
+      "summary": "蓝十字（亚太）保险（友邦旗下）12月17日晚公告：12月16日发现电脑系统遭受网络攻击，已即时启动应变措施；为进一步加强网络安全防护，旗下所有电子平台及「Blue Cross HK」应用程式暂停服务，恢复时间待公布。受影响功能包括网上投保、电子索偿、查阅及管理保单、更新资料、续保、电子医疗卡。公司强调目前未发现客户资料遭未经授权存取，但公告未交代攻击形式、受影响系统范围，以及是否已向警方、保监局或私隐专员公署通报。保监局行政总监张云正本月初指，自11月中起至少7家保险公司涉个人资料外泄，部分涉第三方服务供应商系统接口。香港资讯科技商会荣誉会长方保侨指保险业是今波攻击重灾区，促保监局公布全行业排查结果，订明第三方接口保安标准与事故通报时限。",
+      "why": "客户看到新闻的第一反应是「我的保单、索偿、医疗卡怎么办」。前线的价值是不夸大、可执行：只讲官方公告已说的（服务暂停、未发现资料外泄），不替公司保证「没外泄」；同时提醒客户只用官方渠道核实、不要点来历不明的「恢复服务」链接——这正是监管多次警告的「精准诈骗」套路。",
+      "sourceLabel": "星岛头条 2026-12-18（综合 RTHK／文汇报／东方日报同日报道）",
+      "sourceTier": "media",
+      "tags": [
+        "蓝十字",
+        "网络攻击",
+        "电子平台暂停",
+        "客户服务中断",
+        "第三方供应商",
+        "精准诈骗"
+      ],
+      "themes": [
+        "cyber",
+        "firm",
+        "tech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T10:15:00+08:00",
+      "effectiveAt": "",
+      "score": 78,
+      "originalUrl": "https://www.stheadline.com/zh-hans/society/3649218/%E8%93%9D%E5%8D%81%E5%AD%97%E4%BF%9D%E9%99%A9%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E6%89%80%E6%9C%89%E7%94%B5%E5%AD%90%E5%B9%B3%E5%8F%B0%E5%8F%8A%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BC%8F%E6%9A%82%E5%81%9C%E6%9C%8D%E5%8A%A1-%E6%96%B9%E4%BF%9D%E4%BE%A8%E4%BF%9D%E7%9B%91%E5%B1%80%E5%BA%94%E5%85%AC%E5%B8%83%E5%85%A8%E8%A1%8C%E4%B8%9A%E6%8E%92%E6%9F%A5%E7%BB%93%E6%9E%9C",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261218-bluecross-cyberattack-digital-platforms-suspended",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
     {
       "id": "ia-cyber-testing-incident-notification-20261218",
       "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
@@ -243,105 +311,37 @@
       }
     },
     {
-      "id": "govhk-20261216-hkmca-lok-sin-tong-retirement-education",
-      "title": "香港年金公司×乐善堂合办公众教育：逾千人参与、设「湾区安老院舍参观日」　推大湾区跨境养老与退休理财资讯",
-      "summary": "香港按揭证券公司全资拥有的香港年金公司与九龙乐善堂自2026年初起合办公众教育及外展活动，累计参与逾1,000人次：年金公司持牌年金顾问在乐善堂长者邻舍中心两场讲座拆解「香港年金计划」迷思，乐善堂分享两间广州安老院舍及大湾区医疗配套，并介绍社会福利署「广东院舍照顾服务计划」；另为年金客户安排「湾区安老院舍参观日」实地参观广州院舍。行政总裁梁灵智称要传递终身年金及长寿风险管理的重要性，双方将继续探索合作。",
-      "why": "公营年金在做「跨境养老」的渠道教育：不是卖产品，而是把院舍、医疗配套、社署资助计划一起讲。对前线最有用的是「广东院舍照顾服务计划」这条官方路径——客户问「退休后住内地靠什么」，现在有一个可核实的制度答案，而不只是保险产品。",
-      "sourceLabel": "香港政府新闻公报（代香港金融管理局发出），2026-12-16 12:15",
+      "id": "govhk-privacy-bill-48h-breach-notification-20261216",
+      "title": "政府拟修《私隐条例》：个人资料外泄须48小时内通报　违反强制通报最高罚800万元或本地营业额10%　12月21日政制事务委员会讨论",
+      "summary": "政制及内地事务局与个人资料私隐专员公署12月16日向立法会政制事务委员会提交文件（CB(2)1837/2026(01)，12月21日会议讨论），建议《私隐条例》六个修订方向：①设强制个人资料外泄通报，资料使用者须在察觉后48小时内通报私隐专员并通知受影响当事人（低于欧盟72小时；门槛参照加拿大「重大损害的实际风险」，涉大量当事人、金融或健康等敏感资料、起因未明且外泄持续者须通报），资料处理者（外判供应商）亦须纳入；②订个人资料保留时限政策；③直接规管资料处理者；④引入行政罚款：违反强制通报或保障资料原则最高罚800万港元，本地年营业额逾8,000万者最高罚营业额10%，并检讨刑事罚则；⑤规管自动化决策（含AI，须事前告知并做私隐影响评估）；⑥釐清「个人资料」定义涵盖可识别身份资料。文件指2026年至11月底公署接获345宗外泄通报（按年+53%），10至11月128宗占37%，涉航空、保险、零售、医疗等行业；政府11月30日公布18项强化网安措施，私隐专员公署2027年第一季发布《实务指引》。",
+      "why": "由「自愿通报」转「强制＋罚款」，并且明文直接规管第三方资料处理者——经纪、保司的外判 IT、云端、客服系统全在射程内。48小时对前线最直接：公司一旦出事，客户会问「有没有报」，口径须统一；对自家运营来说，是要提前算清一年 4,300+ 宗通报背后的合规成本。仍是建议方向，须经立法会讨论与草拟，生效时间未定。",
+      "sourceLabel": "立法会政制事务委员会文件 CB(2)1837/2026(01)（政制及内地事务局／私隐专员公署，2026年12月）",
       "sourceTier": "official",
       "tags": [
-        "香港年金公司",
-        "乐善堂",
-        "退休规划",
-        "跨境养老",
-        "广东院舍照顾服务计划",
-        "终身年金"
+        "私隐条例",
+        "48小时通报",
+        "行政罚款",
+        "第三方处理者",
+        "自动化决策",
+        "个人资料外泄"
       ],
       "themes": [
-        "annuity",
-        "retirement",
-        "cross-border",
-        "gba"
+        "reg",
+        "compliance",
+        "cyber",
+        "hong-kong"
       ],
-      "publishedAt": "2026-12-16T12:15:00+08:00",
+      "publishedAt": "2026-12-16T14:28:00+08:00",
       "effectiveAt": "",
       "score": 86,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/16/P2026121600246.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261216-hkmca-lok-sin-tong-retirement-education",
+      "originalUrl": "https://www.legco.gov.hk/yr2026/chinese/panels/ca/papers/ca20261221cb2-1837-1-c.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-privacy-bill-48h-breach-notification-20261216",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "stheadline-20261216-boc-life-gilbert-lee-ceo",
-      "title": "据报李文龙过档中银人寿任执行总裁　接替明年退休的邓子平　恒生确认12月16日起离任",
-      "summary": "本地传媒引述消息：恒生银行行政总裁办公室主任、恒生（中国）副董事长李文龙（Gilbert Lee，49岁）将转投中银香港旗下中银人寿任执行总裁，接替「登六」及明年起退休的邓子平；他昨为恒生最后工作日、最快16日到任，职级等同总经理，向中银副总裁陈文汇报。恒生发言人确认李文龙16日起离任、寻求外部发展机遇，恒生指数公司执行董事长由石元良接任；中银人寿回应称设有完善管理机制及继任计划。",
-      "why": "中银人寿换帅，新任来自银行体系而非保险，且正值人民币业务与湾区布局推进期。行方伙伴的执行层变动，通常会传导到产品与渠道政策——值得在下一轮合作沟通里确认节奏有没有变。",
-      "sourceLabel": "星岛日报（2026-12-16 11:13，引述本地传媒消息）",
-      "sourceTier": "media",
-      "tags": [
-        "中银人寿",
-        "李文龙",
-        "邓子平",
-        "恒生银行",
-        "人事变动",
-        "银行保险"
-      ],
-      "themes": [
-        "people",
-        "leadership",
-        "bancassurance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-16T11:13:00+08:00",
-      "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://www.stheadline.com/realtime-finance/3648549/%E6%9D%8E%E5%AE%B6%E8%B6%85%E9%95%B7%E5%AD%90%E6%9D%8E%E6%96%87%E9%BE%8D%E6%93%9A%E5%A0%B1%E9%81%8E%E6%AA%94%E4%B8%AD%E9%8A%80%E4%BA%BA%E5%A3%BD%E4%BB%BB%E5%9F%B7%E8%A1%8C%E7%B8%BD%E8%A3%81-%E6%81%92%E7%94%9F%E9%9B%A2%E4%BB%BB%E5%B0%8B%E6%B1%82%E7%99%BC%E5%B1%95%E6%A9%9F%E9%81%87",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261216-boc-life-gilbert-lee-ceo",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "stheadline-20261216-blue-cross-ceo-interview-gba-travel",
-      "title": "蓝十字上半年毛保费+10.1%胜市场（+3.1%）　大湾区旅游保毛保费增1.08倍、明年推升级版；18–29岁投保人+15%",
-      "summary": "蓝十字（亚太）保险首席执行官谢佩兰专访（12月16日）：上半年整体毛保费按年升10.1%，优于市场平均3.1%；非医疗保险、旅游保险、汽车保险毛保费分别升25.4%、17%及约90%；团体医疗综合方案保单数升34%；截至11月18至29岁投保人按年增15%。大湾区旅游保险毛保费升1.08倍、全年保障计划占62%，明年推升级版大湾区旅游保并提升自愿医保体验；公司已为友邦财务策划顾问提供AI助手查阅蓝十字资讯及报价。",
-      "why": "一般险的增长结构样本：增量来自汽车险、团体医疗与湾区旅游保，而非传统医疗险。三条线正好对应「年轻客、企业客、跨境客」，可作为团队做一般险陌生开发时的选题优先级参考；蓝十字属友邦旗下，AI助手给集团顾问查报价，也是集团内交叉销售数字化的现成例子。",
-      "sourceLabel": "星岛日报（专访，2026-12-16 06:00）",
-      "sourceTier": "media",
-      "tags": [
-        "蓝十字",
-        "谢佩兰",
-        "大湾区旅游保",
-        "汽车保险",
-        "团体医疗",
-        "一般保险"
-      ],
-      "themes": [
-        "general-insurance",
-        "gba",
-        "growth",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-16T06:00:00+08:00",
-      "effectiveAt": "",
-      "score": 64,
-      "originalUrl": "https://www.stheadline.com/realtime-finance/3648504/%E8%97%8D%E5%8D%81%E5%AD%97%E5%81%9A%E5%A5%BD%E9%96%8B%E9%96%80%E5%9B%9B%E4%BF%9D%E5%90%B8%E5%B9%B4%E8%BC%95%E5%AE%A2-%E4%BF%9D%E8%B2%BB%E5%A2%9E%E9%95%B7%E9%81%A0%E5%8B%9D%E5%B8%82%E5%A0%B4-CEO%E7%A8%B1%E4%BB%A5%E5%AE%A2%E7%82%BA%E5%85%88%E7%94%9F%E6%84%8F%E5%94%94%E4%BD%BF%E8%BF%BD",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261216-blue-cross-ceo-interview-gba-travel",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 1
+        "midback": 3,
+        "lead": 3,
+        "cross": 2
       }
     },
     {
@@ -602,6 +602,40 @@
       }
     },
     {
+      "id": "govhk-20261216-hkmca-lok-sin-tong-retirement-education",
+      "title": "香港年金公司×乐善堂合办公众教育：逾千人参与、设「湾区安老院舍参观日」　推大湾区跨境养老与退休理财资讯",
+      "summary": "香港按揭证券公司全资拥有的香港年金公司与九龙乐善堂自2026年初起合办公众教育及外展活动，累计参与逾1,000人次：年金公司持牌年金顾问在乐善堂长者邻舍中心两场讲座拆解「香港年金计划」迷思，乐善堂分享两间广州安老院舍及大湾区医疗配套，并介绍社会福利署「广东院舍照顾服务计划」；另为年金客户安排「湾区安老院舍参观日」实地参观广州院舍。行政总裁梁灵智称要传递终身年金及长寿风险管理的重要性，双方将继续探索合作。",
+      "why": "公营年金在做「跨境养老」的渠道教育：不是卖产品，而是把院舍、医疗配套、社署资助计划一起讲。对前线最有用的是「广东院舍照顾服务计划」这条官方路径——客户问「退休后住内地靠什么」，现在有一个可核实的制度答案，而不只是保险产品。",
+      "sourceLabel": "香港政府新闻公报（代香港金融管理局发出），2026-12-16 12:15",
+      "sourceTier": "official",
+      "tags": [
+        "香港年金公司",
+        "乐善堂",
+        "退休规划",
+        "跨境养老",
+        "广东院舍照顾服务计划",
+        "终身年金"
+      ],
+      "themes": [
+        "annuity",
+        "retirement",
+        "cross-border",
+        "gba"
+      ],
+      "publishedAt": "2026-12-16T12:15:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/16/P2026121600246.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261216-hkmca-lok-sin-tong-retirement-education",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
       "id": "govhk-20261213-budget-2027-28-consultation",
       "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
       "summary": "财政司司长陈茂波 12 月 13 日宣布就 2027/28 年度《财政预算案》展开公众咨询：香港今年首三季按年增长 5.1%，出口强劲，全年增长有望为五年最快，但各行业增长不均，AI 高速迭代带来机遇与就业、数据及网络安全风险。他表示会确保《香港第一个五年规划》和《施政报告》的政策措施获得相应财政资源，同时审慎理财、务实取舍，保留实力应对外围风险。市民可经 budget.gov.hk、电邮 budget@fstb.gov.hk、电话 2810 3768 等渠道提交意见。",
@@ -632,38 +666,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "manulife-20261203-medical-app-breach-pcpd",
-      "title": "宏利香港醫生交表應用程式遭未授權存取　私隱公署循規審查　涉 6.86 萬客戶及 6,578 名經紀",
-      "summary": "宏利香港表示 12 月 3 日發現一個主要供醫生提交表格及醫療資料、非供客戶直接使用的應用程式遭未授權存取，事件不涉密碼資料；私隱專員公署 12 月 4 日接報，初步涉約 68,667 名客戶及 6,578 名經紀的個人資料。宏利已封鎖外部存取、停用該程式並向香港及澳門執法、私隱及監管機構通報，稱核心系統與服務未受影響；公署已展開循規審查。",
-      "why": "這是近期香港保司連環資料外洩事故中，首次明確波及代理人（6,578 名）的一宗——前線自己就是受影響者，比客戶更難置身事外。事故發生在「非客戶端、非核心」的醫療交表程式，正好說明風險不在核心系統而在邊緣應用與第三方接口；同類影子系統在港多數保司與中介都存在。",
-      "sourceLabel": "香港電台（引宏利香港、私隱專員公署；另見文匯報、經濟日報同日報道）",
-      "sourceTier": "media",
-      "tags": [
-        "宏利香港",
-        "資料外洩",
-        "私隱專員公署",
-        "醫療交表程式",
-        "代理人資料"
-      ],
-      "themes": [
-        "cyber",
-        "compliance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-06T01:59:00+08:00",
-      "effectiveAt": "",
-      "score": 84,
-      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1880487-20261206.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=manulife-20261203-medical-app-breach-pcpd",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 3,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
       }
     }
   ]

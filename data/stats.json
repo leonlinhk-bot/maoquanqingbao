@@ -630,19 +630,19 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1946 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1946 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1949 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1949 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1946,
+    "totalItems": 1949,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 399,
+        "count": 400,
         "label": "监管一手"
       },
       {
         "tier": "insurer",
-        "count": 206,
+        "count": 207,
         "label": "保司公告"
       },
       {
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 748,
+        "count": 749,
         "label": "媒体报道"
       },
       {
@@ -736,7 +736,7 @@
       },
       {
         "theme": "reg",
-        "count": 187,
+        "count": 188,
         "label": "监管"
       },
       {
@@ -746,18 +746,23 @@
       },
       {
         "theme": "compliance",
-        "count": 132,
+        "count": 133,
         "label": "合规"
       },
       {
         "theme": "product",
-        "count": 127,
+        "count": 128,
         "label": "产品"
       },
       {
         "theme": "cross-border",
         "count": 121,
         "label": "跨境"
+      },
+      {
+        "theme": "firm",
+        "count": 114,
+        "label": "保司"
       },
       {
         "theme": "ai",
@@ -768,11 +773,6 @@
         "theme": "ils",
         "count": 112,
         "label": "保险相连证券"
-      },
-      {
-        "theme": "firm",
-        "count": 112,
-        "label": "保司"
       },
       {
         "theme": "capital",

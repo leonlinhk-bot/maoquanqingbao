@@ -1,9 +1,54 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-19T01:08:26Z",
-  "itemCount": 1946,
+  "generatedAt": "2026-12-19T10:40:33Z",
+  "itemCount": 1949,
   "items": [
+    {
+      "id": "aia-alta-family-longevity-office-opens-20261218",
+      "title": "友邦峻宇家族健康管理办公室开幕　伙新加坡 Chi Longevity 香港独家合作　高净值「极臻长寿指数」认知74分、准备度仅54分",
+      "sourceTier": "insurer",
+      "themes": [
+        "hnw",
+        "firm",
+        "product",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T23:58:00+08:00",
+      "score": 80,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-alta-family-longevity-office-opens-20261218",
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/18/2020191/%E5%8F%8B%E9%82%A6%E5%B3%BB%E5%AE%87%E5%AE%B6%E6%97%8F%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%AD%A3%E5%BC%8F%E9%96%8B%E5%B9%95-%E5%8A%A9%E9%AB%98%E6%B7%A8%E5%80%BC%E5%AE%B6/"
+    },
+    {
+      "id": "stheadline-20261218-bluecross-cyberattack-digital-platforms-suspended",
+      "title": "蓝十字保险遭网络攻击　所有电子平台及应用程序暂停　未交代是否已通报监管　方保侨促保监局公布全行排查结果",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "firm",
+        "tech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T10:15:00+08:00",
+      "score": 78,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261218-bluecross-cyberattack-digital-platforms-suspended",
+      "originalUrl": "https://www.stheadline.com/zh-hans/society/3649218/%E8%93%9D%E5%8D%81%E5%AD%97%E4%BF%9D%E9%99%A9%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E6%89%80%E6%9C%89%E7%94%B5%E5%AD%90%E5%B9%B3%E5%8F%B0%E5%8F%8A%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BC%8F%E6%9A%82%E5%81%9C%E6%9C%8D%E5%8A%A1-%E6%96%B9%E4%BF%9D%E4%BE%A8%E4%BF%9D%E7%9B%91%E5%B1%80%E5%BA%94%E5%85%AC%E5%B8%83%E5%85%A8%E8%A1%8C%E4%B8%9A%E6%8E%92%E6%9F%A5%E7%BB%93%E6%9E%9C"
+    },
+    {
+      "id": "govhk-privacy-bill-48h-breach-notification-20261216",
+      "title": "政府拟修《私隐条例》：个人资料外泄须48小时内通报　违反强制通报最高罚800万元或本地营业额10%　12月21日政制事务委员会讨论",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "compliance",
+        "cyber",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-16T14:28:00+08:00",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-privacy-bill-48h-breach-notification-20261216",
+      "originalUrl": "https://www.legco.gov.hk/yr2026/chinese/panels/ca/papers/ca20261221cb2-1837-1-c.pdf"
+    },
     {
       "id": "ia-cyber-testing-incident-notification-20261218",
       "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
