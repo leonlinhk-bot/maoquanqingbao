@@ -25,7 +25,7 @@ config.json schema:
 import os, json, argparse, re as _re
 from PIL import Image, ImageDraw, ImageFont
 
-W, H = 1080, 1350
+W, H = 1350, 1080
 S = 2
 CANVAS = (W * S, H * S)
 
@@ -77,7 +77,7 @@ THEMES = {
     'node': (34,211,238,95), 'nodecore': (34,211,238,190),
   },
   'light': {
-    'bg': [(245,249,254), (232,240,250), (245,249,254)],
+    'bg': [(250,247,240), (244,239,227), (239,232,216)],
     'accent': (8,145,178), 'accent2': (13,148,136), 'gold': (176,146,86),
     'ink': (11,43,87), 'ink_dim': (74,101,136), 'ink_faint': (124,144,170),
     'grid': (14,116,144,20), 'frame': (14,116,144,52),
@@ -227,49 +227,69 @@ def build(cfg, theme_name, out_path):
     d.rectangle([P(26), P(26), CANVAS[0] - P(26), CANVAS[1] - P(26)], outline=C['frame'], width=P(2))
     corner_marks(d, C)
 
-    MX = P(88)
-    RIGHT = CANVAS[0] - P(88)
-    y = P(74)
+    MX = P(70)
+    COL = P(470)                       # 左栏 / 右栏分界
+    y = P(68)
 
     # 品牌行（logo 保持金色圈：母刊锚点）
     logo = cfg.get('logo')
     if logo and os.path.exists(logo):
         try:
-            lg = circular_logo(logo, P(52))
+            lg = circular_logo(logo, P(56))
             img.paste(lg, (MX, y), lg)
-            d.ellipse([MX - P(1), y - P(1), MX + P(53), y + P(53)], outline=C['gold'], width=P(2))
+            d.ellipse([MX - P(1), y - P(1), MX + P(57), y + P(57)], outline=C['gold'], width=P(2))
         except Exception as e:
             print('logo fail:', e)
-    d.text((MX + P(70), y + P(4)), cfg.get('brand', ''), font=F('sans', 26, True), fill=C['ink'])
-    d.text((MX + P(70), y + P(42)), cfg.get('brand_sub', ''), font=F('sans', 14, False), fill=C['ink_faint'])
-    draw_nodes(img, RIGHT - P(78), y + P(26), C, scale=S * 0.40)
-    y += P(96)
+    d.text((MX + P(74), y + P(4)), cfg.get('brand', ''), font=F('sans', 24, True), fill=C['ink'])
+    d.text((MX + P(74), y + P(42)), cfg.get('brand_sub', ''), font=F('sans', 13, False), fill=C['ink_faint'])
+    draw_nodes(img, COL - P(78), y + P(28), C, scale=S * 0.34)
 
-    # 标题区
-    d.text((MX, y), cfg.get('kicker', ''), font=F('mono', 14, True), fill=C['accent'])
-    y += P(36)
-    f_title = F('serif', 63, True)
-    t1, t2, t3 = cfg.get('title_pre', ''), cfg.get('title_hl', ''), cfg.get('title_post', '')
-    d.text((MX, y), t1, font=f_title, fill=C['ink'])
-    w1 = d.textlength(t1, font=f_title)
-    d.text((MX + w1, y), t2, font=f_title, fill=C['accent'])
-    w2 = d.textlength(t2, font=f_title)
-    d.text((MX + w1 + w2, y), t3, font=f_title, fill=C['ink'])
-    d.rectangle([MX, y + P(78), MX + P(120), y + P(82)], fill=C['accent'])
-    y += P(92)
+    # 标题区（左栏，分行）
+    ty = P(170)
+    d.text((MX, ty), cfg.get('kicker', ''), font=F('mono', 13, True), fill=C['accent'])
+    ty += P(32)
+    f_title = F('serif', 42, True)
+    d.text((MX, ty), (cfg.get('title_pre', '') + cfg.get('title_hl', '')).strip(), font=f_title, fill=C['ink'])
+    ty += P(56)
+    d.text((MX, ty), cfg.get('title_post', '').strip(), font=f_title, fill=C['ink'])
+    ty += P(56)
+    d.text((MX, ty), cfg.get('tag', ''), font=F('serif', 40, True), fill=C['accent'])
+    ty += P(62)
+    d.text((MX, ty), cfg.get('date_range', ''), font=F('sans', 19, False), fill=C['ink_dim'])
+    ty += P(34)
+    d.text((MX, ty), cfg.get('badge', ''), font=F('sans', 14, False), fill=C['accent'])
 
-    f_range, f_cnt = F('sans', 21, False), F('sans', 15, False)
-    dr = cfg.get('date_range', '')
-    d.text((MX, y), dr, font=f_range, fill=C['ink_dim'])
-    wr = d.textlength(dr, font=f_range) + P(18)
-    d.text((MX + wr, y + P(6)), cfg.get('badge', ''), font=f_cnt, fill=C['accent'])
-    y += P(54)
-    d.line([MX, y, RIGHT, y], fill=C['line'], width=P(1))
-    y += P(40)
+    # 一句话导读（可选）
+    lede = cfg.get('lede', '')
+    if lede:
+        ly = ty + P(66)
+        d.line([MX, ly - P(20), MX + P(52), ly - P(20)], fill=C['accent'], width=P(2))
+        f_lede = F('serif', 24, True)
+        for ln in wrap(d, lede, f_lede, COL - MX - P(40))[:4]:
+            d.text((MX, ly), ln, font=f_lede, fill=C['ink'])
+            ly += P(37)
 
-    # 条目（动态均分间距）
-    f_num, f_it, f_id = F('mono', 30, True), F('sans', 29, True), F('sans', 20, False)
-    TXT_X = MX + P(112)
+    # 左栏底部
+    fy = P(H) - P(56)
+    d.line([MX, fy - P(160), COL - P(30), fy - P(160)], fill=C['line'], width=P(1))
+    d.text((MX, fy - P(136)), cfg.get('domain', ''), font=F('sans', 23, True), fill=C['gold'])
+    d.text((MX, fy - P(94)), cfg.get('wx', ''), font=F('sans', 13, False), fill=C['ink_faint'])
+    s1, s2, s3 = cfg.get('footer_prefix', ''), cfg.get('footer_num', ''), cfg.get('footer_suffix', '')
+    f_dig, f_num2 = F('sans', 16, False), F('mono', 19, True)
+    dx = MX
+    d.text((dx, fy - P(70)), s1, font=f_dig, fill=C['ink_dim']); dx += d.textlength(s1, font=f_dig)
+    d.text((dx, fy - P(76)), s2, font=f_num2, fill=C['accent']); dx += d.textlength(s2, font=f_num2)
+    d.text((dx, fy - P(70)), s3, font=f_dig, fill=C['ink_dim'])
+    d.text((MX, fy - P(34)), cfg.get('note', ''), font=F('sans', 12, False), fill=C['ink_faint'])
+
+    # 竖分割线（虚线感：青色短段 + 细线）
+    d.line([COL, P(60), COL, CANVAS[1] - P(60)], fill=C['line'], width=P(1))
+
+    # 右栏：条目
+    RX = COL + P(36)
+    RIGHT = CANVAS[0] - P(70)
+    f_num, f_it, f_id = F('mono', 28, True), F('sans', 26, True), F('sans', 19, False)
+    TXT_X = RX + P(70)
     TXT_W = RIGHT - TXT_X
     items = cfg.get('items', [])
 
@@ -277,53 +297,31 @@ def build(cfg, theme_name, out_path):
     for title, desc in items:
         tl = wrap(d, title, f_it, TXT_W)[:2]
         dl = wrap(d, desc, f_id, TXT_W)
-        measured.append((tl, dl, len(tl) * P(40) + P(8) + len(dl) * P(33)))
+        measured.append((tl, dl, len(tl) * P(36) + P(6) + len(dl) * P(29)))
 
-    foot_line_y = P(H) - P(60) - P(96)
-    avail = foot_line_y - y - P(24)
+    top = P(68)
+    bot = CANVAS[1] - P(68)
+    avail = bot - top
     total_h = sum(h for _, _, h in measured)
-    gap = max(P(18), int((avail - total_h) / max(1, len(measured) - 0.35)))
+    gap = max(P(14), int((avail - total_h) / max(1, len(measured) - 0.35)))
 
+    y = top
     for idx, (tl, dl, h) in enumerate(measured, 1):
-        # 序号：等宽数字 + 左侧青色竖条
-        d.rectangle([MX, y + P(4), MX + P(5), y + P(38)], fill=C['accent'])
-        d.text((MX + P(16), y), f"{idx:02d}", font=f_num, fill=C['accent'])
+        d.text((RX, y - P(2)), f"{idx:02d}", font=f_num, fill=C['accent'])
         yy = y
         for ln in tl:
-            d.text((TXT_X, yy), ln, font=f_it, fill=C['ink']); yy += P(40)
-        yy += P(8)
+            d.text((TXT_X, yy), ln, font=f_it, fill=C['ink']); yy += P(36)
+        yy += P(6)
         for ln in dl:
-            d.text((TXT_X, yy), ln, font=f_id, fill=C['ink_dim']); yy += P(33)
+            d.text((TXT_X, yy), ln, font=f_id, fill=C['ink_dim']); yy += P(29)
         y = yy + gap
         if idx < len(measured):
-            ly = y - gap // 2
-            d.line([MX, ly, MX + P(150), ly], fill=C['accent2'], width=P(2))
-            xh = MX + P(162)
+            ly2 = y - gap // 2
+            d.line([RX, ly2, RX + P(64), ly2], fill=C['accent2'], width=P(2))
+            xh = RX + P(74)
             while xh < RIGHT:
-                d.line([xh, ly, xh + P(6), ly], fill=C['itemline'], width=P(1))
+                d.line([xh, ly2, xh + P(6), ly2], fill=C['itemline'], width=P(1))
                 xh += P(14)
-
-    # 页脚
-    fy = P(H) - P(60)
-    d.line([MX, fy - P(96), RIGHT, fy - P(96)], fill=C['line'], width=P(1))
-    d.text((MX, fy - P(74)), cfg.get('domain', ''), font=F('sans', 27, True), fill=C['gold'])
-    d.text((MX, fy - P(30)), cfg.get('note', ''), font=F('sans', 14, False), fill=C['ink_faint'])
-
-    s1, s2, s3 = cfg.get('footer_prefix', ''), cfg.get('footer_num', ''), cfg.get('footer_suffix', '')
-    f_dig, f_num2 = F('sans', 16, False), F('mono', 20, True)
-    dx = RIGHT - (d.textlength(s1, font=f_dig) + d.textlength(s2, font=f_num2) + d.textlength(s3, font=f_dig))
-    d.text((dx, fy - P(72)), s1, font=f_dig, fill=C['ink_dim']); dx += d.textlength(s1, font=f_dig)
-    d.text((dx, fy - P(76)), s2, font=f_num2, fill=C['accent']); dx += d.textlength(s2, font=f_num2)
-    d.text((dx, fy - P(72)), s3, font=f_dig, fill=C['ink_dim'])
-    f_wx = F('sans', 14, False)
-    wx_t = cfg.get('wx', '')
-    d.text((RIGHT - d.textlength(wx_t, font=f_wx), fy - P(30)), wx_t, font=f_wx, fill=C['ink_faint'])
-
-    # 左下渐隐方块数据条
-    for i in range(8):
-        alpha = max(25, 210 - i * 26)
-        d.rectangle([MX + i * P(12), fy - P(4), MX + i * P(12) + P(7), fy + P(3)],
-                    fill=C['accent'][:3] + (alpha,))
 
     out = img.convert('RGB').resize((W, H), Image.LANCZOS)
     out.save(out_path, 'PNG', optimize=True)
