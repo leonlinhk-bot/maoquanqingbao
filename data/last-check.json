@@ -1,181 +1,181 @@
 {
- "lastCheck": "2026-12-19T18:36:00+08:00",
+ "lastCheck": "2026-12-21T18:08:00+08:00",
  "sources": {
   "ia_press": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-19 18:36 web_extract 取新闻稿列表：最新仍为 20/11/2026（年度统计），窗口内无新稿；ia-doc-watch 通函 19+20 条、指引 37 条共 76 条与基线一致（无新增）"
+   "note": "2026-12-21 18:08 ia-doc-watch 今早 09:01 跑过快照：通函+指引 76 条与基线一致，最新通函仍为 18/12（INS/TEC/10/48 与 GL32 配套，已在库）；窗口内无新稿。IA 新闻稿页 HTML 仍被 Cloudflare 拦"
   },
   "ia_circular": {
    "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "health": "ok",
-   "note": "2026-12-19 18:36 ia-doc-watch 三源（2026/2025 通函 + 指引）共 76 条，无新增；本轮未重抓正文",
+   "note": "2026-12-21 18:08 ia-doc-watch 快照：2026 年通函最新 18 December（两份已在库），无新增；未重抓正文",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
   },
   "hkma_press": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 Open API：最新 12/18（支付卡/SVF/HKICL 网站/附带权益税务 4 条）均非保险；12/16 年金×乐善堂已在库"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 官网列表：12/21 两条（量子金融专家小组 → 已入库；人行在港发央票 → 非保险）、12/18 四条（支付卡/SVF/HKICL/附带权益税务）均非保险"
   },
   "aia_news": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 官网新闻稿页：最新仍 21/11/2026；12/18 峻宇家族健康管理办公室开幕走 Media OutReach 发布，已按 aia 入库"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 官网新闻稿页最新仍 21/11/2026；12/21 am730 重报 12/18 峻宇家族健康管理办公室开幕（已在库，不重复）；12/21 Seasons of Love 品牌广告非情报"
   },
   "manulife_news": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核（直连常被挡）；新闻中心页最新可见 11/16 后偿债券，无 12/18–19 新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 新闻中心最新仍 11/16 后偿债券；12/21 东方日报报宏利 MPF 数码化优惠（已并入 oncc 条目）"
   },
   "prudential_news": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核（页面 JS 渲染）；搜索无窗口内新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 官网新闻中心最新 16/12（圣诞活动）；搜索无窗口内新稿"
   },
   "axa_news": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核；搜索无窗口内新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 安盛 17:20 发稿：与平安健康险、壹账通签跨境就医直付 MOU → 已入库"
   },
   "sunlife_news": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核；Q4 优惠页无更新，搜索无窗口内新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 官网无窗口内新稿；Q4 优惠页仍至 12/31"
   },
   "insurance_asia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 RSS 404（URL 变更）；改抓 insuranceasia.com/insurance 列表页：最新为 YF Life 高净值品牌（12/16 已在库）及新加坡/内地/越南条目，无窗口内香港新稿",
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 直抓列表页：最新 Sompo Singapore／YF Life（12/16 已在库）／CTF 海南（12/14 已在库），其余为内地/新加坡/越南/澳洲条目，无窗口内香港新稿",
    "health": "warn"
   },
   "insurance_business": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 列表页 403（与近几轮一致），未复核"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 列表页 403（与近几轮一致），未复核"
   },
   "scmp_insurance": {
    "url": "https://www.scmp.com/topics/insurance",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 直连失败（本机代理未起，SCMP 需代理）；搜索见 SCMP 12/18 蓝十字网攻报道（article/3378539），已并入 stheadline 条目"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 直连失败（需代理）；搜索无窗口内新稿"
   },
   "nfra": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 无窗口内港险相关新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 无窗口内港险相关新稿"
   },
   "family_office": {
    "url": "https://www.fstb.gov.hk/en/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 无窗口内新增；12/18 友邦峻宇家族健康管理办公室开幕已入 family 板"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 立法会《专题快讯》税制（基金/家控工具/附带权益、五大产业优惠包、财资中心两级制）已入 family 板"
   },
   "insurtech": {
    "url": "https://www.ia.org.hk/en/aboutus/task_force/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 无窗口内新增"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 金管局量子金融专家小组 + PQC 工具包开放授权（保险/经纪可用）已入 tech 板"
   },
   "insuranceasianews": {
    "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 WP-API 新增 2 条（日本 7.2 级地震「megaquake」提示、No rest for reinsurance），均非港非港险，未录"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 WP-API 12/19–21 六条（日本地震 megaquake、Scor×日本邮政 188 亿美元长寿再保、Steadfast 停牌、新加坡 digital trading 等）均非港非港险，未录"
   },
   "artemis": {
    "url": "https://www.artemis.bm/news/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 403（与前几轮一致）"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 403（与前几轮一致）"
   },
   "nfra_stats": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 无 12 月新统计发布"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 无 12 月新统计发布"
   },
   "ia": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-19 18:36 同 ia_press / ia_circular：新闻稿最新 20/11，通函指引 76 条无新增"
+   "note": "2026-12-21 18:08 同 ia_press / ia_circular：通函指引 76 条无新增，新闻稿页 403（Cloudflare）"
   },
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 Open API：最新 12/18 4 条非保险；无窗口内保险稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 12/21 量子金融专家小组（PQC 工具包开放给保险/经纪）已入库；其余非保险"
   },
   "aia": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 官网新闻稿页最新 21/11；峻宇办公室开幕（12/18, Media OutReach）已入库"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 官网最新 21/11；窗口内无新稿（峻宇办公室 12/18 已在库）"
   },
   "manulife": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "health": "warn",
-   "note": "2026-12-19 18:36 未复核；newsroom 最新仍为 11 月条目"
+   "note": "2026-12-21 18:08 newsroom 最新仍 11 月条目；窗口内无新稿"
   },
   "prudential": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 页面 JS 渲染，未复核；搜索未见窗口内新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 页面 JS 渲染未复核；搜索无窗口内新稿"
   },
   "axa": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核；搜索无窗口内新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 AXA×PAHI×OneConnect 跨境就医直付 MOU（17:20）已入库"
   },
   "sunlife": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核；搜索无窗口内新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 无窗口内新稿"
   },
   "insuranceasia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 列表页最新为 YF Life（已在库）；无窗口内香港新稿"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 列表页无窗口内香港新稿"
   },
   "insurancebusinessmag": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 403，未复核"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 403，未复核"
   },
   "scmp": {
    "url": "https://www.scmp.com/rss/92/feed",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 直连 000（需代理）；仅经搜索确认 12/18 蓝十字报道"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 直连 000（需代理）；搜索无窗口内新稿"
   },
   "fstb": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 info.gov.hk 公报 RSS 18 条窗口内均非保险（避寒中心、海关缉毒、司长致辞等）"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 公报 RSS 100 条：12/19–21 无保险专稿；已收 12/21 政制事务委员会私隐修例发言 + 12/21 立法会税制专题快讯 + 12/21 金管局量子小组"
   },
   "hkfi": {
    "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "health": "warn",
-   "note": "2026-12-19 18:36 未复核（press-release 页 404 持续）"
+   "note": "2026-12-21 18:08 未复核（press-release 页 404 持续）"
   },
   "fsc": {
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核（台湾金管会无窗口内港险相关线索）"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 未复核（台湾金管会无窗口内港险相关线索）"
   },
   "govhk_press": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "health": "ok",
-   "note": "2026-12-19 18:36 公报 RSS 窗口内 18 条无保险；另收 12/16 政府修《私隐条例》48小时通报建议（legco 文件 CB(2)1837/2026(01)）入库"
+   "note": "2026-12-21 18:08 公报 RSS：12/21《私隐条例》修例开场发言（六项修订、345 宗通报）已入库；12/21 立法会税制专题快讯已入库；12/21 金管局量子专家小组已入库；其余为避寒中心、海关等非保险"
   },
   "insuraim": {
-   "last": "2026-12-19T18:36:00+08:00",
+   "last": "2026-12-21T18:08:00+08:00",
    "url": "https://insuraim.com/zh-HK/news",
    "health": "ok",
-   "note": "2026-12-19 18:36 未复核（短窗口）"
+   "note": "2026-12-21 18:08 未复核（短窗口）"
   },
   "hkcd": {
    "url": "https://www.hkcd.com.hk/",
-   "last": "2026-12-19T18:36:00+08:00",
-   "note": "2026-12-19 18:36 未复核（短窗口）"
+   "last": "2026-12-21T18:08:00+08:00",
+   "note": "2026-12-21 18:08 未复核（短窗口）"
   }
  }
 }
