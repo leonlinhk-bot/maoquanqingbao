@@ -292,7 +292,7 @@ def main():
     cfg = json.load(open(a.config, encoding='utf-8'))
     os.makedirs(a.out_dir, exist_ok=True)
     tag = cfg.get('title_hl', 'weekly')
-    for theme, label in (('dark', '深色'), ('light', '浅色')):
+    for theme, label in (('light', '浅色'),):    # 猫圈周报固定浅色
         build(cfg, theme, os.path.join(a.out_dir, f"猫圈儿周报-{tag}-{label}.png"))
 
 if __name__ == '__main__':
