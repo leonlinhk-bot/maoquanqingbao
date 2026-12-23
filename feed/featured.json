@@ -1,9 +1,254 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-21T13:10:52Z",
+  "generatedAt": "2026-12-23T10:15:11Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "stheadline-20261223-generali-hk-bravo-unauthorized-access",
+      "title": "香港忠意保险网上平台遭未经授权存取　BRAVO 及 GenBRAVO 暂停　已通报监管并报警　未交代受影响人数与资料类别",
+      "summary": "香港忠意保险（Generali Hong Kong）12 月 23 日公布，近日发现一宗涉及网上平台的资讯安全事件，部分人士的客户资料曾被未经授权存取。公司称已立即采取措施控制事件、阻止进一步存取并加强受影响系统保安；为审慎起见，部分平台（包括 BRAVO 及 GenBRAVO）已暂时停用。公司已按相关规定通报监管机构，并向香港警务处报案，正联络受影响人士告知情况及可采取的预防措施。公司强调业务及保单服务运作如常、现有保单权益及保障不受影响，且不会透过电话、短讯或电邮要求客户提供密码或一次性密码。香港资讯科技商会荣誉会长方保侨认为停用平台有助控制风险，但通告未交代受影响人数及资料类别，建议调查有进展后尽快补充并逐一通知客户。",
+      "why": "本周第三家披露同类事件（另见保联培训平台、美亚保险）。对前线最实用的三句官方口径：已通报监管与警方、公司不会索要密码或 OTP、保单权益与服务不受影响。同时要提醒客户：圣诞假期正是「假冒保险公司」诈骗高峰，凡要求点链接、补证件、付款的一律走官方热线核实。",
+      "sourceLabel": "星岛头条（2026-12-23 16:58）〈香港忠意保险遭未经授权存取 部分平台暂时停用〉；引香港忠意保险通告",
+      "sourceTier": "media",
+      "tags": [
+        "忠意保险",
+        "Generali",
+        "资料外泄",
+        "BRAVO",
+        "GenBRAVO",
+        "网络安全事件",
+        "平台停用"
+      ],
+      "themes": [
+        "cyber",
+        "firm",
+        "data",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-23T16:58:00+08:00",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://www.stheadline.com/society/3651200/%E9%A6%99%E6%B8%AF%E5%BF%A0%E6%84%8F%E4%BF%9D%E9%9A%AA%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E9%83%A8%E5%88%86%E5%B9%B3%E5%8F%B0%E6%9A%AB%E6%99%82%E5%81%9C%E7%94%A8",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261223-generali-hk-bravo-unauthorized-access",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ia-20261223-vigilance-cybersecurity-stakeholders",
+      "title": "保监局发稿敦促业界「保持高度警觉」　张云正：AI 驱动网络攻击愈趋频繁　点名 GL20 与 11/20、12/18 两份通函",
+      "summary": "保险业监管局 12 月 23 日发表新闻稿，敦促所有获授权保险公司、持牌保险经纪公司及持牌保险代理机构，对日益加剧的网络安全威胁保持高度警觉。行政总监张云正表示，尽管业界已迅速应对以减轻影响，但由人工智能驱动的网络攻击正愈趋频繁和激烈；获授权保险公司及持牌保险中介人必须严格遵守指引及通函中有关内部管控、监控与测试、补救计划、事故管理和适时通报的规定。新闻稿备注明确点名三份文件：《网络安全指引》（GL20）、2026 年 11 月 20 日「加强网络韧性」通函，以及 2026 年 12 月 18 日「网络安全测试与事故通报的期望」通函（本站均已收录）。保监局称会与持份者紧密合作，并在必要时采取迅速和果断的行动，确保业界遵从监管要求。",
+      "why": "本月第三次点名，但性质不同：前两次是通函（写明具体期望），这次是监管机构对全行的公开表态，并预告「必要时迅速和果断的行动」——含义是检查与执法会跟上。中介要当自己的事办，不是只有 IT 部门要动。客户若问「为何保险公司最近都在要求改密码、装验证器」，这条就是官方答案。",
+      "sourceLabel": "保险业监管局新闻稿〈保险业监管局敦促业界持份者保持高度警觉〉（2026-12-23，中英文版）",
+      "sourceTier": "official",
+      "tags": [
+        "保监局",
+        "网络安全",
+        "张云正",
+        "GL20",
+        "网络韧性",
+        "事故通报",
+        "漏洞扫描"
+      ],
+      "themes": [
+        "cyber",
+        "reg",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-23T15:24:00+08:00",
+      "effectiveAt": "",
+      "score": 90,
+      "originalUrl": "https://www.ia.org.hk/sc/infocenter/press_releases/20261223.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261223-vigilance-cybersecurity-stakeholders",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 3,
+        "lead": 3,
+        "cross": 2
+      }
+    },
+    {
+      "id": "881903-20261223-hkfi-training-platform-breach",
+      "title": "保险业联会网上培训登记平台遭未经授权存取　涉参加者姓名、电邮、职衔　或含少量身份证纪录　已停服并通报三线",
+      "summary": "保险业联会（保联）12 月 23 日表示，本月月中旬侦测到有人未经授权存取保联的网上培训登记平台；调查显示培训参加者的纪录曾被未经授权存取，可能包括姓名、电邮地址、职衔及公司名称，亦可能涉及小量载有香港身份证资料的纪录。联会已暂时停止平台服务，并委聘网络安全专家作全面调查及加强防护；目前未发现任何证据显示相关个人资料遭滥用。联会将通知所有培训参加者，并已就事故向保险业监管局、个人资料私隐专员公署及警方通报。",
+      "why": "这条对中介特别贴身——涉事的是「培训登记平台」，也就是大家报 CPD 时留下的资料（姓名、电邮、职衔、公司，甚至少量身份证号）。别当成别人的新闻：若近日收到声称来自保联或培训机构的「补交资料」电邮，先经官方渠道核对。它也印证监管口中的「第三方服务提供者」风险，会落在行业协会自己身上。",
+      "sourceLabel": "商业电台 881903（2026-12-23 15:17）〈保联网上培训登记平台泄参加者资料 已暂停服务及加强防护〉；引保险业联会通告",
+      "sourceTier": "media",
+      "tags": [
+        "保险业联会",
+        "保联",
+        "资料外泄",
+        "培训平台",
+        "CPD",
+        "网络安全",
+        "身份证"
+      ],
+      "themes": [
+        "cyber",
+        "data",
+        "regulation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-23T15:17:00+08:00",
+      "effectiveAt": "",
+      "score": 68,
+      "originalUrl": "https://www.881903.com/news/finance/2665729",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=881903-20261223-hkfi-training-platform-breach",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 1,
+        "cross": 0
+      }
+    },
+    {
+      "id": "hkma-20261223-dvp-sz-hk-gd-mo-linkage",
+      "title": "金管局欢迎深港与粤澳跨境数据验证平台正式接通　覆盖大湾区「9+2」全部城市　深港平台累计使用逾 6 万次、促成 26 亿港元贷款",
+      "summary": "广东省、深圳市、香港及澳门四地 12 月 23 日共同宣布，深港跨境数据验证平台（深港平台）与粤澳跨境数据验证平台（粤澳平台）正式接通，服务全面覆盖粤港澳大湾区「9+2」所有城市。深港平台投入运作至今使用次数超过 60,000 次，获银行积极应用，协助企业与个人完成开户、汇款及贷款等验证场景，并支援「跨境征信互通」下的信贷纪录验证，累计促成 26 亿港元个人及企业贷款。两平台均采用开放式设计、可服务跨行业多元化用例；对接后，大湾区银行可通过现有通道「一点接入」任一平台，验证区内 11 个城市的个人和企业数据。预计首批跨平台应用场景（包括办理信用卡、申请贷款）将陆续上线。金管局总裁余伟文称这是大湾区金融互联互通的又一里程碑。",
+      "why": "「客户自主携带、可用不可见」的数据验证，目前是跨境资料流动最合规的一条路。要留意口径：官方讲的是银行——保险与经纪并未纳入平台使用者，别对客户说「保险公司可以用这平台」。但大湾区 11 城客户的身份与财务资料核验迟早要走上这套基建；先搞清机制，谈「为什么还要跑内地开证明」时才有据可答。与 10 月渝港平台、12 月私隐条例修例（直接规管资料处理者）连起来看：跨境资料这条线一边收紧、一边打通。",
+      "sourceLabel": "香港金融管理局新闻稿（2026-12-23；政府新闻公报 15:00 同步发出）",
+      "sourceTier": "official",
+      "tags": [
+        "金管局",
+        "跨境数据验证平台",
+        "深港平台",
+        "粤澳平台",
+        "大湾区",
+        "余伟文",
+        "数据跨境"
+      ],
+      "themes": [
+        "cross-border",
+        "tech",
+        "data",
+        "gba"
+      ],
+      "publishedAt": "2026-12-23T15:00:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261223-4/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261223-dvp-sz-hk-gd-mo-linkage",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "am730-20261223-aig-hk-data-breach-platform-restored",
+      "title": "美亚保险香港资料外泄　11 月 30 日发现未经授权存取保单资料　私隐公署 12 月 4 日接通报并展开循规审查　平台已恢复",
+      "summary": "美亚保险香港（AIG Hong Kong）12 月下旬公布，11 月 30 日发现有未经授权第三方透过公司一个网上保险平台存取部分客户资料，已即时控制事件并通报监管机构，并作预防措施暂停受影响平台；事件现已受控并完成修复，保单购买及网上服务平台恢复运作，公司正通知受影响客户。据 AAStocks 报道，私隐专员公署回覆传媒称 12 月 4 日接获该公司通报，外泄资料或包括客户姓名、身份证号码、护照号码、出生日期、地址、保单号码及保险证书号码，受影响人数仍在确认，公署已展开循规审查；报道并指受影响资料与保单有关，但不涉及财务资料。公司提醒客户留意可能用于网络钓鱼的异常通讯。",
+      "why": "同类事件第四宗，但这条时间线值得记住：11/30 发现、12/4 通报私隐公署、12 月下旬才对外公布——外泄内容含身份证、护照与保单号，正是「精准诈骗」最需要的组合。前线可照官方说的三句：事件已受控、平台已恢复、资料与保单有关但不涉财务资料；并提醒客户提防以「保单核对」为名的钓鱼。私隐公署循规审查的结果，会是同类案件的参照。",
+      "sourceLabel": "am730（2026-12-23 11:00）〈美亚保险香港资料外泄正通知受影响客户 网上平台已恢复运作〉；另见 AAStocks 12-22 20:54 报道引私隐专员公署",
+      "sourceTier": "media",
+      "tags": [
+        "美亚保险",
+        "AIG 香港",
+        "资料外泄",
+        "私隐专员公署",
+        "循规审查",
+        "保单资料",
+        "网络钓鱼"
+      ],
+      "themes": [
+        "cyber",
+        "firm",
+        "data",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-22T20:54:00+08:00",
+      "effectiveAt": "",
+      "score": 68,
+      "originalUrl": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1070673/%E7%BE%8E%E4%BA%9E%E4%BF%9D%E9%9A%AA%E9%A6%99%E6%B8%AF%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%AD%A3%E9%80%9A%E7%9F%A5%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%AE%A2%E6%88%B6-%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%B7%B2%E6%81%A2%E5%BE%A9%E9%81%8B%E4%BD%9C",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=am730-20261223-aig-hk-data-breach-platform-restored",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "rthk-20261222-gold-specie-coinsurance-pool",
+      "title": "中银集团保险牵头成立「香港黄金及贵重物品共保池」　七家险企签框架协议　2027 年 1 月 1 日运作、单一风险地址承保上限 10 亿美元",
+      "summary": "由中银集团保险牵头发起的「香港黄金及贵重物品共保池」12 月 22 日举行框架协议签约仪式，2027 年 1 月 1 日正式运作。中银集团保险与特殊风险承保机构安盛信利（AXA XL）担任联席首席承保人，联同中国太平洋保险（香港）、招商永隆保险、亚洲保险、中国太平保险（香港）及中国人民保险（香港），共七家保险机构签署框架协议。共保池单一风险地址总承保限额达 10 亿美元（约 78 亿港元），覆盖香港黄金及贵金属仓储、现金及贵重物品押运、大型珠宝制造批发等核心领域。中银集团保险称，以「本地承保能力＋国际技术标准」构建市场化共保机制，填补区域超大额黄金承保能力空白；背景是政府推进国际黄金交易中心建设、香港黄金中央清算及结算系统今年 7 月启动试运营。",
+      "why": "不是零售产品，而是香港金融基建的一块承保能力：黄金仓储、押运、珠宝批发这些「超大额、专门化」风险，以往要向国际市场找承保；现在本地有共保池。对经纪的实际意义是——2027 年起，贵金属仓储、押运、珠宝批发相关商业险询价多一条本地出路。谈的时候别说成个人可买的保险，也别把 10 亿美元讲成单个客户保额。",
+      "sourceLabel": "香港电台 RTHK（2026-12-22 16:32）；另见香港文汇报 12-23、The Standard 12-22 报道",
+      "sourceTier": "media",
+      "tags": [
+        "中银集团保险",
+        "黄金共保池",
+        "安盛信利",
+        "AXA XL",
+        "贵重物品",
+        "珠宝",
+        "承保能力"
+      ],
+      "themes": [
+        "specialty",
+        "commercial",
+        "market",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-22T16:32:00+08:00",
+      "effectiveAt": "",
+      "score": 74,
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882466-20261222.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261222-gold-specie-coinsurance-pool",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "aia-20261222-ant-health-ai-health-concierge",
+      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
+      "summary": "友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。",
+      "why": "本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。",
+      "sourceLabel": "友邦香港新闻稿（Media OutReach 转发，2026-12-22 14:25）；另见星岛头条、The Standard 同日报道",
+      "sourceTier": "insurer",
+      "tags": [
+        "友邦香港",
+        "蚂蚁健康",
+        "AI 健康管家",
+        "团体保险",
+        "AIA+",
+        "跨境医疗",
+        "增值服务"
+      ],
+      "themes": [
+        "ai",
+        "health",
+        "digital",
+        "gba"
+      ],
+      "publishedAt": "2026-12-22T14:25:00+08:00",
+      "effectiveAt": "",
+      "score": 82,
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
     {
       "id": "legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
       "title": "立法会《专题快讯》：三套资产管理优惠税制已修例通过　五大产业 5%／半税优惠包已提交　企业财资中心拟明年上半年引入两级制",
@@ -110,140 +355,33 @@
       }
     },
     {
-      "id": "hkma-20261221-quantum-finance-expert-group-pqc-open-licence",
-      "title": "金管局成立量子金融专家小组　后量子密码工具包开放授权　保险公司、经纪行及服务供应商可免费取用",
-      "summary": "金管局 12 月 21 日宣布成立「量子金融专家小组」，提升香港金融业量子准备度。成员来自金融机构及学术、科技和公营界别，包括证监会、保监局、会计及财务汇报局、三间发钞行、数字政策办公室，以及科大、城大、理大教授与科技企业代表。初期工作三项：一、后量子密码学（PQC）——制订并试行过渡方案，提升系统密码敏捷性；二、量子密钥分发（QKD）——以先导计划评估能否加强金融通讯保安；三、量子运算——就风险建模、投资组合优化等业务场景开发及测试方案。金管局同时为与科大共同开发的 PQC 工具包引入开放授权，保险公司、经纪行等非银行金融机构及其服务供应商、以至其他行业机构均可自由免费使用、改编及分享。当局指量子电脑目前仍未破解现行公钥密码，但更换密码技术需时。",
-      "why": "网络韧性是本月主线（保监局 INS/TEC/10/48 要求高风险公司每周扫漏洞、事故可行时 24 小时通报）。量子风险今天不会出事，但当局自己说「换密码要很多年」——系统加密依赖清单、第三方接口合约，都要现在开始排期。保险与经纪正式进入金管局的 PQC 工具包覆盖范围，是这一条对业界最实际的部分。",
-      "sourceLabel": "香港金融管理局新闻稿（2026-12-21；政府新闻公报 14:16 同步发出）",
+      "id": "ia-cir-20261211-gl36-revised",
+      "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
+      "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
+      "why": "资本口径变化会传导到产品定价、分红与万能险的权益配置；前线不必读精算细节，但要预期2027年起保司产品与分红策略微调。",
+      "sourceLabel": "保监局规管通函 2026-12-11",
       "sourceTier": "official",
       "tags": [
-        "金管局",
-        "量子金融专家小组",
-        "后量子密码",
-        "PQC 工具包",
-        "量子密钥分发",
-        "网络韧性"
+        "GL36",
+        "RBC",
+        "资本要求",
+        "基建投资"
       ],
       "themes": [
-        "quantum",
-        "cybersecurity",
-        "tech",
-        "hong-kong"
+        "reg",
+        "capital",
+        "rbc"
       ],
-      "publishedAt": "2026-12-21T14:16:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261221-4/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261221-quantum-finance-expert-group-pqc-open-licence",
+      "publishedAt": "2026-12-11T09:00:00+08:00",
+      "effectiveAt": "2026-12-31",
+      "score": 92,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cir-20261211-gl36-revised",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "oncc-20261221-mpf-full-portability-trustee-transfer-offers",
-      "title": "强积金「全自由行」首阶段实施　各大受托人推转移优惠抢客　宏利数码化回赠最高 7%、国寿累计转入 500 万回赠 99,999 元",
-      "summary": "强积金「全自由行」首阶段 12 月 21 日实施，东方日报 12 月 21 日整理各大受托人的抢客优惠：宏利「2027 年加码行动」，成员在积金易平台维持有效电邮（3%）并开启流动应用程式推送通知（4%），合计最高额外 7% 红利回赠，推广期 2027 年全年；汇丰转入个人账户 10 万元或以上享 300 元基本回赠，另抽 100 名 100% 基金管理费回赠；中国人寿累计转入 500 万元或以上最高 99,999 元；中银保诚转入 500 万元或以上最高 18,888 元；友邦整合账户一次性红利最高 38,888 元；东亚最高 88,888 元；BCT 最高 24,000 元。多数优惠要求资产保留至 2028 年的指定日期。",
-      "why": "客户拿着这些上限数字来问「转户着不着数」。要讲清楚：这是促销回赠，不是回报承诺；回赠通常绑定转入金额门槛与资产保留期（多数到 2028 年）。比较时应该看「回赠 ÷ 需锁定的金额与时间」，以及新受托人的基金选择、收费与投资顾问，而不是只比上限金额。",
-      "sourceLabel": "东方日报（产经版，2026-12-21）〈各大受托人纷推优惠抢客〉",
-      "sourceTier": "media",
-      "tags": [
-        "强积金",
-        "全自由行",
-        "积金易",
-        "受托人",
-        "转移优惠",
-        "宏利",
-        "汇丰",
-        "中国人寿"
-      ],
-      "themes": [
-        "mpf",
-        "competition",
-        "retirement",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-21",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://orientaldaily.on.cc/content/%E7%94%A2%E7%B6%93/odn-20261221-1221_00202_023/%E5%90%84%E5%A4%A7%E5%8F%97%E8%A8%97%E4%BA%BA%E7%B4%9B%E6%8E%A8%E5%84%AA%E6%83%A0%E6%90%B6%E5%AE%A2",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=oncc-20261221-mpf-full-portability-trustee-transfer-offers",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 1,
-        "cross": 0
-      }
-    },
-    {
-      "id": "aia-alta-family-longevity-office-opens-20261218",
-      "title": "友邦峻宇家族健康管理办公室开幕　伙新加坡 Chi Longevity 香港独家合作　高净值「极臻长寿指数」认知74分、准备度仅54分",
-      "summary": "友邦香港及澳门旗下高净值客户品牌「友邦峻宇」（AIA Alta）12月18日宣布，友邦峻宇家族健康管理办公室（AIA Alta Family Longevity Office）正式开幕，设于中环友邦金融中心11楼，自称市场首创、以实证为本的健康长寿统筹平台。设两个专属空间：Longevity Laborium（精准诊断、身体及认知评估、关键生物年龄指标与特定生物标记）与 Longevity Explorium（体能及认知训练、体验与工作坊）；透过与新加坡 Chi Longevity（Andrea B. Maier 教授共同创立）在香港的独家合作，配专属健康教练，按「评估、解读、个人化、追踪及优化」四步走。同日引用「友邦峻宇高净值极臻长寿指数」（香港及内地328名受访者，其中201名可投资资产100万美元以上）：认知度74分、准备度54分。友邦网页显示服务自2027年1月4日起提供。",
-      "why": "高净值客户的议题正从「买什么产品」扩到「长寿＋健康＋财富」打包服务；保司把服务做成实体中心（生物年龄评估、专属健康教练），是家办／高客经营概念的一次升级，也与10月8日宣布合作是同一条线的落地。谈传承与长期照护时可作开场，但服务属健康管理、非保险给付，不要说成理赔或收益承诺。",
-      "sourceLabel": "友邦新闻稿（Media OutReach 转发）2026-12-18；友邦香港官网 AIA Alta 专页",
-      "sourceTier": "insurer",
-      "tags": [
-        "友邦峻宇",
-        "AIA Alta",
-        "健康长寿",
-        "Chi Longevity",
-        "高净值",
-        "家族办公室"
-      ],
-      "themes": [
-        "hnw",
-        "firm",
-        "product",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-18T23:58:00+08:00",
-      "effectiveAt": "",
-      "score": 80,
-      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/18/2020191/%E5%8F%8B%E9%82%A6%E5%B3%BB%E5%AE%87%E5%AE%B6%E6%97%8F%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%AD%A3%E5%BC%8F%E9%96%8B%E5%B9%95-%E5%8A%A9%E9%AB%98%E6%B7%A8%E5%80%BC%E5%AE%B6/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-alta-family-longevity-office-opens-20261218",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "stheadline-20261218-bluecross-cyberattack-digital-platforms-suspended",
-      "title": "蓝十字保险遭网络攻击　所有电子平台及应用程序暂停　未交代是否已通报监管　方保侨促保监局公布全行排查结果",
-      "summary": "蓝十字（亚太）保险（友邦旗下）12月17日晚公告：12月16日发现电脑系统遭受网络攻击，已即时启动应变措施；为进一步加强网络安全防护，旗下所有电子平台及「Blue Cross HK」应用程式暂停服务，恢复时间待公布。受影响功能包括网上投保、电子索偿、查阅及管理保单、更新资料、续保、电子医疗卡。公司强调目前未发现客户资料遭未经授权存取，但公告未交代攻击形式、受影响系统范围，以及是否已向警方、保监局或私隐专员公署通报。保监局行政总监张云正本月初指，自11月中起至少7家保险公司涉个人资料外泄，部分涉第三方服务供应商系统接口。香港资讯科技商会荣誉会长方保侨指保险业是今波攻击重灾区，促保监局公布全行业排查结果，订明第三方接口保安标准与事故通报时限。",
-      "why": "客户看到新闻的第一反应是「我的保单、索偿、医疗卡怎么办」。前线的价值是不夸大、可执行：只讲官方公告已说的（服务暂停、未发现资料外泄），不替公司保证「没外泄」；同时提醒客户只用官方渠道核实、不要点来历不明的「恢复服务」链接——这正是监管多次警告的「精准诈骗」套路。",
-      "sourceLabel": "星岛头条 2026-12-18（综合 RTHK／文汇报／东方日报同日报道）",
-      "sourceTier": "media",
-      "tags": [
-        "蓝十字",
-        "网络攻击",
-        "电子平台暂停",
-        "客户服务中断",
-        "第三方供应商",
-        "精准诈骗"
-      ],
-      "themes": [
-        "cyber",
-        "firm",
-        "tech",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-18T10:15:00+08:00",
-      "effectiveAt": "",
-      "score": 78,
-      "originalUrl": "https://www.stheadline.com/zh-hans/society/3649218/%E8%93%9D%E5%8D%81%E5%AD%97%E4%BF%9D%E9%99%A9%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E6%89%80%E6%9C%89%E7%94%B5%E5%AD%90%E5%B9%B3%E5%8F%B0%E5%8F%8A%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BC%8F%E6%9A%82%E5%81%9C%E6%9C%8D%E5%8A%A1-%E6%96%B9%E4%BF%9D%E4%BE%A8%E4%BF%9D%E7%9B%91%E5%B1%80%E5%BA%94%E5%85%AC%E5%B8%83%E5%85%A8%E8%A1%8C%E4%B8%9A%E6%8E%92%E6%9F%A5%E7%BB%93%E6%9E%9C",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261218-bluecross-cyberattack-digital-platforms-suspended",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
+        "midback": 3,
+        "lead": 3,
         "cross": 1
       }
     },
@@ -278,166 +416,6 @@
         "front": 2,
         "midback": 3,
         "lead": 3,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ia-group-liquidity-gl32-casi-20261218",
-      "title": "保监局发 GL32 集团流动性风险管理配套文件　更新 CASI 模板与压力情景，2027 年 7 月起适用",
-      "summary": "12月18日致指定保险控股公司（DIHC）行政总裁通函：随函发出《集团流动性风险管理良好做法》附件1（Base/Stressed LCR 计算、多时间跨度监测、自设风险情景与反向压力测试、应急资金计划CFP演练、第二道防线意见、内控测试）；更新流动性相关CASI模板（季报QR03a/b/c、年报AR05）及保监局指定压力情景（利率+130基点、股楼-20%、信用息差+90基点、15%保单即时退保、新单-30%）。新模板自2027年7月1日起适用：季报首个报告日2027-09-30（11-30截止）、年报2027-12-31（2028-03-31截止）；可自2026-12-31起提前采用；须于2027-04-30前提交FY2026流动性压力测试结果。",
-      "why": "对象是指定保险控股公司（DIHC），不是经纪，对前线无直接动作。但这是集团层面流动性监管口径的定型：Stressed LCR、CFP 与指定压力情景（含15%即时退保）会逐层传导到集团的资本、派息与分红策略，高客做集团财务规划时值得知道监管怎么对集团「上压力」。",
-      "sourceLabel": "保监局规管通函 2026-12-18（致DIHC）",
-      "sourceTier": "official",
-      "tags": [
-        "GL32",
-        "集团监管",
-        "流动性风险",
-        "CASI",
-        "压力测试"
-      ],
-      "themes": [
-        "reg",
-        "capital",
-        "compliance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-18T09:00:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_18122026.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-group-liquidity-gl32-casi-20261218",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "bayunion-cpic-elite-partner-20261218",
-      "title": "新湾国际获国寿海外 2026 年度 Elite Partner Award；同日保司发布三大旗舰新品",
-      "summary": "2026 年 12 月 18 日，国寿海外年度中介公司颁奖典礼在港举行，新湾国际获颁「2026 Elite Partner Award」年度精英合作伙伴奖；同日保司发布三大旗舰新品并办投资前瞻分享。",
-      "why": "第二梯队经纪行年内连收保司年度奖（11 月中银人寿 Best of the Champions、12 月国寿海外 Elite Partner），且 8 月已与国寿海外完成 API 对接——奖项背后是保单量、系统与培训资源的年度绑定。对同业：保司年度奖单是判断对手明年渠道位次的先行指标。",
-      "sourceLabel": "新湾国际官网新闻稿 · 事件 2026年12月18日",
-      "sourceTier": "broker",
-      "tags": [
-        "新湾国际",
-        "国寿海外",
-        "Elite Partner Award",
-        "中介渠道"
-      ],
-      "themes": [
-        "benchmark",
-        "channel",
-        "partnership"
-      ],
-      "publishedAt": "2026-12-18",
-      "effectiveAt": "",
-      "score": 72,
-      "originalUrl": "https://www.bay-union.com.hk/news/40000035365",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=bayunion-cpic-elite-partner-20261218",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 3,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ia-cir-20261211-gl36-revised",
-      "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
-      "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
-      "why": "资本口径变化会传导到产品定价、分红与万能险的权益配置；前线不必读精算细节，但要预期2027年起保司产品与分红策略微调。",
-      "sourceLabel": "保监局规管通函 2026-12-11",
-      "sourceTier": "official",
-      "tags": [
-        "GL36",
-        "RBC",
-        "资本要求",
-        "基建投资"
-      ],
-      "themes": [
-        "reg",
-        "capital",
-        "rbc"
-      ],
-      "publishedAt": "2026-12-11T09:00:00+08:00",
-      "effectiveAt": "2026-12-31",
-      "score": 92,
-      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cir-20261211-gl36-revised",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 3,
-        "lead": 3,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ia-20261208-mental-health-thematic-study",
-      "title": "保监局发表《香港精神健康与保险》专题研究：门诊保障非标准　点名中介销售点口头拒保",
-      "summary": "保监局 12 月 8 日发表精神健康与保险专题研究，检视 18 家寿险及一般保险公司的 221 份个人医疗保险，覆盖 2025 年个人医疗毛保费约九成。市场以住院精神科为主：自愿医保标准计划住院精神治疗年限额 3 万港元，非自愿医保产品多为 3 万至 8 万、最常见为每年 30 日；门诊精神科并非标准保障。团体医疗方面，仅约 30% 雇主提供门诊、24% 提供住院精神科保障。研究亦记录中介在销售点以口头方式拒绝有精神健康病史的客户、且无书面理由，与保司「个案审理」立场不一致；建议提升核保透明度，并把基础精神健康纳入中介 CPD（两项均属建议、无强制时限）。",
-      "why": "这是保监局首次把精神健康做成专题研究，并直接点名分销层（中介）行为落差——等于给前线一个明确信号：口头劝退、「唔使报」这类做法属行为风险，且是保司立场之外的自行筛选。同时，门诊精神科保障缺口是明年产品差异化的现成切入点。",
-      "sourceLabel": "保险业监管局新闻稿（2026-12-08）；研究细节见 Insurance Business Asia 报道 [EN原文]",
-      "sourceTier": "official",
-      "tags": [
-        "精神健康",
-        "保监局",
-        "专题研究",
-        "门诊保障",
-        "核保透明度"
-      ],
-      "themes": [
-        "mental-health",
-        "health-insurance",
-        "conduct",
-        "cpd"
-      ],
-      "publishedAt": "2026-12-08",
-      "effectiveAt": "",
-      "score": 90,
-      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261208.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261208-mental-health-thematic-study",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ia-20261209-annual-report-2025-26",
-      "title": "保监局发表 2025-26 年报：主题「巩固市场韧性 化为竞争优势」　来年以行为与文化为优先",
-      "summary": "保监局 12 月 9 日发表《2025-26 年报》，主题「巩固市场韧性 化为竞争优势」。截至 2026 年 3 月 31 日：161 家获授权保险公司、123,859 名持牌保险中介。年内对保险公司实地查察 35 次、对经纪公司 15 次，后者发现逾 84 项须采取补救措施的问题；罚款 1,044 万港元、结案调查 38 宗、纪律行动 37 项；接获 1,193 宗新投诉，累计处理 1,539 宗（结案 1,086、转介 57、进行中 396）。另支持 7 家险企在港设立 AI 卓越中心，并开始就 AI 治理框架接触业界。行政总监张云正表示来年「行为与文化」应列优先。",
-      "why": "年报是全年监管取向的官方定调，比单条通函更能预示下一年的检查重点。今年把「行为与文化」写在最前，并点名「有价值的产品设计」与「中介与客户的终身关系」，意味着销售流程留痕、售后回访、产品价值审查会比往年更受关注。对 IFA 的直接含义：把「卖完就走」转成「可复查的长期服务」会是硬要求。",
-      "sourceLabel": "保险业监管局新闻稿（2026-12-09）[EN原文]",
-      "sourceTier": "official",
-      "tags": [
-        "保监局",
-        "年报",
-        "行为与文化",
-        "十五五",
-        "监管取向"
-      ],
-      "themes": [
-        "conduct-culture",
-        "annual-report",
-        "supervision"
-      ],
-      "publishedAt": "2026-12-09",
-      "effectiveAt": "",
-      "score": 90,
-      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261209-annual-report-2025-26",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
         "cross": 1
       }
     },
@@ -575,6 +553,73 @@
       }
     },
     {
+      "id": "ia-group-liquidity-gl32-casi-20261218",
+      "title": "保监局发 GL32 集团流动性风险管理配套文件　更新 CASI 模板与压力情景，2027 年 7 月起适用",
+      "summary": "12月18日致指定保险控股公司（DIHC）行政总裁通函：随函发出《集团流动性风险管理良好做法》附件1（Base/Stressed LCR 计算、多时间跨度监测、自设风险情景与反向压力测试、应急资金计划CFP演练、第二道防线意见、内控测试）；更新流动性相关CASI模板（季报QR03a/b/c、年报AR05）及保监局指定压力情景（利率+130基点、股楼-20%、信用息差+90基点、15%保单即时退保、新单-30%）。新模板自2027年7月1日起适用：季报首个报告日2027-09-30（11-30截止）、年报2027-12-31（2028-03-31截止）；可自2026-12-31起提前采用；须于2027-04-30前提交FY2026流动性压力测试结果。",
+      "why": "对象是指定保险控股公司（DIHC），不是经纪，对前线无直接动作。但这是集团层面流动性监管口径的定型：Stressed LCR、CFP 与指定压力情景（含15%即时退保）会逐层传导到集团的资本、派息与分红策略，高客做集团财务规划时值得知道监管怎么对集团「上压力」。",
+      "sourceLabel": "保监局规管通函 2026-12-18（致DIHC）",
+      "sourceTier": "official",
+      "tags": [
+        "GL32",
+        "集团监管",
+        "流动性风险",
+        "CASI",
+        "压力测试"
+      ],
+      "themes": [
+        "reg",
+        "capital",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T09:00:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_18122026.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-group-liquidity-gl32-casi-20261218",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 2
+      }
+    },
+    {
+      "id": "hkma-20261221-quantum-finance-expert-group-pqc-open-licence",
+      "title": "金管局成立量子金融专家小组　后量子密码工具包开放授权　保险公司、经纪行及服务供应商可免费取用",
+      "summary": "金管局 12 月 21 日宣布成立「量子金融专家小组」，提升香港金融业量子准备度。成员来自金融机构及学术、科技和公营界别，包括证监会、保监局、会计及财务汇报局、三间发钞行、数字政策办公室，以及科大、城大、理大教授与科技企业代表。初期工作三项：一、后量子密码学（PQC）——制订并试行过渡方案，提升系统密码敏捷性；二、量子密钥分发（QKD）——以先导计划评估能否加强金融通讯保安；三、量子运算——就风险建模、投资组合优化等业务场景开发及测试方案。金管局同时为与科大共同开发的 PQC 工具包引入开放授权，保险公司、经纪行等非银行金融机构及其服务供应商、以至其他行业机构均可自由免费使用、改编及分享。当局指量子电脑目前仍未破解现行公钥密码，但更换密码技术需时。",
+      "why": "网络韧性是本月主线（保监局 INS/TEC/10/48 要求高风险公司每周扫漏洞、事故可行时 24 小时通报）。量子风险今天不会出事，但当局自己说「换密码要很多年」——系统加密依赖清单、第三方接口合约，都要现在开始排期。保险与经纪正式进入金管局的 PQC 工具包覆盖范围，是这一条对业界最实际的部分。",
+      "sourceLabel": "香港金融管理局新闻稿（2026-12-21；政府新闻公报 14:16 同步发出）",
+      "sourceTier": "official",
+      "tags": [
+        "金管局",
+        "量子金融专家小组",
+        "后量子密码",
+        "PQC 工具包",
+        "量子密钥分发",
+        "网络韧性"
+      ],
+      "themes": [
+        "quantum",
+        "cybersecurity",
+        "tech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-21T14:16:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261221-4/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261221-quantum-finance-expert-group-pqc-open-licence",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
       "id": "govhk-20261213-budget-2027-28-consultation",
       "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
       "summary": "财政司司长陈茂波 12 月 13 日宣布就 2027/28 年度《财政预算案》展开公众咨询：香港今年首三季按年增长 5.1%，出口强劲，全年增长有望为五年最快，但各行业增长不均，AI 高速迭代带来机遇与就业、数据及网络安全风险。他表示会确保《香港第一个五年规划》和《施政报告》的政策措施获得相应财政资源，同时审慎理财、务实取舍，保留实力应对外围风险。市民可经 budget.gov.hk、电邮 budget@fstb.gov.hk、电话 2810 3768 等渠道提交意见。",
@@ -605,38 +650,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "fitch-20261208-hk-life-premium-financing-lapse-liquidity",
-      "title": "惠誉：港寿险保费融资回升至新单 36%　零售化放大退保与流动性风险 [EN原文]",
-      "summary": "惠誉 12 月 8 日评论指，2026 上半年港寿险保费融资占新造保费回升至 36%（2024 年约 12%），支撑新业务，但会抬升退保与流动性风险。传统用户以高净值长期分红保单为主，抗息能力较强；现更多透过银行理财与家族传承包装卖给零售客，负担能力与保证金缓冲较弱。利率急升会压缩保单预期回报与借贷成本利差，促发提前退保或转单；境外低息货币（如瑞郎）融资更添汇兑与 LTV 触发风险。保监局与金管局已启动联合查察，并点名个别产品杠杆逾 9 倍、门槛下移吸中产。惠誉认为其评级险企流动性仍健康、暂不预期退保率显著超定价假设，但会按敞口规模与压力测试质素跟踪。",
-      "why": "这不是旧闻复读：评级机构把保监局已公布的 36% 占比，翻译成对寿险资产负债表的具体压力路径——零售化 → 集群退保 → 流动性。对 IFA 最有用的是「谁更危险」的分层：高净值 + 港币贷美元保单仍相对稳；零售 + 境外低息货币贷才是投诉与声誉风险的高发区。联合查察未出结果前，销售端已可主动收紧合适性话术。",
-      "sourceLabel": "Fitch Ratings 非评级行动评论（Hong Kong, 08 Dec 2026）[EN原文]",
-      "sourceTier": "pro",
-      "tags": [
-        "保费融资",
-        "惠誉",
-        "退保风险",
-        "流动性",
-        "联合查察"
-      ],
-      "themes": [
-        "premium-financing",
-        "lapse-risk",
-        "liquidity"
-      ],
-      "publishedAt": "2026-12-08T13:50:00+08:00",
-      "effectiveAt": "",
-      "score": 82,
-      "originalUrl": "https://www.fitchratings.com/research/banks/hong-kong-life-insurers-face-lapse-liquidity-risk-from-premium-financing-rebound-08-12-2026",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fitch-20261208-hk-life-premium-financing-lapse-liquidity",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
       }
     },
     {

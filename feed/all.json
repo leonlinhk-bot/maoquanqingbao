@@ -1,9 +1,114 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-21T13:10:52Z",
-  "itemCount": 1957,
+  "generatedAt": "2026-12-23T10:15:11Z",
+  "itemCount": 1964,
   "items": [
+    {
+      "id": "stheadline-20261223-generali-hk-bravo-unauthorized-access",
+      "title": "香港忠意保险网上平台遭未经授权存取　BRAVO 及 GenBRAVO 暂停　已通报监管并报警　未交代受影响人数与资料类别",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "firm",
+        "data",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-23T16:58:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261223-generali-hk-bravo-unauthorized-access",
+      "originalUrl": "https://www.stheadline.com/society/3651200/%E9%A6%99%E6%B8%AF%E5%BF%A0%E6%84%8F%E4%BF%9D%E9%9A%AA%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E9%83%A8%E5%88%86%E5%B9%B3%E5%8F%B0%E6%9A%AB%E6%99%82%E5%81%9C%E7%94%A8"
+    },
+    {
+      "id": "ia-20261223-vigilance-cybersecurity-stakeholders",
+      "title": "保监局发稿敦促业界「保持高度警觉」　张云正：AI 驱动网络攻击愈趋频繁　点名 GL20 与 11/20、12/18 两份通函",
+      "sourceTier": "official",
+      "themes": [
+        "cyber",
+        "reg",
+        "compliance",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-23T15:24:00+08:00",
+      "score": 90,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261223-vigilance-cybersecurity-stakeholders",
+      "originalUrl": "https://www.ia.org.hk/sc/infocenter/press_releases/20261223.html"
+    },
+    {
+      "id": "881903-20261223-hkfi-training-platform-breach",
+      "title": "保险业联会网上培训登记平台遭未经授权存取　涉参加者姓名、电邮、职衔　或含少量身份证纪录　已停服并通报三线",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "data",
+        "regulation",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-23T15:17:00+08:00",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=881903-20261223-hkfi-training-platform-breach",
+      "originalUrl": "https://www.881903.com/news/finance/2665729"
+    },
+    {
+      "id": "hkma-20261223-dvp-sz-hk-gd-mo-linkage",
+      "title": "金管局欢迎深港与粤澳跨境数据验证平台正式接通　覆盖大湾区「9+2」全部城市　深港平台累计使用逾 6 万次、促成 26 亿港元贷款",
+      "sourceTier": "official",
+      "themes": [
+        "cross-border",
+        "tech",
+        "data",
+        "gba"
+      ],
+      "publishedAt": "2026-12-23T15:00:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261223-dvp-sz-hk-gd-mo-linkage",
+      "originalUrl": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261223-4/"
+    },
+    {
+      "id": "am730-20261223-aig-hk-data-breach-platform-restored",
+      "title": "美亚保险香港资料外泄　11 月 30 日发现未经授权存取保单资料　私隐公署 12 月 4 日接通报并展开循规审查　平台已恢复",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "firm",
+        "data",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-22T20:54:00+08:00",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=am730-20261223-aig-hk-data-breach-platform-restored",
+      "originalUrl": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1070673/%E7%BE%8E%E4%BA%9E%E4%BF%9D%E9%9A%AA%E9%A6%99%E6%B8%AF%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%AD%A3%E9%80%9A%E7%9F%A5%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%AE%A2%E6%88%B6-%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%B7%B2%E6%81%A2%E5%BE%A9%E9%81%8B%E4%BD%9C"
+    },
+    {
+      "id": "rthk-20261222-gold-specie-coinsurance-pool",
+      "title": "中银集团保险牵头成立「香港黄金及贵重物品共保池」　七家险企签框架协议　2027 年 1 月 1 日运作、单一风险地址承保上限 10 亿美元",
+      "sourceTier": "media",
+      "themes": [
+        "specialty",
+        "commercial",
+        "market",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-22T16:32:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261222-gold-specie-coinsurance-pool",
+      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882466-20261222.htm"
+    },
+    {
+      "id": "aia-20261222-ant-health-ai-health-concierge",
+      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
+      "sourceTier": "insurer",
+      "themes": [
+        "ai",
+        "health",
+        "digital",
+        "gba"
+      ],
+      "publishedAt": "2026-12-22T14:25:00+08:00",
+      "score": 82,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/"
+    },
     {
       "id": "legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
       "title": "立法会《专题快讯》：三套资产管理优惠税制已修例通过　五大产业 5%／半税优惠包已提交　企业财资中心拟明年上半年引入两级制",
