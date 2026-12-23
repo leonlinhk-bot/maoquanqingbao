@@ -1,9 +1,23 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-23T10:15:11Z",
-  "itemCount": 1964,
+  "generatedAt": "2026-12-23T13:12:03Z",
+  "itemCount": 1965,
   "items": [
+    {
+      "id": "macaubusiness-20261223-well-link-life-macau-license",
+      "title": "澳门特首批给寿险牌照　港资立桥金融集团获批设立「立桥人寿（澳门）」　先有立桥银行七间分行、香港立桥人寿 2019 年成立 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "market",
+        "gba",
+        "regulation"
+      ],
+      "publishedAt": "2026-12-23",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=macaubusiness-20261223-well-link-life-macau-license",
+      "originalUrl": "https://macaubusiness.com/well-link-group-gets-green-light-to-set-up-life-insurance-arm-in-macau/"
+    },
     {
       "id": "stheadline-20261223-generali-hk-bravo-unauthorized-access",
       "title": "香港忠意保险网上平台遭未经授权存取　BRAVO 及 GenBRAVO 暂停　已通报监管并报警　未交代受影响人数与资料类别",

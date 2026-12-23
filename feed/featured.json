@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-23T10:15:11Z",
+  "generatedAt": "2026-12-23T13:12:03Z",
   "itemCount": 20,
   "items": [
     {
@@ -142,6 +142,39 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "macaubusiness-20261223-well-link-life-macau-license",
+      "title": "澳门特首批给寿险牌照　港资立桥金融集团获批设立「立桥人寿（澳门）」　先有立桥银行七间分行、香港立桥人寿 2019 年成立 [EN原文]",
+      "summary": "澳门商业（Macau Business）12 月 23 日报道：澳门行政长官岑浩辉在《澳门特区公报》（周三刊登）作出批示，许可设立「立桥人寿保险（澳门）股份有限公司」（Well Link Life Insurance (Macau) Company Limited），新公司须在澳门金融管理局（AMCM）批出的一般及特别条件下在澳门经营人寿保险业务。总部设于香港的立桥金融集团在澳门已全资持有立桥银行（前身为 Novo Banco Asia，2017 年收购），设七间分行；集团在大湾区业务涵盖银行、证券经纪及一般保险与人寿保险，香港的寿险子公司立桥人寿于 2019 年成立。报道指 AMCM 现时发出牌照的人寿保险公司共 13 家。",
+      "why": "澳门不是本店主场，但这条是「大湾区牌照版图」的一个样本：港资中小型集团走「先在澳门开银行、再补寿险牌照」的路径，渠道天然是银行保险。对前线的实际用途是口径——澳门与香港是两套独立监管与牌照制度（澳门 AMCM、香港保监局），保单不跨境通用、销售须当地持牌；客户问「澳门买的和香港买的有何不同」时，先分清司法管辖区再谈产品，别把两地说成一回事。",
+      "sourceLabel": "Macau Business（2026-12-23）〈Well Link Group gets green light to set up life insurance arm in Macau〉[EN原文]；批示于《澳门特区公报》周三刊登",
+      "sourceTier": "media",
+      "tags": [
+        "立桥人寿",
+        "立桥金融集团",
+        "澳门",
+        "寿险牌照",
+        "澳门金管局",
+        "大湾区"
+      ],
+      "themes": [
+        "market",
+        "gba",
+        "regulation"
+      ],
+      "publishedAt": "2026-12-23",
+      "effectiveAt": "",
+      "score": 62,
+      "originalUrl": "https://macaubusiness.com/well-link-group-gets-green-light-to-set-up-life-insurance-arm-in-macau/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=macaubusiness-20261223-well-link-life-macau-license",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 1
       }
     },
     {
@@ -320,41 +353,6 @@
       }
     },
     {
-      "id": "govhk-20261221-pdpo-amendment-six-proposals-legco-panel",
-      "title": "《私隐条例》修例建议上立法会政制事务委员会　六项修订：强制外泄通报、保留时限、直接规管处理者、行政罚款、规管自动化决策、厘清个人资料定义",
-      "summary": "政制及内地事务局局长谢小华 12 月 21 日在立法会政制事务委员会就修订《个人资料（私隐）条例》作开场发言：截至 11 月底，私隐专员公署已接获 345 宗资料外泄事故通报，按年上升超过五成，本轮不少涉及大型企业或机构，个别个案影响数十万甚至过百万人，并造成「精准诈骗」及实质金钱损失。政府提出六项主要修订：一、设立强制性资料外泄通报机制；二、要求制定个人资料保留时限政策；三、直接规管资料处理者；四、引入行政罚款制度并加强刑事罚则；五、规管自动化决策；六、厘清个人资料的定义。政府另于 11 月 30 日公布 18 项加强网络安全及保障个人资料的措施，并称希望尽快立法，私隐专员会在法律生效前颁布更新指引。",
-      "why": "这是 12 月 16 日那份委员会文件（本站已收）的正式讨论日：六项修订哪几项最贴身？「直接规管资料处理者」和「自动化决策」——保险公司与中介最密的正是第三方接口、云端、转介名单与自动核保。等立法才做就贵了，现在做「精准收集、精准保留」的减法最省。",
-      "sourceLabel": "香港特区政府新闻公报：政制及内地事务局局长立法会政制事务委员会开场发言（2026-12-21 16:00）",
-      "sourceTier": "official",
-      "tags": [
-        "私隐条例",
-        "强制通报",
-        "资料外泄",
-        "行政罚款",
-        "资料处理者",
-        "自动化决策",
-        "345 宗"
-      ],
-      "themes": [
-        "reg",
-        "compliance",
-        "cyber",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-21T16:00:00+08:00",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261221-pdpo-amendment-six-proposals-legco-panel",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 3,
-        "lead": 3,
-        "cross": 2
-      }
-    },
-    {
       "id": "ia-cir-20261211-gl36-revised",
       "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
       "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
@@ -482,6 +480,41 @@
         "midback": 3,
         "lead": 2,
         "cross": 1
+      }
+    },
+    {
+      "id": "govhk-20261221-pdpo-amendment-six-proposals-legco-panel",
+      "title": "《私隐条例》修例建议上立法会政制事务委员会　六项修订：强制外泄通报、保留时限、直接规管处理者、行政罚款、规管自动化决策、厘清个人资料定义",
+      "summary": "政制及内地事务局局长谢小华 12 月 21 日在立法会政制事务委员会就修订《个人资料（私隐）条例》作开场发言：截至 11 月底，私隐专员公署已接获 345 宗资料外泄事故通报，按年上升超过五成，本轮不少涉及大型企业或机构，个别个案影响数十万甚至过百万人，并造成「精准诈骗」及实质金钱损失。政府提出六项主要修订：一、设立强制性资料外泄通报机制；二、要求制定个人资料保留时限政策；三、直接规管资料处理者；四、引入行政罚款制度并加强刑事罚则；五、规管自动化决策；六、厘清个人资料的定义。政府另于 11 月 30 日公布 18 项加强网络安全及保障个人资料的措施，并称希望尽快立法，私隐专员会在法律生效前颁布更新指引。",
+      "why": "这是 12 月 16 日那份委员会文件（本站已收）的正式讨论日：六项修订哪几项最贴身？「直接规管资料处理者」和「自动化决策」——保险公司与中介最密的正是第三方接口、云端、转介名单与自动核保。等立法才做就贵了，现在做「精准收集、精准保留」的减法最省。",
+      "sourceLabel": "香港特区政府新闻公报：政制及内地事务局局长立法会政制事务委员会开场发言（2026-12-21 16:00）",
+      "sourceTier": "official",
+      "tags": [
+        "私隐条例",
+        "强制通报",
+        "资料外泄",
+        "行政罚款",
+        "资料处理者",
+        "自动化决策",
+        "345 宗"
+      ],
+      "themes": [
+        "reg",
+        "compliance",
+        "cyber",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-21T16:00:00+08:00",
+      "effectiveAt": "",
+      "score": 88,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261221-pdpo-amendment-six-proposals-legco-panel",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 3,
+        "lead": 3,
+        "cross": 2
       }
     },
     {
@@ -651,23 +684,6 @@
         "lead": 2,
         "cross": 1
       }
-    },
-    {
-      "id": "cmb-hk-20261211-pf-prime-rate",
-      "title": "招行香港上调保费融资港元最优惠利率至 5.375%　12 月 11 日起生效",
-      "summary": "招商银行香港分行公告，自 2026 年 12 月 11 日起，该行保费融资贷款的港元最优惠利率由年利率 5.25 厘上调至 5.375 厘，调整后利率于下一个还款日生效。该行上一次调整为 2025 年 11 月 3 日，由 5.375 厘下调至 5.25 厘。",
-      "why": "保费融资的成本传导已从拆息走到银行牌价：1 个月 HIBOR 报 3.645% 创逾一年新高后，银行开始上调 PF 定价。对已做保费融资的客户这是最直接的成本变化信号，对准备做的客户则是重算负利差的时点。",
-      "sourceLabel": "招商银行香港分行公告（2026-12-11）",
-      "sourceTier": "insurer",
-      "tags": [],
-      "themes": [],
-      "publishedAt": "2026-12-11T10:00:00+08:00",
-      "effectiveAt": "",
-      "score": 80,
-      "originalUrl": "https://hk.cmbchina.com/Notice/Detail?guid=fd875594-d90b-4562-9ec2-903172d62f8b",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cmb-hk-20261211-pf-prime-rate",
-      "verifyStatus": "verified",
-      "rolesImpact": {}
     }
   ]
 }
