@@ -1,9 +1,38 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-23T13:12:03Z",
-  "itemCount": 1965,
+  "generatedAt": "2026-12-24T10:11:40Z",
+  "itemCount": 1967,
   "items": [
+    {
+      "id": "ia-20261224-ned-appointments",
+      "title": "政府委任保监局三名非执行董事　张仁良、李嘉伦、阮肇斌 12 月 28 日生效、任期三年　陈镇仁、蔡香君、吴彩玉卸任",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "people",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-24T15:00:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261224-ned-appointments",
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261224.html"
+    },
+    {
+      "id": "eeo-20261223-cyber-insurance-pqc-migration-underwriting",
+      "title": "网络保险兜得住吗：保险业初步估算约 10 万人资料外泄　加密险商指续保已开始追问「后量子密码迁移」进度、短期只作核保筛选",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "insurtech",
+        "hong-kong",
+        "pricing"
+      ],
+      "publishedAt": "2026-12-23T23:26:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=eeo-20261223-cyber-insurance-pqc-migration-underwriting",
+      "originalUrl": "https://www.eeo.com.cn/2026/1223/1137515.shtml"
+    },
     {
       "id": "macaubusiness-20261223-well-link-life-macau-license",
       "title": "澳门特首批给寿险牌照　港资立桥金融集团获批设立「立桥人寿（澳门）」　先有立桥银行七间分行、香港立桥人寿 2019 年成立 [EN原文]",

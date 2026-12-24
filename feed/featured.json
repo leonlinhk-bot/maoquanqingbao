@@ -1,9 +1,77 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-23T13:12:03Z",
+  "generatedAt": "2026-12-24T10:11:40Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "ia-20261224-ned-appointments",
+      "title": "政府委任保监局三名非执行董事　张仁良、李嘉伦、阮肇斌 12 月 28 日生效、任期三年　陈镇仁、蔡香君、吴彩玉卸任",
+      "summary": "政府 12 月 24 日公布保险业监管局（保监局）任命，财政司司长根据《保险业条例》（第 41 章）及行政长官转授权力，委任张仁良教授、李嘉伦、阮肇斌为三名非执行董事，任期三年、2026 年 12 月 28 日起生效；同日并感谢陈镇仁博士、蔡香君、吴彩玉三位卸任非执行董事的贡献。保监局主席姚建华欢迎新任命，称三人带来多元知识与新视角。财库局指董事会成员来自保险、精算、会计、银行、金融及商业、劳工及福利、消费者事务、法律及医疗卫生等界别。",
+      "why": "保监局董事会换届是「监管口径」类信息：三名新非执行董事 12/28 上任，三名卸任。对前线没有直接的产品或合规动作，但监管高层换人期往往伴随工作重点（近年是保单持有人保障、网络韧性、大湾区）重申或调整，值得放进观察清单。对外引用只讲委任事实与生效日期，不要替新任董事推测立场。",
+      "sourceLabel": "保险业监管局新闻稿〈Insurance Authority welcomes appointments of Non-Executive Directors〉（2026-12-24）[EN原文]；政府新闻公报〈政府公布保险业监管局任命〉（2026-12-24 15:00，中英双语）",
+      "sourceTier": "official",
+      "tags": [
+        "保监局",
+        "非执行董事",
+        "张仁良",
+        "李嘉伦",
+        "阮肇斌",
+        "董事会",
+        "人事任命"
+      ],
+      "themes": [
+        "reg",
+        "people",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-24T15:00:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261224.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261224-ned-appointments",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "eeo-20261223-cyber-insurance-pqc-migration-underwriting",
+      "title": "网络保险兜得住吗：保险业初步估算约 10 万人资料外泄　加密险商指续保已开始追问「后量子密码迁移」进度、短期只作核保筛选",
+      "summary": "北京商报（经济观察网 12 月 23 日 23:26 载）梳理：12 月以来本港金融业密集遭网络安全事件，保险业初步估算受影响人数约 10 万人，同期间金管局成立量子金融专家小组并把 PQC 工具包开放授权予保险公司及经纪行。文章指出主流网络安全保险围绕「第一方损失（数据恢复、营业中断、勒索、应急处置）」与「第三方责任（客户索赔、监管罚款、法律与公关）」构建；因攻击已穿透至个人账户，个人端产品仍多限于支付账户盗损与信息泄露维权。加密险商 Relm 指保险机构已开始询问企业的后量子密码迁移计划，预计续保或新投保时「董事会是否讨论过迁移、有无可追踪进度」会成为审核敏感项；但业内认为迁移期风险短期更适合作为核保筛选与治理要求，而非独立承保标的。",
+      "why": "给企业的网络安全保险讨论提供了一个可引用的框架：保什么（第一方／第三方）、不保什么（受害人主动转账被骗通常除外）、以及核保端最新的问法（董事会层面 PQC 迁移有无进度）。对前线更像「企业风险/员工福利」话题的弹药，而不是个人保单卖点；引用时务必把「约 10 万人」标注为媒体估算的初步数字。",
+      "sourceLabel": "北京商报〈黑客攻击在前，量子解密在后，保险能兜住哪些损失〉（记者胡永新、李秀梅）；经济观察网 2026-12-23 23:26 转载",
+      "sourceTier": "media",
+      "tags": [
+        "网络安全保险",
+        "后量子密码",
+        "PQC",
+        "资料外泄",
+        "核保",
+        "金管局"
+      ],
+      "themes": [
+        "cyber",
+        "insurtech",
+        "hong-kong",
+        "pricing"
+      ],
+      "publishedAt": "2026-12-23T23:26:00+08:00",
+      "effectiveAt": "",
+      "score": 62,
+      "originalUrl": "https://www.eeo.com.cn/2026/1223/1137515.shtml",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=eeo-20261223-cyber-insurance-pqc-migration-underwriting",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 1,
+        "cross": 1
+      }
+    },
     {
       "id": "stheadline-20261223-generali-hk-bravo-unauthorized-access",
       "title": "香港忠意保险网上平台遭未经授权存取　BRAVO 及 GenBRAVO 暂停　已通报监管并报警　未交代受影响人数与资料类别",
@@ -283,76 +351,6 @@
       }
     },
     {
-      "id": "legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
-      "title": "立法会《专题快讯》：三套资产管理优惠税制已修例通过　五大产业 5%／半税优惠包已提交　企业财资中心拟明年上半年引入两级制",
-      "summary": "立法会秘书处 12 月 21 日发布最新一期《专题快讯——「汇聚财富 招商引资 税制赋能香港发展」》。文件指香港 2025 年管理资产总值按年升 20% 至 42.2 万亿港元的历史高位，为全球最大跨境财富管理中心。立法会 12 月初已通过《2026 年税务（修订）（关于基金、家族投资控权工具及附带权益的优惠税制）条例草案》，扩大合资格投资类别、放宽基金及家控工具旗下特定目的实体的免税待遇、优化附带权益税制。政府 12 月另已提交《2026 年税务（修订）（订明活动的税务宽减）条例草案》，为金融、先进制造、创科研发、总部活动、物流及供应链管理五大产业提供 5% 特惠税率或半税，并计划明年上半年提交法案，为跨国企业财资中心引入「两级制」优惠。议员关注追回机制、反避税审查，以及优惠是否涵盖商业航天、量子计算等前沿产业。",
-      "why": "家办与高客客户最关心的「税」现在有官方时间表：三套制度已过、五大产业优惠包在审、财资中心两级制排在明年上半年。跟客户谈家族办公室或传承架构时，可以照这条时间线讲清楚「哪一项已经生效、哪一项还在立法」，比笼统说「香港有税务优惠」可信得多。",
-      "sourceLabel": "立法会秘书处《专题快讯》第 2026-16 期（2026-12-21 18:00 发布，政府新闻公报代发）",
-      "sourceTier": "official",
-      "tags": [
-        "家族办公室",
-        "优惠税制",
-        "附带权益",
-        "家控工具",
-        "税务宽减",
-        "企业财资中心",
-        "立法会专题快讯"
-      ],
-      "themes": [
-        "family-office",
-        "taxation",
-        "hong-kong",
-        "compliance"
-      ],
-      "publishedAt": "2026-12-21T18:00:00+08:00",
-      "effectiveAt": "",
-      "score": 85,
-      "originalUrl": "https://www.legco.gov.hk/yr2026/chinese/policy-pulse/pp2026-16-powering-hong-kongs-growth-tax-regimes-to-attract-wealth-business-and-investment.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 3,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
-      "id": "axa-20261221-pahi-oneconnect-crossborder-direct-billing",
-      "title": "安盛伙平安健康险、金融壹账通签合作备忘录　成香港首家推内地跨境就医及医疗费用直付的保险公司",
-      "summary": "安盛香港及澳门 12 月 21 日宣布，与平安健康保险股份有限公司及壹账通金融科技（香港）签署合作谅解备忘录，成为香港首家联同两者推出跨境就医及医疗费用直付安排的保险公司。通过平安健康险的内地医疗网络——官方称覆盖全部三级甲等医院及全国百强医院、逾 1,000 家可直付的合作医院——合资格客户可获医生推荐、门诊预约、陪诊、预授权、入院协调、医疗费用直付及康复跟进；平安健康险另设专属医疗礼宾服务。壹账通任核心科技伙伴，负责系统连接，并研究会把 AI 智能体与聊天机器人接入 Emma by AXA。三方在新闻稿备注中明确：合作只为便利合资格客户跨境就医，不涉及在内地招揽、推广或分销香港保险产品。",
-      "why": "客户问「内地看病能不能免垫付、直接结算」时，这条给的是可核实的官方口径：用谁的医院网络、覆盖到什么程度、流程怎么走（先查网络内医院＋预授权）。要特别注意新闻稿自己写明「不涉及内地销售香港保单」——前线不要把它讲成跨境投保的便利，也不能承诺「全内地医院通用」。",
-      "sourceLabel": "AXA 安盛香港及澳门新闻稿（美通社／PR Newswire，2026-12-21 17:20）",
-      "sourceTier": "insurer",
-      "tags": [
-        "安盛",
-        "平安健康险",
-        "金融壹账通",
-        "跨境医疗",
-        "医疗费用直付",
-        "大湾区",
-        "Emma by AXA"
-      ],
-      "themes": [
-        "health",
-        "cross-border",
-        "gba",
-        "digital"
-      ],
-      "publishedAt": "2026-12-21T17:20:00+08:00",
-      "effectiveAt": "",
-      "score": 80,
-      "originalUrl": "https://hk.prnasia.com/story/561381-2.shtml",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=axa-20261221-pahi-oneconnect-crossborder-direct-billing",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 2
-      }
-    },
-    {
       "id": "ia-cir-20261211-gl36-revised",
       "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
       "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
@@ -414,37 +412,6 @@
         "front": 2,
         "midback": 3,
         "lead": 3,
-        "cross": 1
-      }
-    },
-    {
-      "id": "hkma-20261210-base-rate-4-5-fed-hike",
-      "title": "金管局上调基本利率至 4.5%：美联储 12 月再加息 25 基点　HIBOR 五日移动平均仍为 3.14% [EN原文]",
-      "summary": "金管局 12 月 10 日按预设公式把基本利率由 4.25% 上调 25 基点至 4.5%，跟随美联储 12 月 9 日（美国时间）上调联邦基金目标区间。按公式，基本利率取「联邦基金目标区间下限加 50 基点」（4.5%）与「隔夜及 1 个月 HIBOR 五日移动平均」（3.14%）两者较高者。即银行同业拆息与基准利率之间仍有约 136 基点差距，本地资金面尚未同步收紧。",
-      "why": "联系汇率下香港利率被动跟美，但 HIBOR 没同步，说明本地资金仍偏松。对 IFA 有三条直接传导：一是保费融资的浮动利率成本继续抬升，而上半年这类业务已占新单保费 36%，惠誉 12 月 8 日才警告零售化放大会放大退保与流动性风险；二是分红险非保证利益在利率上行期更难「演示即实现」，客户会追问实现率；三是资金转做定存与短债的诱因增加，储蓄险的对话要更早介入。",
-      "sourceLabel": "香港金管局新闻稿（2026-12-10）[EN原文]",
-      "sourceTier": "official",
-      "tags": [
-        "基本利率",
-        "美联储",
-        "HIBOR",
-        "保费融资",
-        "利率风险"
-      ],
-      "themes": [
-        "interest-rate",
-        "premium-financing"
-      ],
-      "publishedAt": "2026-12-10",
-      "effectiveAt": "",
-      "score": 88,
-      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261210-base-rate-4-5-fed-hike",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
         "cross": 1
       }
     },
@@ -683,6 +650,41 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
+      }
+    },
+    {
+      "id": "legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
+      "title": "立法会《专题快讯》：三套资产管理优惠税制已修例通过　五大产业 5%／半税优惠包已提交　企业财资中心拟明年上半年引入两级制",
+      "summary": "立法会秘书处 12 月 21 日发布最新一期《专题快讯——「汇聚财富 招商引资 税制赋能香港发展」》。文件指香港 2025 年管理资产总值按年升 20% 至 42.2 万亿港元的历史高位，为全球最大跨境财富管理中心。立法会 12 月初已通过《2026 年税务（修订）（关于基金、家族投资控权工具及附带权益的优惠税制）条例草案》，扩大合资格投资类别、放宽基金及家控工具旗下特定目的实体的免税待遇、优化附带权益税制。政府 12 月另已提交《2026 年税务（修订）（订明活动的税务宽减）条例草案》，为金融、先进制造、创科研发、总部活动、物流及供应链管理五大产业提供 5% 特惠税率或半税，并计划明年上半年提交法案，为跨国企业财资中心引入「两级制」优惠。议员关注追回机制、反避税审查，以及优惠是否涵盖商业航天、量子计算等前沿产业。",
+      "why": "家办与高客客户最关心的「税」现在有官方时间表：三套制度已过、五大产业优惠包在审、财资中心两级制排在明年上半年。跟客户谈家族办公室或传承架构时，可以照这条时间线讲清楚「哪一项已经生效、哪一项还在立法」，比笼统说「香港有税务优惠」可信得多。",
+      "sourceLabel": "立法会秘书处《专题快讯》第 2026-16 期（2026-12-21 18:00 发布，政府新闻公报代发）",
+      "sourceTier": "official",
+      "tags": [
+        "家族办公室",
+        "优惠税制",
+        "附带权益",
+        "家控工具",
+        "税务宽减",
+        "企业财资中心",
+        "立法会专题快讯"
+      ],
+      "themes": [
+        "family-office",
+        "taxation",
+        "hong-kong",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-21T18:00:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.legco.gov.hk/yr2026/chinese/policy-pulse/pp2026-16-powering-hong-kongs-growth-tax-regimes-to-attract-wealth-business-and-investment.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
+        "lead": 2,
+        "cross": 2
       }
     }
   ]
