@@ -1,192 +1,197 @@
 {
- "lastCheck": "2026-12-24T18:08:00+08:00",
+ "lastCheck": "2026-12-24T21:08:00+08:00",
  "sources": {
   "ia_press": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases/",
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-24 18:08 复核：web_extract 读新闻稿列表页，24/12 新增〈Insurance Authority welcomes appointments of Non-Executive Directors〉（已入库）；政府新闻公报 15:00 同步〈政府公布保险业监管局任命〉"
+   "note": "2026-12-24 21:08 web_extract 读新闻稿列表：最新仍 24/12 保监局非执行董事任命（已入库），窗口内无新稿"
   },
   "ia_circular": {
    "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "health": "ok",
-   "note": "2026-12-24 18:08 ia-doc-watch 抓取失败（网络）；改 web_extract 读 2026 通函列表：最新仍 18/12 两份（已在库），无新增",
+   "note": "2026-12-24 21:08 web_extract 读 2026 通函列表：最新仍 18/12 两份（已在库），无新增",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）"
   },
   "hkma_press": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 复核：HKMA 列表最新仍 23/12 跨境数据验证平台（已在库），24/12 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 公报复核：19:45〈金管局节日推出新一轮防骗宣传〉（已入库）；金管局列表页最新仍 21/12"
   },
   "aia_news": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿（最新 12/22 AIA×蚂蚁健康，已在库；am730 12/24 07:30 为同稿转载）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿（最新 12/22 AIA×蚂蚁健康，已在库）"
   },
   "manulife_news": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿（新闻中心最新 12/22 李婉嘉人事任命，非重点未入库）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿（新闻中心最新 12/22 李婉嘉人事任命，非重点）"
   },
   "prudential_news": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿（最新 11/24 爱尔眼科合作，已在库）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿（最新 11/24 爱尔眼科合作，已在库）"
   },
   "axa_news": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿（最新 12/21 平安健康险跨境直付，已在库）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿（最新 12/21 平安健康险跨境直付，已在库；AAN 24/12 为同稿重报）"
   },
   "sunlife_news": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿（新闻室最新 12/14 夹心世代调查，已在库）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿（新闻室最新 12/14 夹心世代调查，已在库）"
   },
   "insurance_asia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 列表页 404 持续（warn）；搜索无窗口内香港新稿",
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 列表页 404 持续（warn）；搜索无窗口内香港新稿",
    "health": "warn"
   },
   "insurance_business": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 403 持续，未复核",
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 403 持续，未复核",
    "health": "warn"
   },
   "scmp_insurance": {
    "url": "https://www.scmp.com/topics/insurance",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 需代理，未复核；搜索无窗口内新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 需代理，未复核；搜索见 23/12 17:30 SFC 券商网络安全（证券商为主、非保险，未入库）与 24/12 AIR 重报苏黎世 38,583 人（11/20 已入库）"
   },
   "nfra": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无窗口内港险相关新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无窗口内港险相关新稿"
   },
   "family_office": {
    "url": "https://www.fstb.gov.hk/en/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无窗口内家办新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无窗口内家办新稿"
   },
   "insurtech": {
    "url": "https://www.ia.org.hk/en/aboutus/task_force/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿"
   },
   "insuranceasianews": {
    "url": "https://insuranceasianews.com/wp-json/wp/v2/posts",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:00 feed-collect：窗口 10 条、新增 0（全为已在库或非港险）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 18:00 feed-collect：窗口 10 条、新增 0"
   },
   "artemis": {
    "url": "https://www.artemis.bm/news/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 403（feed-collect 同报），未复核"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 403，未复核"
   },
   "nfra_stats": {
    "url": "https://www.nfra.gov.cn/cn/view/pages/ItemList.html",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无 12 月新统计发布"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无 12 月新统计发布"
   },
   "ia": {
    "url": "https://www.ia.org.hk/en/infocenter/press_releases.html",
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "health": "ok",
    "fallback": "ia-doc-watch.py 列表页 diff（通函+指引列表可直连抓取；新闻稿页为 JS 空壳，不解析）",
-   "note": "2026-12-24 18:08 复核：通函指引无新增；新闻稿新增 24/12 保监局非执行董事任命（已入库）"
+   "note": "2026-12-24 21:08 复核：通函指引无新增；新闻稿最新 24/12 任命（已入库）"
   },
   "hkma": {
    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 新增 19:45〈金管局节日推出新一轮防骗宣传〉（本条即来源）"
   },
   "aia": {
    "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿"
   },
   "manulife": {
    "url": "https://www.manulife.com.hk/zh-hk/individual/about/newsroom.html",
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "health": "warn",
-   "note": "2026-12-24 18:08 无新稿"
+   "note": "2026-12-24 21:08 无新稿"
   },
   "prudential": {
    "url": "https://www.prudential.com.hk/tc/about-us/newsroom/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿"
   },
   "axa": {
    "url": "https://www.axa.com.hk/zh/news-room/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿"
   },
   "sunlife": {
    "url": "https://www.sunlife.com.hk/zh-hant/about-us/newsroom/news-releases/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿"
   },
   "insuranceasia": {
    "url": "https://insuranceasia.com/rss.xml",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无新稿"
   },
   "insurancebusinessmag": {
    "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 403，未复核"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 403，未复核"
   },
   "scmp": {
    "url": "https://www.scmp.com/rss/92/feed",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 未复核；搜索无窗口内新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 未复核；搜索无窗口内港险新稿"
   },
   "fstb": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 财库局新闻公报页复核：24/12 仅〈政府公布保险业监管局任命〉（已入库）+ 会计及财务汇报局两项任命（非保险）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 财库局公报复核：窗口内无保险相关新稿"
   },
   "hkfi": {
    "url": "https://www.hkfi.org.hk/en/media-centre/press-release",
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "health": "warn",
-   "note": "2026-12-24 18:08 保联培训平台事故（文汇报 04:27、HKET 12-23 21:13 均为同事件，881903 12-23 已入库）；官网 press-release 仍 404"
+   "note": "2026-12-24 21:08 无新稿（培训平台事故同事件已入库；官网 press-release 仍 404）"
   },
   "fsc": {
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 未复核（无港险线索）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 未复核（无港险线索）"
   },
   "govhk_press": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "health": "ok",
-   "note": "2026-12-24 18:08 公报复核：24/12 稿件中保险相关仅〈政府公布保险业监管局任命〉（已入库）"
+   "note": "2026-12-24 21:08 公报复核：18:08 后稿件中保险相关仅 19:45 金管局防骗宣传（已入库）"
   },
   "insuraim": {
-   "last": "2026-12-24T18:08:00+08:00",
+   "last": "2026-12-24T21:08:00+08:00",
    "url": "https://insuraim.com/zh-HK/news",
    "health": "ok",
-   "note": "2026-12-24 18:08 未复核（短窗口）"
+   "note": "2026-12-24 21:08 未复核（短窗口）"
   },
   "hkcd": {
    "url": "https://www.hkcd.com.hk/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 商报 16:48 转保监局任命（同事件，已入库）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无窗口内新稿（16:48 保监局任命为同事件，已入库）"
   },
   "macaubusiness": {
    "url": "https://macaubusiness.com/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 无窗口内新稿"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无窗口内新稿"
   },
   "eeo": {
    "url": "https://www.eeo.com.cn/",
-   "last": "2026-12-24T18:08:00+08:00",
-   "note": "2026-12-24 18:08 首次纳入：北京商报〈黑客攻击在前，量子解密在后〉（网络保险与 PQC 迁移核保，本条即来源）"
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 无窗口内新稿"
+  },
+  "ambest": {
+   "url": "https://news.ambest.com/",
+   "last": "2026-12-24T21:08:00+08:00",
+   "note": "2026-12-24 21:08 首评宝丰保险（香港）A-／稳定（美东 12-23 11:24＝港时 12-24 00:24，已在库）"
   }
  }
 }

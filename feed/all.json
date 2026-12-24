@@ -1,9 +1,23 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-24T10:11:40Z",
-  "itemCount": 1967,
+  "generatedAt": "2026-12-24T13:13:32Z",
+  "itemCount": 1969,
   "items": [
+    {
+      "id": "hkma-20261224-anti-scam-campaign-precision-fraud",
+      "title": "金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下",
+      "sourceTier": "official",
+      "themes": [
+        "cyber",
+        "fraud",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-24T19:45:00+08:00",
+      "score": 85,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261224-anti-scam-campaign-precision-fraud",
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm"
+    },
     {
       "id": "ia-20261224-ned-appointments",
       "title": "政府委任保监局三名非执行董事　张仁良、李嘉伦、阮肇斌 12 月 28 日生效、任期三年　陈镇仁、蔡香君、吴彩玉卸任",
@@ -17,6 +31,20 @@
       "score": 85,
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-20261224-ned-appointments",
       "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261224.html"
+    },
+    {
+      "id": "ambest-20261224-paofoong-hk-initial-rating-a-minus",
+      "title": "AM Best 首评宝丰保险（香港）A- 展望稳定　上海商业银行渠道贡献约九成直保业务　综合成本率长期低于 90% [EN原文]",
+      "sourceTier": "pro",
+      "themes": [
+        "ratings",
+        "capital",
+        "distribution"
+      ],
+      "publishedAt": "2026-12-24T00:24:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ambest-20261224-paofoong-hk-initial-rating-a-minus",
+      "originalUrl": "https://news.ambest.com/pr/PressContent.aspx?altsrc=2&refnum=38260"
     },
     {
       "id": "eeo-20261223-cyber-insurance-pqc-migration-underwriting",

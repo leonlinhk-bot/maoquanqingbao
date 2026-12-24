@@ -1,9 +1,42 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-24T10:11:40Z",
+  "generatedAt": "2026-12-24T13:13:32Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "hkma-20261224-anti-scam-campaign-precision-fraud",
+      "title": "金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下",
+      "summary": "金管局 12 月 24 日 19:45 宣布推出新一轮预防「精准诈骗」公众教育：因应 11 月底以来连串资料外泄事件，即日起在雷霆 881 及叱咤 903 播出全新电台宣传声带（郑裕玲演绎如何识破冒客服、「撳 link」骗局），并推出以原创骗徒角色「嗱喳蕉」为主角的即时通讯节日贴图，同时在 Facebook、Instagram、LinkedIn 持续发放帖文。局方 12 月起已推出三集《如果世界》防骗短片，围绕精准诈骗（用外泄的姓名、会员纪录、户口资料度身订造骗局）、零信任（凡涉金钱均须循官方渠道核实）、网络安全纪律（独立密码、多重认证、核实软件来源）三大主题；重申遇可疑信息切记「唔撳、唔講、唔過數」，即使来电者能说出姓名及资料亦不代表身份属实。",
+      "why": "外泄事件密集期的官方防骗口径更新，直接对应前线最常见的场景：客户收到自称保险公司或银行的来电、短讯。三个可复述的要点是「唔撳、唔講、唔過數」、「凡涉金钱一律零信任」、改走官方渠道核实。注意这是金管局（银行监管方）的公众教育，不是保监局的新监管要求——保险业的官方口径仍是 12/2 四监管机构联合呼吁与 12/23 保监局「保持高度警觉」声明；对外引用时要说清是哪一家监管机构发出的。",
+      "sourceLabel": "香港金融管理局新闻公报〈金管局节日推出新一轮防骗宣传　多管齐下提醒市民慎防「精准诈骗」〉（2026-12-24 19:45，政府新闻公报代发）",
+      "sourceTier": "official",
+      "tags": [
+        "金管局",
+        "精准诈骗",
+        "防骗宣传",
+        "资料外泄",
+        "零信任",
+        "网络安全"
+      ],
+      "themes": [
+        "cyber",
+        "fraud",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-24T19:45:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261224-anti-scam-campaign-precision-fraud",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
     {
       "id": "ia-20261224-ned-appointments",
       "title": "政府委任保监局三名非执行董事　张仁良、李嘉伦、阮肇斌 12 月 28 日生效、任期三年　陈镇仁、蔡香君、吴彩玉卸任",
@@ -35,6 +68,39 @@
         "front": 1,
         "midback": 1,
         "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ambest-20261224-paofoong-hk-initial-rating-a-minus",
+      "title": "AM Best 首评宝丰保险（香港）A- 展望稳定　上海商业银行渠道贡献约九成直保业务　综合成本率长期低于 90% [EN原文]",
+      "summary": "AM Best 12 月 23 日（美东时间，香港时间 12 月 24 日 00:24）首次授予宝丰保险（香港）有限公司财务实力评级 A-（优秀）及长期发行人信用评级「a-」，展望稳定。宝丰为香港一般保险公司，上海商业银行（SCB）持股 60%、上海商业储蓄银行（SCSB）持股 40%，服务 SCB 客户逾 50 年，约九成直保业务经 SCB（其委任持牌保险代理机构）而来，组合集中于团体医疗、财产损坏及雇员补偿。AM Best 指其风险调整后资本（BCAR）2025 年末处最强水平、监管偿付能力远高于最低及订明要求，综合成本率长期低于 90%，2025 年净投资回报 5.4% 且连续四年改善；制约因素为资本规模有限及非评级再保资产敞口。公司拟逐步发展分入再保业务以分散组合。",
+      "why": "本地中小型银行系险企的一个评级样板：母行渠道给稳定保费、承保纪律守住综合成本率低于 90%，天花板是资本规模与再保对手质素。对前线有用的两点：判断银行渠道型保司的实力，可以看评级与母公司支持承诺（AM Best 提到 SCB 与 SCSB 已出具承诺函）；首次评级文件通常同时披露业务计划（如拟拓分入再保），可作 2027 年观察点。引用时注明这是评级机构观点，不是监管评级。",
+      "sourceLabel": "AM Best 新闻稿〈AM Best Assigns Credit Ratings to Paofoong Insurance Company (Hong Kong) Limited〉（2026-12-23 11:24 EST；Bernama 12-24 09:28 转载）",
+      "sourceTier": "pro",
+      "tags": [
+        "AM Best",
+        "宝丰保险",
+        "上海商业银行",
+        "信用评级",
+        "综合成本率",
+        "一般保险"
+      ],
+      "themes": [
+        "ratings",
+        "capital",
+        "distribution"
+      ],
+      "publishedAt": "2026-12-24T00:24:00+08:00",
+      "effectiveAt": "",
+      "score": 72,
+      "originalUrl": "https://news.ambest.com/pr/PressContent.aspx?altsrc=2&refnum=38260",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ambest-20261224-paofoong-hk-initial-rating-a-minus",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 0,
+        "midback": 1,
+        "lead": 1,
         "cross": 1
       }
     },
@@ -277,76 +343,6 @@
         "front": 2,
         "midback": 2,
         "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "rthk-20261222-gold-specie-coinsurance-pool",
-      "title": "中银集团保险牵头成立「香港黄金及贵重物品共保池」　七家险企签框架协议　2027 年 1 月 1 日运作、单一风险地址承保上限 10 亿美元",
-      "summary": "由中银集团保险牵头发起的「香港黄金及贵重物品共保池」12 月 22 日举行框架协议签约仪式，2027 年 1 月 1 日正式运作。中银集团保险与特殊风险承保机构安盛信利（AXA XL）担任联席首席承保人，联同中国太平洋保险（香港）、招商永隆保险、亚洲保险、中国太平保险（香港）及中国人民保险（香港），共七家保险机构签署框架协议。共保池单一风险地址总承保限额达 10 亿美元（约 78 亿港元），覆盖香港黄金及贵金属仓储、现金及贵重物品押运、大型珠宝制造批发等核心领域。中银集团保险称，以「本地承保能力＋国际技术标准」构建市场化共保机制，填补区域超大额黄金承保能力空白；背景是政府推进国际黄金交易中心建设、香港黄金中央清算及结算系统今年 7 月启动试运营。",
-      "why": "不是零售产品，而是香港金融基建的一块承保能力：黄金仓储、押运、珠宝批发这些「超大额、专门化」风险，以往要向国际市场找承保；现在本地有共保池。对经纪的实际意义是——2027 年起，贵金属仓储、押运、珠宝批发相关商业险询价多一条本地出路。谈的时候别说成个人可买的保险，也别把 10 亿美元讲成单个客户保额。",
-      "sourceLabel": "香港电台 RTHK（2026-12-22 16:32）；另见香港文汇报 12-23、The Standard 12-22 报道",
-      "sourceTier": "media",
-      "tags": [
-        "中银集团保险",
-        "黄金共保池",
-        "安盛信利",
-        "AXA XL",
-        "贵重物品",
-        "珠宝",
-        "承保能力"
-      ],
-      "themes": [
-        "specialty",
-        "commercial",
-        "market",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-22T16:32:00+08:00",
-      "effectiveAt": "",
-      "score": 74,
-      "originalUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882466-20261222.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=rthk-20261222-gold-specie-coinsurance-pool",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "aia-20261222-ant-health-ai-health-concierge",
-      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
-      "summary": "友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。",
-      "why": "本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。",
-      "sourceLabel": "友邦香港新闻稿（Media OutReach 转发，2026-12-22 14:25）；另见星岛头条、The Standard 同日报道",
-      "sourceTier": "insurer",
-      "tags": [
-        "友邦香港",
-        "蚂蚁健康",
-        "AI 健康管家",
-        "团体保险",
-        "AIA+",
-        "跨境医疗",
-        "增值服务"
-      ],
-      "themes": [
-        "ai",
-        "health",
-        "digital",
-        "gba"
-      ],
-      "publishedAt": "2026-12-22T14:25:00+08:00",
-      "effectiveAt": "",
-      "score": 82,
-      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
         "cross": 1
       }
     },

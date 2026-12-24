@@ -630,14 +630,14 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1967 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1967 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1969 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1969 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1967,
+    "totalItems": 1969,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 406,
+        "count": 407,
         "label": "监管一手"
       },
       {
@@ -657,7 +657,7 @@
       },
       {
         "tier": "pro",
-        "count": 546,
+        "count": 547,
         "label": "专业解读"
       },
       {
@@ -770,14 +770,14 @@
         "label": "人工智能"
       },
       {
+        "theme": "capital",
+        "count": 112,
+        "label": "capital"
+      },
+      {
         "theme": "ils",
         "count": 112,
         "label": "保险相连证券"
-      },
-      {
-        "theme": "capital",
-        "count": 111,
-        "label": "capital"
       }
     ],
     "dateRange": {
