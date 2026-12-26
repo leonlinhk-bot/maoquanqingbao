@@ -630,10 +630,10 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1972 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1972 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1973 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1973 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1972,
+    "totalItems": 1973,
     "sourceTiers": [
       {
         "tier": "official",
@@ -647,7 +647,7 @@
       },
       {
         "tier": "broker",
-        "count": 17,
+        "count": 18,
         "label": "经纪行"
       },
       {
