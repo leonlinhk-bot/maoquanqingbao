@@ -1,9 +1,37 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-26T10:08:32Z",
-  "itemCount": 1970,
+  "generatedAt": "2026-12-26T10:13:03Z",
+  "itemCount": 1972,
   "items": [
+    {
+      "id": "cnfund-20261226-chen-haolian-hk-finance-roadmap",
+      "title": "财库局副局长陈浩濂专访：上半年毛保费升约三成半、自保公司 9 家　家办 3,384 家两年增 25%　三年再引 220 家单一家办",
+      "sourceTier": "media",
+      "themes": [
+        "family-office",
+        "risk-management-hub",
+        "policy"
+      ],
+      "publishedAt": "2026-12-26T14:38:00+08:00",
+      "score": 63,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cnfund-20261226-chen-haolian-hk-finance-roadmap",
+      "originalUrl": "http://news.10jqka.com.cn/20261226/c683303518.shtml"
+    },
+    {
+      "id": "eastweek-20261226-cyber-insurance-self-protection-guide",
+      "title": "东周刊专题：私隐公署首 11 个月接 339 宗外泄通报、黑客入侵翻倍至 165 宗　拆解个人网络安全保险保额上限",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "data-breach",
+        "personal-lines"
+      ],
+      "publishedAt": "2026-12-26T12:00:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=eastweek-20261226-cyber-insurance-self-protection-guide",
+      "originalUrl": "https://eastweek.stheadline.com/finance/200127/%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%80%A3%E7%92%B0%E7%88%86-%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E8%87%AA%E3%80%8C%E4%BF%9D%E3%80%8D%E6%94%BB%E7%95%A5"
+    },
     {
       "id": "thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
       "title": "友邦香港否认客户资料被暗网放售　经调查无证据支持「300 万条客户记录出售」指控　已向警方备案　私隐公署未接外泄通报但将主动联络 [EN原文]",
