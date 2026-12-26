@@ -1,9 +1,44 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-24T13:13:32Z",
+  "generatedAt": "2026-12-26T10:08:32Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
+      "title": "友邦香港否认客户资料被暗网放售　经调查无证据支持「300 万条客户记录出售」指控　已向警方备案　私隐公署未接外泄通报但将主动联络 [EN原文]",
+      "summary": "友邦保险（香港）12 月 25 日发表声明，称经调查后未有发现任何证据支持近日网上声称其客户资料在暗网被出售的说法。事件源于网上流传一张截图，指有暗网卖家出售 300 万条属友邦香港的客户记录，据称包括客户姓名、电邮地址、出生日期、保单详情及账单资料。友邦香港确认知悉有关传言，强调经持续调查未发现证据支持指控，已就事件向警方备案并继续密切监察。个人资料私隐专员公署回覆称至今未接获涉事机构的资料外泄通报，但已知悉网上流传截图，会主动联络相关机构了解；公署并提醒市民若怀疑个人资料外泄，应即时联络相关机构及向公署查询。",
+      "why": "本周资料外泄主题的又一宗，但性质不同：AIG（12/23）、忠意（12/23）、HKFI 平台（12/23）是「已通报／已确认」的外泄，这条是「网传截图 → 公司否认」的未证实传言。前线口径要点：一是公司官方立场是「无证据支持」，别说成「已外泄」；二是私隐公署尚未接获外泄通报，处理流程仍是「主动联络了解」；三是对客户一律提示钓鱼风险（冒充保单核对的来电短讯走官方渠道），并把「外泄传言 vs 已确认外泄」分清楚，避免把苏黎世、AIG 的确认案例套到友邦头上。",
+      "sourceLabel": "The Standard（2026-12-25）〈AIA Hong Kong finds no evidence of customer data sale on dark web〉[EN原文]；中文转载：香港财商日报 wcn.com.hk（12-25 19:51）",
+      "sourceTier": "media",
+      "tags": [
+        "友邦保险",
+        "AIA 香港",
+        "资料外泄",
+        "暗网",
+        "私隐专员公署",
+        "网络保安",
+        "防钓鱼"
+      ],
+      "themes": [
+        "cyber",
+        "firm",
+        "data",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-25T19:51:00+08:00",
+      "effectiveAt": "",
+      "score": 66,
+      "originalUrl": "https://www.thestandard.com.hk/news/article/352333/AIA-Hong-Kong-finds-no-evidence-of-customer-data-sale-on-dark-web",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
     {
       "id": "hkma-20261224-anti-scam-campaign-precision-fraud",
       "title": "金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下",
@@ -312,72 +347,6 @@
       }
     },
     {
-      "id": "am730-20261223-aig-hk-data-breach-platform-restored",
-      "title": "美亚保险香港资料外泄　11 月 30 日发现未经授权存取保单资料　私隐公署 12 月 4 日接通报并展开循规审查　平台已恢复",
-      "summary": "美亚保险香港（AIG Hong Kong）12 月下旬公布，11 月 30 日发现有未经授权第三方透过公司一个网上保险平台存取部分客户资料，已即时控制事件并通报监管机构，并作预防措施暂停受影响平台；事件现已受控并完成修复，保单购买及网上服务平台恢复运作，公司正通知受影响客户。据 AAStocks 报道，私隐专员公署回覆传媒称 12 月 4 日接获该公司通报，外泄资料或包括客户姓名、身份证号码、护照号码、出生日期、地址、保单号码及保险证书号码，受影响人数仍在确认，公署已展开循规审查；报道并指受影响资料与保单有关，但不涉及财务资料。公司提醒客户留意可能用于网络钓鱼的异常通讯。",
-      "why": "同类事件第四宗，但这条时间线值得记住：11/30 发现、12/4 通报私隐公署、12 月下旬才对外公布——外泄内容含身份证、护照与保单号，正是「精准诈骗」最需要的组合。前线可照官方说的三句：事件已受控、平台已恢复、资料与保单有关但不涉财务资料；并提醒客户提防以「保单核对」为名的钓鱼。私隐公署循规审查的结果，会是同类案件的参照。",
-      "sourceLabel": "am730（2026-12-23 11:00）〈美亚保险香港资料外泄正通知受影响客户 网上平台已恢复运作〉；另见 AAStocks 12-22 20:54 报道引私隐专员公署",
-      "sourceTier": "media",
-      "tags": [
-        "美亚保险",
-        "AIG 香港",
-        "资料外泄",
-        "私隐专员公署",
-        "循规审查",
-        "保单资料",
-        "网络钓鱼"
-      ],
-      "themes": [
-        "cyber",
-        "firm",
-        "data",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-22T20:54:00+08:00",
-      "effectiveAt": "",
-      "score": 68,
-      "originalUrl": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1070673/%E7%BE%8E%E4%BA%9E%E4%BF%9D%E9%9A%AA%E9%A6%99%E6%B8%AF%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%AD%A3%E9%80%9A%E7%9F%A5%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%AE%A2%E6%88%B6-%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%B7%B2%E6%81%A2%E5%BE%A9%E9%81%8B%E4%BD%9C",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=am730-20261223-aig-hk-data-breach-platform-restored",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ia-cir-20261211-gl36-revised",
-      "title": "保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。",
-      "summary": "保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。",
-      "why": "资本口径变化会传导到产品定价、分红与万能险的权益配置；前线不必读精算细节，但要预期2027年起保司产品与分红策略微调。",
-      "sourceLabel": "保监局规管通函 2026-12-11",
-      "sourceTier": "official",
-      "tags": [
-        "GL36",
-        "RBC",
-        "资本要求",
-        "基建投资"
-      ],
-      "themes": [
-        "reg",
-        "capital",
-        "rbc"
-      ],
-      "publishedAt": "2026-12-11T09:00:00+08:00",
-      "effectiveAt": "2026-12-31",
-      "score": 92,
-      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cir-20261211-gl36-revised",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 3,
-        "lead": 3,
-        "cross": 1
-      }
-    },
-    {
       "id": "ia-cyber-testing-incident-notification-20261218",
       "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
       "summary": "12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。",
@@ -681,6 +650,41 @@
         "midback": 3,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "aia-20261222-ant-health-ai-health-concierge",
+      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
+      "summary": "友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。",
+      "why": "本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。",
+      "sourceLabel": "友邦香港新闻稿（Media OutReach 转发，2026-12-22 14:25）；另见星岛头条、The Standard 同日报道",
+      "sourceTier": "insurer",
+      "tags": [
+        "友邦香港",
+        "蚂蚁健康",
+        "AI 健康管家",
+        "团体保险",
+        "AIA+",
+        "跨境医疗",
+        "增值服务"
+      ],
+      "themes": [
+        "ai",
+        "health",
+        "digital",
+        "gba"
+      ],
+      "publishedAt": "2026-12-22T14:25:00+08:00",
+      "effectiveAt": "",
+      "score": 82,
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
       }
     }
   ]

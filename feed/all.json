@@ -1,9 +1,24 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-24T13:13:32Z",
-  "itemCount": 1969,
+  "generatedAt": "2026-12-26T10:08:32Z",
+  "itemCount": 1970,
   "items": [
+    {
+      "id": "thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
+      "title": "友邦香港否认客户资料被暗网放售　经调查无证据支持「300 万条客户记录出售」指控　已向警方备案　私隐公署未接外泄通报但将主动联络 [EN原文]",
+      "sourceTier": "media",
+      "themes": [
+        "cyber",
+        "firm",
+        "data",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-25T19:51:00+08:00",
+      "score": 66,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
+      "originalUrl": "https://www.thestandard.com.hk/news/article/352333/AIA-Hong-Kong-finds-no-evidence-of-customer-data-sale-on-dark-web"
+    },
     {
       "id": "hkma-20261224-anti-scam-campaign-precision-fraud",
       "title": "金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下",

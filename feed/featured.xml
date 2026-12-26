@@ -5,8 +5,15 @@
     <link>https://hkmaoquanqingbao.com</link>
     <description>香港保险监管与行业资讯聚合导读 · 每条可回追原文</description>
     <language>zh-Hant</language>
-    <lastBuildDate>2026-12-24T13:13:32Z</lastBuildDate>
+    <lastBuildDate>2026-12-26T10:08:32Z</lastBuildDate>
     <atom:link href="https://hkmaoquanqingbao.com/feed/featured.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>友邦香港否认客户资料被暗网放售　经调查无证据支持「300 万条客户记录出售」指控　已向警方备案　私隐公署未接外泄通报但将主动联络 [EN原文]</title>
+      <link>https://www.thestandard.com.hk/news/article/352333/AIA-Hong-Kong-finds-no-evidence-of-customer-data-sale-on-dark-web</link>
+      <guid isPermaLink="false">thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-25T19:51:00+08:00</pubDate>
+      <description><![CDATA[友邦保险（香港）12 月 25 日发表声明，称经调查后未有发现任何证据支持近日网上声称其客户资料在暗网被出售的说法。事件源于网上流传一张截图，指有暗网卖家出售 300 万条属友邦香港的客户记录，据称包括客户姓名、电邮地址、出生日期、保单详情及账单资料。友邦香港确认知悉有关传言，强调经持续调查未发现证据支持指控，已就事件向警方备案并继续密切监察。个人资料私隐专员公署回覆称至今未接获涉事机构的资料外泄通报，但已知悉网上流传截图，会主动联络相关机构了解；公署并提醒市民若怀疑个人资料外泄，应即时联络相关机构及向公署查询。<br/><br/><strong>为什么重要：</strong>本周资料外泄主题的又一宗，但性质不同：AIG（12/23）、忠意（12/23）、HKFI 平台（12/23）是「已通报／已确认」的外泄，这条是「网传截图 → 公司否认」的未证实传言。前线口径要点：一是公司官方立场是「无证据支持」，别说成「已外泄」；二是私隐公署尚未接获外泄通报，处理流程仍是「主动联络了解」；三是对客户一律提示钓鱼风险（冒充保单核对的来电短讯走官方渠道），并把「外泄传言 vs 已确认外泄」分清楚，避免把苏黎世、AIG 的确认案例套到友邦头上。]]></description>
+    </item>
     <item>
       <title>金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下</title>
       <link>https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm</link>
@@ -71,20 +78,6 @@
       <description><![CDATA[澳门商业（Macau Business）12 月 23 日报道：澳门行政长官岑浩辉在《澳门特区公报》（周三刊登）作出批示，许可设立「立桥人寿保险（澳门）股份有限公司」（Well Link Life Insurance (Macau) Company Limited），新公司须在澳门金融管理局（AMCM）批出的一般及特别条件下在澳门经营人寿保险业务。总部设于香港的立桥金融集团在澳门已全资持有立桥银行（前身为 Novo Banco Asia，2017 年收购），设七间分行；集团在大湾区业务涵盖银行、证券经纪及一般保险与人寿保险，香港的寿险子公司立桥人寿于 2019 年成立。报道指 AMCM 现时发出牌照的人寿保险公司共 13 家。<br/><br/><strong>为什么重要：</strong>澳门不是本店主场，但这条是「大湾区牌照版图」的一个样本：港资中小型集团走「先在澳门开银行、再补寿险牌照」的路径，渠道天然是银行保险。对前线的实际用途是口径——澳门与香港是两套独立监管与牌照制度（澳门 AMCM、香港保监局），保单不跨境通用、销售须当地持牌；客户问「澳门买的和香港买的有何不同」时，先分清司法管辖区再谈产品，别把两地说成一回事。]]></description>
     </item>
     <item>
-      <title>美亚保险香港资料外泄　11 月 30 日发现未经授权存取保单资料　私隐公署 12 月 4 日接通报并展开循规审查　平台已恢复</title>
-      <link>https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1070673/%E7%BE%8E%E4%BA%9E%E4%BF%9D%E9%9A%AA%E9%A6%99%E6%B8%AF%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%AD%A3%E9%80%9A%E7%9F%A5%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%AE%A2%E6%88%B6-%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%B7%B2%E6%81%A2%E5%BE%A9%E9%81%8B%E4%BD%9C</link>
-      <guid isPermaLink="false">am730-20261223-aig-hk-data-breach-platform-restored@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-22T20:54:00+08:00</pubDate>
-      <description><![CDATA[美亚保险香港（AIG Hong Kong）12 月下旬公布，11 月 30 日发现有未经授权第三方透过公司一个网上保险平台存取部分客户资料，已即时控制事件并通报监管机构，并作预防措施暂停受影响平台；事件现已受控并完成修复，保单购买及网上服务平台恢复运作，公司正通知受影响客户。据 AAStocks 报道，私隐专员公署回覆传媒称 12 月 4 日接获该公司通报，外泄资料或包括客户姓名、身份证号码、护照号码、出生日期、地址、保单号码及保险证书号码，受影响人数仍在确认，公署已展开循规审查；报道并指受影响资料与保单有关，但不涉及财务资料。公司提醒客户留意可能用于网络钓鱼的异常通讯。<br/><br/><strong>为什么重要：</strong>同类事件第四宗，但这条时间线值得记住：11/30 发现、12/4 通报私隐公署、12 月下旬才对外公布——外泄内容含身份证、护照与保单号，正是「精准诈骗」最需要的组合。前线可照官方说的三句：事件已受控、平台已恢复、资料与保单有关但不涉财务资料；并提醒客户提防以「保单核对」为名的钓鱼。私隐公署循规审查的结果，会是同类案件的参照。]]></description>
-    </item>
-    <item>
-      <title>保监局修订 GL36 估值与资本要求指引，2026-12-31 随资本规则修订生效（2026-12-11）。</title>
-      <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20261211_GL36.pdf</link>
-      <guid isPermaLink="false">ia-cir-20261211-gl36-revised@hkmaoquanqingbao</guid>
-      <pubDate>2026-12-11T09:00:00+08:00</pubDate>
-      <description><![CDATA[保监局12月11日通函发布修订版GL36（估值与资本要求），配合2026年《估值及资本规则》修订：新增合资格基建投资优惠资本处理、离岸一般再保险基金可豁免计入PCA，并更新储备与巨灾风险资本计量；2026年12月31日生效，同日废除2024年股票风险逆周期调整通函。<br/><br/><strong>为什么重要：</strong>资本口径变化会传导到产品定价、分红与万能险的权益配置；前线不必读精算细节，但要预期2027年起保司产品与分红策略微调。]]></description>
-    </item>
-    <item>
       <title>保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报</title>
       <link>https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf</link>
       <guid isPermaLink="false">ia-cyber-testing-incident-notification-20261218@hkmaoquanqingbao</guid>
@@ -146,6 +139,13 @@
       <guid isPermaLink="false">legco-20261221-policy-pulse-tax-regimes-wealth-family-offices@hkmaoquanqingbao</guid>
       <pubDate>2026-12-21T18:00:00+08:00</pubDate>
       <description><![CDATA[立法会秘书处 12 月 21 日发布最新一期《专题快讯——「汇聚财富 招商引资 税制赋能香港发展」》。文件指香港 2025 年管理资产总值按年升 20% 至 42.2 万亿港元的历史高位，为全球最大跨境财富管理中心。立法会 12 月初已通过《2026 年税务（修订）（关于基金、家族投资控权工具及附带权益的优惠税制）条例草案》，扩大合资格投资类别、放宽基金及家控工具旗下特定目的实体的免税待遇、优化附带权益税制。政府 12 月另已提交《2026 年税务（修订）（订明活动的税务宽减）条例草案》，为金融、先进制造、创科研发、总部活动、物流及供应链管理五大产业提供 5% 特惠税率或半税，并计划明年上半年提交法案，为跨国企业财资中心引入「两级制」优惠。议员关注追回机制、反避税审查，以及优惠是否涵盖商业航天、量子计算等前沿产业。<br/><br/><strong>为什么重要：</strong>家办与高客客户最关心的「税」现在有官方时间表：三套制度已过、五大产业优惠包在审、财资中心两级制排在明年上半年。跟客户谈家族办公室或传承架构时，可以照这条时间线讲清楚「哪一项已经生效、哪一项还在立法」，比笼统说「香港有税务优惠」可信得多。]]></description>
+    </item>
+    <item>
+      <title>友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊</title>
+      <link>https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/</link>
+      <guid isPermaLink="false">aia-20261222-ant-health-ai-health-concierge@hkmaoquanqingbao</guid>
+      <pubDate>2026-12-22T14:25:00+08:00</pubDate>
+      <description><![CDATA[友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。<br/><br/><strong>为什么重要：</strong>本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。]]></description>
     </item>
   </channel>
 </rss>
