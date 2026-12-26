@@ -60,17 +60,29 @@ def _ds_key():
     return None
 
 
+# Cloudflare 的拦截页有两种面貌（2026-12-25 实测）：
+#   ① JS 挑战页  → 「Just a moment...」+ challenge-platform
+#   ② 硬拦截页   → 「Attention Required! | Cloudflare」，HTTP 403，约 4.5KB
+# 只判 ① 会让 ② 的拦截页被当成正常 HTML 去解析 → 解析出 0 行 → 报「抓取失败」，
+# 且 **DS Fetch 回退分支永远走不到**（python 侧看 len>2000 就当成功）。故必须看 HTTP 码。
+CF_MARKERS = ("Just a moment", "Attention Required", "challenge-platform", "cf-error")
+
+
 def fetch_curl(url):
     """直连抓取（绕开坏掉的本机代理）。返回 HTML 或 None。"""
     r = subprocess.run(
-        ["curl", "--noproxy", "*", "-sL", "-m", "30", "-A", UA, url],
+        ["curl", "--noproxy", "*", "-sL", "-m", "30", "-A", UA,
+         "-w", "\n__HTTP__%{http_code}", url],
         capture_output=True, text=True,
     )
-    if r.returncode != 0 or not r.stdout or len(r.stdout) < 2000:
+    body, code = r.stdout or "", ""
+    if "__HTTP__" in body:
+        body, _, code = body.rpartition("\n__HTTP__")
+    if r.returncode != 0 or code.strip() != "200" or len(body) < 2000:
         return None
-    if "Just a moment" in r.stdout or "challenge-platform" in r.stdout:
+    if any(mk in body for mk in CF_MARKERS):
         return None
-    return r.stdout
+    return body
 
 
 def fetch_ds(url, tries=3):
