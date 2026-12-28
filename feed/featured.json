@@ -1,7 +1,7 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-26T11:02:30Z",
+  "generatedAt": "2026-12-28T09:28:56Z",
   "itemCount": 20,
   "items": [
     {
@@ -585,39 +585,6 @@
       }
     },
     {
-      "id": "govhk-20261213-budget-2027-28-consultation",
-      "title": "2027/28 年度《财政预算案》公众咨询 12 月 13 日展开　陈茂波：「创新，令日常变得更好」　确保五年规划与施政报告措施获财政资源",
-      "summary": "财政司司长陈茂波 12 月 13 日宣布就 2027/28 年度《财政预算案》展开公众咨询：香港今年首三季按年增长 5.1%，出口强劲，全年增长有望为五年最快，但各行业增长不均，AI 高速迭代带来机遇与就业、数据及网络安全风险。他表示会确保《香港第一个五年规划》和《施政报告》的政策措施获得相应财政资源，同时审慎理财、务实取舍，保留实力应对外围风险。市民可经 budget.gov.hk、电邮 budget@fstb.gov.hk、电话 2810 3768 等渠道提交意见。",
-      "why": "预算案咨询是家族办公室与跨境财富政策每年唯一的公开表达窗口：今年《施政报告》已提出优化单一家办与附带权益税制，业界（如德勤 11/23）已就「把保单纳入家办合资格资产清单」提出建议。对港险团队而言，这是把「保险在家族财富传承中的角色」写进政策议程的时点；咨询期内提交意见，比预算案公布后表态更有效。",
-      "sourceLabel": "香港政府新闻公报（财政司司长办公室），2026-12-13 12:00",
-      "sourceTier": "official",
-      "tags": [
-        "财政预算案",
-        "公众咨询",
-        "五年规划",
-        "家族办公室",
-        "财富管理"
-      ],
-      "themes": [
-        "budget",
-        "policy",
-        "family-office",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-13T12:00:00+08:00",
-      "effectiveAt": "",
-      "score": 85,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261213-budget-2027-28-consultation",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
       "id": "legco-20261221-policy-pulse-tax-regimes-wealth-family-offices",
       "title": "立法会《专题快讯》：三套资产管理优惠税制已修例通过　五大产业 5%／半税优惠包已提交　企业财资中心拟明年上半年引入两级制",
       "summary": "立法会秘书处 12 月 21 日发布最新一期《专题快讯——「汇聚财富 招商引资 税制赋能香港发展」》。文件指香港 2025 年管理资产总值按年升 20% 至 42.2 万亿港元的历史高位，为全球最大跨境财富管理中心。立法会 12 月初已通过《2026 年税务（修订）（关于基金、家族投资控权工具及附带权益的优惠税制）条例草案》，扩大合资格投资类别、放宽基金及家控工具旗下特定目的实体的免税待遇、优化附带权益税制。政府 12 月另已提交《2026 年税务（修订）（订明活动的税务宽减）条例草案》，为金融、先进制造、创科研发、总部活动、物流及供应链管理五大产业提供 5% 特惠税率或半税，并计划明年上半年提交法案，为跨国企业财资中心引入「两级制」优惠。议员关注追回机制、反避税审查，以及优惠是否涵盖商业航天、量子计算等前沿产业。",
@@ -685,6 +652,41 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
+      }
+    },
+    {
+      "id": "aia-20261222-ant-health-ai-health-concierge",
+      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
+      "summary": "友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。",
+      "why": "本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。",
+      "sourceLabel": "友邦香港新闻稿（Media OutReach 转发，2026-12-22 14:25）；另见星岛头条、The Standard 同日报道",
+      "sourceTier": "insurer",
+      "tags": [
+        "友邦香港",
+        "蚂蚁健康",
+        "AI 健康管家",
+        "团体保险",
+        "AIA+",
+        "跨境医疗",
+        "增值服务"
+      ],
+      "themes": [
+        "ai",
+        "health",
+        "digital",
+        "gba"
+      ],
+      "publishedAt": "2026-12-22T14:25:00+08:00",
+      "effectiveAt": "",
+      "score": 82,
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
       }
     }
   ]

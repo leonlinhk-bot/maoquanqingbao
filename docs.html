@@ -135,6 +135,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);margin:0;pad
 <script>
 const LANG = localStorage.getItem("hkii_lang") || "sc";
 document.documentElement.lang = LANG === "tc" ? "zh-Hant" : "zh-Hans";
+if (LANG === "tc") document.title = "監管文檔庫 · 貓圈兒港險情報站";
 const T = o => (o && (o[LANG] || o.sc)) || "";
 
 const UI = {

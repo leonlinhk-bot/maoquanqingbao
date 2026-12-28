@@ -6,7 +6,26 @@
 <title>Agent 接入 · 猫圈儿港险情报站</title>
 <link rel="icon" href="assets/logo-cat-64.jpg" />
 <link rel="stylesheet" href="styles.css" />
+<script>
+/* 与 docs.html / tools.html 同一逻辑：默认品牌深色，读得到就按记录来。
+   主页把主题存在 localStorage.hkii_theme（dark/light/auto）。 */
+(function(){
+  var t = "dark";
+  try{ t = localStorage.getItem("hkii_theme") || "dark"; }catch(e){ t = "dark"; }
+  if(t === "auto"){
+    t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  }
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
 <style>
+/* 独立页自带切换按钮：不依赖主页 */
+.theme-fab{position:fixed;top:16px;right:16px;z-index:99;width:38px;height:38px;
+  border-radius:50%;background:var(--bg-elev);border:1px solid var(--border);
+  color:var(--text-muted);font-size:17px;line-height:1;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:border-color .15s,color .15s}
+.theme-fab:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:640px){.theme-fab{top:10px;right:10px;width:34px;height:34px;font-size:15px}}
 /* Agent page overrides */
 body{background:var(--bg);color:var(--text);font-family:var(--font);margin:0;padding:0;line-height:1.55}
 .agent-page{max-width:920px;margin:0 auto;padding:32px 22px 80px}
@@ -111,6 +130,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);margin:0;pad
 </style>
 </head>
 <body>
+<button class="theme-fab" id="themeFab" title="切换深浅色" aria-label="切换深浅色">☀</button>
 <div class="agent-page">
 
 <a class="back-link" href="/">← 返回情报站</a>
@@ -365,5 +385,99 @@ function copyCode(btn) {
 })();
 </script>
 
+<script>
+/* 主题切换按钮：点了就地生效并存起来，主页下次打开也跟随 */
+(function(){
+  var fab = document.getElementById("themeFab");
+  if(!fab) return;
+  function sync(){
+    var cur = document.documentElement.getAttribute("data-theme");
+    fab.textContent = cur === "dark" ? "☀" : "🌙";
+    fab.title = cur === "dark" ? "切到浅色" : "切到深色";
+  }
+  sync();
+  fab.addEventListener("click", function(){
+    var cur = document.documentElement.getAttribute("data-theme");
+    var nx = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", nx);
+    try{ localStorage.setItem("hkii_theme", nx); }catch(e){}
+    sync();
+  });
+})();
+</script>
+
+<!-- tc-l10n:start -->
+<script>
+window.TC_MAP = {"1. 先读取 api.md 了解接口契约；":"1. 先讀取 api.md 瞭解接口契約；","2. 告诉我你准备写入的目录和文件清单；":"2. 告訴我你準備寫入的目錄和文件清單；","2026年Q1临时统计：长期业务新造保费...":"2026年Q1臨時統計：長期業務新造保費...","3. 不使用 sudo，不覆盖其他 Skill；":"3. 不使用 sudo，不覆蓋其他 Skill；","4. 安装完成后开新会话，问以下问题验证。":"4. 安裝完成後開新會話，問以下問題驗證。","Agent 接入 · 猫圈儿港险情报站":"Agent 接入 · 貓圈兒港險情報站","REST API · 无需注册":"REST API · 無需註冊","RSS 2.0 · 标准订阅":"RSS 2.0 · 標準訂閲","· 先看这个":"· 先看這個","— API 轮询至少间隔 60 秒，RSS 建议 30 分钟或更慢；收到 429 后按 Retry-After 退避。":"— API 輪詢至少間隔 60 秒，RSS 建議 30 分鐘或更慢；收到 429 後按 Retry-After 退避。","— v1 不删除、改名或改变既有字段类型；关键链路请自行设置缓存、重试和降级。":"— v1 不刪除、改名或改變既有字段類型；關鍵鏈路請自行設置緩存、重試和降級。","— 不改变事实本身。":"— 不改變事實本身。","— 对外发布请保留返回的 attribution/canonical。":"— 對外發布請保留返回的 attribution/canonical。","— 摘要和翻译由人工/AI 生成。引用数字、政策或原话前，请使用返回的原文 URL 复核。":"— 摘要和翻譯由人工/AI 生成。引用數字、政策或原話前，請使用返回的原文 URL 複核。","← 返回情报站":"← 返回情報站","→ 全量检索":"→ 全量檢索","→ 读":"→ 讀","→ 返回 4 份：IUL 联合通函、金管局开户管控、私隐公署跨境转移指引、大湾区标准合同":"→ 返回 4 份：IUL 聯合通函、金管局開户管控、私隱公署跨境轉移指引、大灣區標準合同","≥ 70 筛，附信源层级与原文链接":"≥ 70 篩，附信源層級與原文鏈接","● 服务正常":"● 服務正常","「佣金与转介费相关规则的时间线」":"「佣金與轉介費相關規則的時間線」","「保监局最近有没有关于网络安全的通函？要求做什么？」":"「保監局最近有沒有關於網絡安全的通函？要求做什麼？」","「过去 24 小时港险监管最重要的 5 件事？」":"「過去 24 小時港險監管最重要的 5 件事？」","「高客跨境这块有哪些监管文件要遵守？」":"「高客跨境這塊有哪些監管文件要遵守？」","与中文标题是我们的导读，非监管原文——引用时请注明这一层。":"與中文標題是我們的導讀，非監管原文——引用時請註明這一層。","两个端点，返回结构化 JSON。适合 Agent、脚本或前端直接调用。":"兩個端點，返回結構化 JSON。適合 Agent、腳本或前端直接調用。","为什么用这里的数据，而不是自己去抓监管网站":"為什麼用這裏的數據，而不是自己去抓監管網站","你可以随时验证我们":"你可以隨時驗證我們","保留来源和 canonical":"保留來源和 canonical","保监局站点有 Cloudflare 挑战，程序化抓取常被拦（我们实测 403 整周）。这里的抓取链路已解决并通过每日跑批验证。":"保監局站點有 Cloudflare 挑戰，程序化抓取常被攔（我們實測 403 整週）。這裏的抓取鏈路已解決並通過每日跑批驗證。","全量索引（id、标题、日期、信源、链接）":"全量索引（id、標題、日期、信源、鏈接）","公开可读，不等于可以忽略来源":"公開可讀，不等於可以忽略來源","兼容所有 RSS 阅读器（Feedly、Inoreader、Slack/RSS 机器人等）。":"兼容所有 RSS 閲讀器（Feedly、Inoreader、Slack/RSS 機器人等）。","切到浅色":"切到淺色","切换深浅色":"切換深淺色","加载中…":"加載中…","匿名只读":"匿名只讀","原生支持过去 24 小时 / 最近 7 天 / 角色过滤 / 首次 snapshot + 增量 changes":"原生支持過去 24 小時 / 最近 7 天 / 角色過濾 / 首次 snapshot + 增量 changes","原站会挡住你":"原站會擋住你","只有这里标了「要做什么」":"只有這裏標了「要做什麼」","只能当线索，须回原文核实。":"只能當線索，須回原文核實。","可以这样问（附预期返回）":"可以這樣問（附預期返回）","可溯源情报源":"可溯源情報源","回答注明\"过去 24 小时\"、给出 5 条中文摘要（当天不足就如实说明），标题链接到情报站阅读页。":"回答註明\"過去 24 小時\"、給出 5 條中文摘要（當天不足就如實説明），標題鏈接到情報站閲讀頁。","复制":"複製","复制失败，请手动复制":"複製失敗，請手動複製","多数 Agent 只在会话开始时扫描 Skill。装好后开新窗或重启。":"多數 Agent 只在會話開始時掃描 Skill。裝好後開新窗或重啓。","审阅并安装":"審閲並安裝","导读摘要 120-200 字":"導讀摘要 120-200 字","已复制":"已複製","开个新会话":"開個新會話","成功的样子":"成功的樣子","把当前全部精选同步到本地，以后只接收变化。":"把當前全部精選同步到本地，以後只接收變化。","按频率合同调用":"按頻率合同調用","排序；已取代的会标":"排序；已取代的會標","接入文档":"接入文檔","推荐理由":"推薦理由","数据窗口":"數據窗口","文档库每条带":"文檔庫每條帶","最近一周最值得关注的 5 条港险资讯是什么？":"最近一週最值得關注的 5 條港險資訊是什麼？","本站阅读页":"本站閲讀頁","权威原文链接":"權威原文鏈接","条":"條","条导读。每日 18:00 自动更新，feed 同步刷新。":"條導讀。每日 18:00 自動更新，feed 同步刷新。","条数":"條數","每条都保留":"每條都保留","溯源规则":"溯源規則","现在港险圈最热的监管事件是什么？":"現在港險圈最熱的監管事件是什麼？","监管文档端点":"監管文檔端點","监管通函是 PDF，且正文常不在主文件而藏在 Annex 附件（一份查察通函的实质内容有 1,776 行）。这里已提取并结构化。":"監管通函是 PDF，且正文常不在主文件而藏在 Annex 附件（一份查察通函的實質內容有 1,776 行）。這裏已提取並結構化。","看到时间窗、中文摘要和站内链接，就算接上了。":"看到時間窗、中文摘要和站內鏈接，就算接上了。","稳定契约，不承诺 SLA":"穩定契約，不承諾 SLA","端点":"端點","类型":"類型","精选条目（含摘要、理由、角色动作、原文链接）":"精選條目（含摘要、理由、角色動作、原文鏈接）","给我今天的港险精选，只看中后台合规视角。":"給我今天的港險精選，只看中後台合規視角。","装一次，之后直接用中文问":"裝一次，之後直接用中文問","装好后能直接这样问":"裝好後能直接這樣問","角色切片仅改变排序与动作卡":"角色切片僅改變排序與動作卡","订阅地址直接填入 RSS 阅读器即可。推荐刷新频率 ≥30 分钟。收到 429 按 Retry-After 退避。":"訂閲地址直接填入 RSS 閲讀器即可。推薦刷新頻率 ≥30 分鐘。收到 429 按 Retry-After 退避。","让 Agent 先说明来源和目标目录，再写入。完整包包含":"讓 Agent 先説明來源和目標目錄，再寫入。完整包包含","让 Agent 直接使用猫圈儿情报站":"讓 Agent 直接使用貓圈兒情報站","说明":"説明","请先检查并安装 猫圈儿港险情报站 Skill：":"請先檢查並安裝 貓圈兒港險情報站 Skill：","过去 24 小时港险监管与产品最重要的 5 件事？":"過去 24 小時港險監管與產品最重要的 5 件事？","这几项原站没有":"這幾項原站沒有","适合 Claude Code、Codex、Hermes 等支持 Agent Skills 的工具。":"適合 Claude Code、Codex、Hermes 等支持 Agent Skills 的工具。","重要事实回原文核对":"重要事實回原文核對","问一句验证":"問一句驗證","香港保险监管的":"香港保險監管的","（verified/pending）。三个字段配合就能判断该不该引。":"（verified/pending）。三個字段配合就能判斷該不該引。","（权威原文）+":"（權威原文）+","（要做什么）、适用场景、半衰期、是否已被取代、四类角色影响强度。":"（要做什麼）、適用場景、半衰期、是否已被取代、四類角色影響強度。","，是我们做的导读。":"，是我們做的導讀。","：六项内控清单、对照 GL20、CISP 情报平台、原文 PDF 链接":"：六項內控清單、對照 GL20、CISP 情報平台、原文 PDF 鏈接","：本库截至":"：本庫截至","：每条都带原文链接、信源层级与核验状态，已结构化到 Agent 可一次读懂的粒度。匿名只读、无需 API Key。":"：每條都帶原文鏈接、信源層級與核驗狀態，已結構化到 Agent 可一次讀懂的粒度。匿名只讀、無需 API Key。"};
+window.TC_CHAR = {"与": "與", "业": "業", "两": "兩", "个": "個", "临": "臨", "为": "為", "么": "麼", "于": "於", "产": "產", "仅": "僅", "们": "們", "会": "會", "佣": "傭", "儿": "兒", "关": "關", "内": "內", "册": "冊", "写": "寫", "决": "決", "准": "準", "几": "幾", "则": "則", "删": "刪", "务": "務", "动": "動", "区": "區", "单": "單", "发": "發", "变": "變", "后": "後", "启": "啓", "响": "響", "场": "場", "块": "塊", "备": "備", "复": "復", "实": "實", "审": "審", "对": "對", "导": "導", "层": "層", "带": "帶", "并": "並", "库": "庫", "开": "開", "强": "強", "当": "當", "录": "錄", "态": "態", "战": "戰", "扫": "掃", "报": "報", "拦": "攔", "挡": "擋", "换": "換", "据": "據", "数": "數", "断": "斷", "无": "無", "时": "時", "机": "機", "权": "權", "条": "條", "来": "來", "构": "構", "标": "標", "样": "樣", "档": "檔", "检": "檢", "没": "沒", "浅": "淺", "测": "測", "湾": "灣", "滤": "濾", "点": "點", "热": "熱", "状": "狀", "独": "獨", "猫": "貓", "现": "現", "监": "監", "盖": "蓋", "稳": "穩", "筛": "篩", "类": "類", "约": "約", "级": "級", "线": "線", "结": "結", "给": "給", "络": "絡", "统": "統", "缓": "緩", "网": "網", "联": "聯", "脚": "腳", "荐": "薦", "装": "裝", "规": "規", "视": "視", "计": "計", "订": "訂", "让": "讓", "议": "議", "讯": "訊", "设": "設", "证": "證", "诉": "訴", "译": "譯", "试": "試", "话": "話", "询": "詢", "该": "該", "说": "説", "请": "請", "诺": "諾", "读": "讀", "调": "調", "质": "質", "费": "費", "资": "資", "赖": "賴", "转": "轉", "轮": "輪", "载": "載", "过": "過", "这": "這", "适": "適", "选": "選", "里": "裏", "钟": "鍾", "钮": "鈕", "链": "鏈", "键": "鍵", "长": "長", "问": "問", "间": "間", "阅": "閲", "险": "險", "随": "隨", "隐": "隱", "页": "頁", "项": "項", "须": "須", "预": "預", "频": "頻", "题": "題", "验": "驗"};
+</script>
+<script>
+/* 繁體模式：按 localStorage.hkii_lang（与 docs.html 同一口径）把简中文本换成繁体。
+   映射表由 scripts/build-tc-l10n.py 用 opencc s2hk 生成，勿手改。 */
+(function(){
+  var L = "sc";
+  try{ L = localStorage.getItem("hkii_lang") || "sc"; }catch(e){}
+  document.documentElement.lang = L === "tc" ? "zh-Hant" : "zh-Hans";
+  if(L !== "tc") return;
+  var M = window.TC_MAP || {}, CH = window.TC_CHAR || {};
+  function byChar(s){
+    return s.replace(/[\u4e00-\u9fff]/g, function(c){ return CH[c] || c; });
+  }
+  function cv(s){
+    if(!s) return s;
+    var k = String(s).trim();
+    if(!k) return s;
+    var v = M[k];
+    if(v != null) return String(s).replace(k, v);
+    return byChar(String(s));
+  }
+  function walk(root){
+    if(!root || root.nodeType !== 1) return;
+    var it = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, list = [];
+    while((n = it.nextNode())){
+      var p = n.parentNode && n.parentNode.nodeName;
+      if(p === "SCRIPT" || p === "STYLE") continue;
+      if(!HAN_RE.test(n.nodeValue || "")) continue;
+      list.push(n);
+    }
+    list.forEach(function(t){ var x = cv(t.nodeValue); if(x !== t.nodeValue) t.nodeValue = x; });
+    if(root.querySelectorAll){
+      root.querySelectorAll("[placeholder],[title],[aria-label],[alt]").forEach(function(el){
+        ["placeholder","title","aria-label","alt"].forEach(function(a){
+          var v = el.getAttribute(a);
+          if(!v) return;
+          var x = cv(v);
+          if(x !== v) el.setAttribute(a, x);
+        });
+      });
+    }
+  }
+  var HAN_RE = /[\u4e00-\u9fff]/;
+  if(document.title) document.title = cv(document.title);
+  walk(document.body);
+  // 动态回填（feed 条数等）之后再转一次
+  new MutationObserver(function(ms){
+    ms.forEach(function(m){
+      if(m.type === "childList"){
+        m.addedNodes.forEach(function(nd){
+          if(nd.nodeType === 1) walk(nd);
+          else if(nd.nodeType === 3){
+            if(HAN_RE.test(nd.nodeValue || "")){
+              var x = cv(nd.nodeValue);
+              if(x !== nd.nodeValue) nd.nodeValue = x;
+            }
+          }
+        });
+      } else if(m.type === "characterData"){
+        if(HAN_RE.test(m.target.nodeValue || "")){
+          var x = cv(m.target.nodeValue);
+          if(x !== m.target.nodeValue) m.target.nodeValue = x;
+        }
+      }
+    });
+  }).observe(document.body, {childList:true, subtree:true, characterData:true});
+})();
+</script>
+<!-- tc-l10n:end -->
 </body>
 </html>
