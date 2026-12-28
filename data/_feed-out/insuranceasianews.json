@@ -1,32 +1,11 @@
 {
  "source": "insuranceasianews",
  "source_label": "InsuranceAsia News · 香港",
- "fetched_at": "2026-12-28T12:00:15.802739+08:00",
+ "fetched_at": "2026-12-28T18:00:52.937613+08:00",
  "feed_url": "https://insuranceasianews.com/country/hong-kong/feed/",
  "feed_window": 10,
  "entries_fingerprint": "sha256:bd231f5d29549c6e85d8732e7caa6783",
- "new_count": 2,
+ "new_count": 0,
  "filtered_out": 0,
- "items": [
-  {
-   "id": "236551",
-   "title": "Tammy Siu joins Sompo Hong Kong as casualty underwriter",
-   "url": "https://insuranceasianews.com/tammy-siu-joins-sompo-hong-kong-as-casualty-underwriter/",
-   "published": "Mon, 28 Dec 2026 03:48:06 +0000",
-   "published_hkt": "2026-12-28T11:48:06+08:00",
-   "summary": "She was most recently with QBE Asia for just over three and a half years as a corporate liability underwriter.",
-   "author": null,
-   "paywalled": true
-  },
-  {
-   "id": "236542",
-   "title": "Gallagher Re names April Chunhong Li as South China lead",
-   "url": "https://insuranceasianews.com/gallagher-re-names-april-chunhong-li-as-south-china-lead/",
-   "published": "Mon, 28 Dec 2026 02:19:25 +0000",
-   "published_hkt": "2026-12-28T10:19:25+08:00",
-   "summary": "Li, who was most recently a senior property underwriter at HDI Global, brings prior experience from Allianz, Zurich, Bank of China, Guy Carpenter and Sompo.",
-   "author": null,
-   "paywalled": true
-  }
- ]
+ "items": []
 }

@@ -1,9 +1,67 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-28T09:28:56Z",
-  "itemCount": 1973,
+  "generatedAt": "2026-12-28T10:12:37Z",
+  "itemCount": 1977,
   "items": [
+    {
+      "id": "10jqka-20261228-manulife-supra-national-bond-fund",
+      "title": "宏利投资在港推「超国家债券基金」　指定派息类别年化 6% 每月派息（不保证）　2027 年 1 月 14 日起恒生独家分销三个月",
+      "sourceTier": "media",
+      "themes": [
+        "fund",
+        "manulife",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-28T12:46:00+08:00",
+      "score": 60,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=10jqka-20261228-manulife-supra-national-bond-fund",
+      "originalUrl": "https://news.10jqka.com.cn/20261228/c683325854.shtml"
+    },
+    {
+      "id": "wenweipo-20261228-gen-z-insurance-mindset",
+      "title": "文汇报专栏：Z 世代重写保险配置　医保用垫底费、重疾按预算选纯危疾、储蓄转短供款弹性　人寿待供楼或成家庭支柱才买定期",
+      "sourceTier": "media",
+      "themes": [
+        "gen-z",
+        "personal-lines",
+        "suitability"
+      ],
+      "publishedAt": "2026-12-28T04:06:00+08:00",
+      "score": 60,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=wenweipo-20261228-gen-z-insurance-mindset",
+      "originalUrl": "https://www.wenweipo.com/a/202612/28/AP6b316fd6e4b0ab208cddd5b2.html"
+    },
+    {
+      "id": "fstb-20261228-xu-zhengyu-blog-captive-pcc-review",
+      "title": "财库局局长许正宇网志：今年再批 3 家专属自保公司、总数增至 9 家　续研「受保护单元公司」降低自保与 ILS 发行成本",
+      "sourceTier": "official",
+      "themes": [
+        "captive",
+        "ils",
+        "pcc",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-28",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fstb-20261228-xu-zhengyu-blog-captive-pcc-review",
+      "originalUrl": "https://www.fstb.gov.hk/tc/blog/blog281226.htm"
+    },
+    {
+      "id": "tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
+      "title": "大公报专访保监局刘中健：亚洲九成灾害损失未受保　香港以 ILS、气候建模与 PCC 建「区域气候风险定价枢纽」　已促成 8 宗 ILS 发行",
+      "sourceTier": "media",
+      "themes": [
+        "climate",
+        "ils",
+        "pcc",
+        "catastrophe"
+      ],
+      "publishedAt": "2026-12-27T04:21:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
+      "originalUrl": "https://epaper.tkww.hk/a/202612/27/AP6b3021e3e4b0c7e15e21bdae.html"
+    },
     {
       "id": "taoyuen-arta-techfin-family-office-20261214",
       "title": "滔元保险与裕承科金（00279.HK）签战略合作：把「保险＋家族办公室」做成一条服务线",

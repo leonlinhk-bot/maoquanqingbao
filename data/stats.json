@@ -630,14 +630,14 @@
       "tc": "情報密度"
     },
     "subtitle": {
-      "sc": "自动从 1973 条资讯聚合 · sourceKey 标准化完成",
-      "tc": "自動從 1973 條資訊聚合 · sourceKey 標準化完成"
+      "sc": "自动从 1977 条资讯聚合 · sourceKey 标准化完成",
+      "tc": "自動從 1977 條資訊聚合 · sourceKey 標準化完成"
     },
-    "totalItems": 1973,
+    "totalItems": 1977,
     "sourceTiers": [
       {
         "tier": "official",
-        "count": 407,
+        "count": 408,
         "label": "监管一手"
       },
       {
@@ -652,7 +652,7 @@
       },
       {
         "tier": "media",
-        "count": 759,
+        "count": 762,
         "label": "媒体报道"
       },
       {
@@ -765,6 +765,11 @@
         "label": "保司"
       },
       {
+        "theme": "ils",
+        "count": 114,
+        "label": "保险相连证券"
+      },
+      {
         "theme": "ai",
         "count": 114,
         "label": "人工智能"
@@ -773,16 +778,11 @@
         "theme": "capital",
         "count": 112,
         "label": "capital"
-      },
-      {
-        "theme": "ils",
-        "count": 112,
-        "label": "保险相连证券"
       }
     ],
     "dateRange": {
-      "sc": "2013-03-05 ~ 2026-12-26",
-      "tc": "2013-03-05 ~ 2026-12-26"
+      "sc": "2013-03-05 ~ 2026-12-28",
+      "tc": "2013-03-05 ~ 2026-12-28"
     }
   },
   "marketData": {

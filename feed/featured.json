@@ -1,9 +1,152 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-28T09:28:56Z",
+  "generatedAt": "2026-12-28T10:12:37Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "10jqka-20261228-manulife-supra-national-bond-fund",
+      "title": "宏利投资在港推「超国家债券基金」　指定派息类别年化 6% 每月派息（不保证）　2027 年 1 月 14 日起恒生独家分销三个月",
+      "summary": "同花顺 7x24 快讯 12 月 28 日 12:46：宏利投资在香港推出「宏利环球基金—超国家债券基金」，主要投资世界银行、国际金融公司等超国家及超国家相关机构发行或担保的债券，旨在争取收益并分散风险。基金指定派息股份类别按固定年化派息率 6% 提供每月派息（并不保证）。首次认购期已于 2026 年 12 月 14 日开始；2027 年 1 月 14 日起由恒生银行独家分销三个月，其后基金仍继续供投资者认购。",
+      "why": "客户若在银行渠道被推荐「超国家债基金」，这里有一个可核对的事实底：发行／担保方是世界银行、国际金融公司一类超国家机构。三个必须讲清的界线：① 6% 是「指定派息类别的固定年化派息率」且并不保证，派息可能从本金支付，不等于回报率；② 基金不是保险产品，不能与保单／储蓄险混谈；③ 单一来源（同花顺快讯），未核宏利官方新闻稿，故标 pending。",
+      "sourceLabel": "同花顺 7x24 快讯〈宏利投资在香港推出超国家债券基金 首次认购期已开始〉（2026-12-28 12:46）",
+      "sourceTier": "media",
+      "tags": [
+        "宏利投资",
+        "超国家债券基金",
+        "恒生银行",
+        "派息基金",
+        "宏利环球基金",
+        "世界银行"
+      ],
+      "themes": [
+        "fund",
+        "manulife",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-28T12:46:00+08:00",
+      "effectiveAt": "",
+      "score": 60,
+      "originalUrl": "https://news.10jqka.com.cn/20261228/c683325854.shtml",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=10jqka-20261228-manulife-supra-national-bond-fund",
+      "verifyStatus": "pending",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 0
+      }
+    },
+    {
+      "id": "wenweipo-20261228-gen-z-insurance-mindset",
+      "title": "文汇报专栏：Z 世代重写保险配置　医保用垫底费、重疾按预算选纯危疾、储蓄转短供款弹性　人寿待供楼或成家庭支柱才买定期",
+      "summary": "《香港文汇报》12 月 28 日财经版专栏（光大证券国际产品开发及零售研究部）指，Z 世代（1997 至 2012 年出生）陆续成为职场中坚，保险配置出现四项倾向：① 医疗保障敢用自负额（垫底费）——趁年轻健康先买自愿医保或个人医疗计划，在职时以团体医保应付一般开支、个人计划选较高垫底费降保费，避免保障重叠；② 危疾按预算与需要选——预算有限选保费较低、保障年期集中的纯危疾产品，收入较稳定才考虑多重赔付的终身危疾；③ 储蓄产品由长期锁定转向弹性——分红储蓄设红利锁定、保单分拆、更换受保人、较短供款期，提醒部分回报并非保证、提早退保可能损失；④ 人寿按责任配置——未供楼、父母有基本退休保障者不盲目追高保额，先处理医疗与危疾，待有按揭或成为家庭主要收入来源才考虑定期人寿。文章注明属作者个人意见，不代表报社立场。",
+      "why": "对前线最实用的是「怎么跟 20–35 岁客户开口」的顺序：先医疗（善用垫底费）、再危疾（按预算取舍）、储蓄只讲弹性、人寿等有负债才谈。这套顺序与近年公司主推「一开口就终身人寿／大额储蓄」的旧话术相反，可用来对齐新人培训。注意：文章为券商研究部专栏、非监管或保司口径，「垫底费／纯危疾」的取舍须以具体产品条款为准。",
+      "sourceLabel": "《香港文汇报》财经〈【基金投资】Gen Z 理财观改写保险市场规则〉（2026-12-28 04:06，光大证券国际产品开发及零售研究部）",
+      "sourceTier": "media",
+      "tags": [
+        "Z世代",
+        "年轻客",
+        "自愿医保",
+        "垫底费",
+        "纯危疾",
+        "分红储蓄",
+        "保单分拆",
+        "定期人寿",
+        "文汇报"
+      ],
+      "themes": [
+        "gen-z",
+        "personal-lines",
+        "suitability"
+      ],
+      "publishedAt": "2026-12-28T04:06:00+08:00",
+      "effectiveAt": "",
+      "score": 60,
+      "originalUrl": "https://www.wenweipo.com/a/202612/28/AP6b316fd6e4b0ab208cddd5b2.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=wenweipo-20261228-gen-z-insurance-mindset",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 0
+      }
+    },
+    {
+      "id": "fstb-20261228-xu-zhengyu-blog-captive-pcc-review",
+      "title": "财库局局长许正宇网志：今年再批 3 家专属自保公司、总数增至 9 家　续研「受保护单元公司」降低自保与 ILS 发行成本",
+      "summary": "财库局局长许正宇 12 月 28 日发表网志《在变局中做国家与世界之间的可信桥梁：2026 年回顾与 2027 年展望》。风险管理部分：今年再有三家专属自保保险公司获批，总数增至九家；政府正研究引入「受保护单元公司」（PCC），以降低设立自保公司和发行保险相连证券（ILS）的成本，让香港成为国家和跨国企业分散及转移风险的枢纽。网志其他重点：黄金中央清算及结算系统明年首季正式启用、下半年计划推出人民币计价实物交割黄金期货；首三季点心债占本港上市债券总发行额 38%，首次超越美元债；12 月 9 日立法会通过基金／单一家族办公室／附带权益优惠税制修订；金管局已发出两张稳定币发行人牌照；亚投行筹备在港设办公室。",
+      "why": "今年风险管理政策的官方年度小结，两个可以直接引用的数字与方向：① 专属自保公司今年 +3、总数 9 家；② PCC 研究写入局长网志，说明方向未变，2027 年仍是「降低自保／ILS 成本」的政策窗口。对高净值与企业客户讲「香港是国际风险管理中心」，这是最权威的一段。注意：网志未给 PCC 立法时间表，不可向客户承诺时间点。",
+      "sourceLabel": "财库局〈财库论网志〉：许正宇〈在变局中做国家与世界之间的可信桥梁：2026 年回顾与 2027 年展望〉（2026-12-28）",
+      "sourceTier": "official",
+      "tags": [
+        "许正宇",
+        "财库局",
+        "专属自保",
+        "自保公司",
+        "受保护单元公司",
+        "PCC",
+        "保险相连证券",
+        "ILS",
+        "网志"
+      ],
+      "themes": [
+        "captive",
+        "ils",
+        "pcc",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-28",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.fstb.gov.hk/tc/blog/blog281226.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fstb-20261228-xu-zhengyu-blog-captive-pcc-review",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
+      "title": "大公报专访保监局刘中健：亚洲九成灾害损失未受保　香港以 ILS、气候建模与 PCC 建「区域气候风险定价枢纽」　已促成 8 宗 ILS 发行",
+      "summary": "《大公报》12 月 27 日（A22 经济）刊出保监局执行董事（政策及法规）刘中健专访（记者邵淑芬）：内地自然灾害直接经济损失达 2,416 亿元人民币，单靠公共财政承担灾后复原不可持续。可用的工具包括保险相连证券（ILS）生态圈、海事保险、2025 年成立的航运专项风险池、即将营运的香港船东互保协会，以及推动内地企业在港设专属自保公司。自 2021 年专属规管制度与资助先导计划以来，香港已促成 8 宗 ILS 发行，今年 10 月迎来人保财险首宗「侧挂车」（1,200 万美元，承保内地海上风电保险业务）；当局正研究引入「受保护单元公司」（PCC）降低发行成本，并检视合资格投资者定义，资助计划延长至 2028 年。气候保险实验室与保联、科大合作，以两场超强台风的本地理赔数据搭建风险平台与灾害地图。刘中健亦指 ILS 承保风险目前集中于欧美，亚洲巨灾产品空间大。",
+      "why": "这条是「未来几年香港保险增量在哪」的监管口径：ILS＋专属自保＋PCC＋气候风险池，全部挂在「国际风险管理中心」定位上。同一日财库局局长网志也写了 PCC（见本批第 1 条）——两处对读，可以确认这是政府跨局的一致方向，不是单次表态。可对高净值／企业客户讲「香港除了卖保单还在建风险转移基础设施」。避坑：PCC、合资格投资者定义均属研究阶段，时间表未定，不要向客户承诺。",
+      "sourceLabel": "《大公报》A22 经济〈恶劣天气趋频密 经济损失巨大　亚洲九成灾害未受保　港拓绿色融资机遇大〉（2026-12-27 04:21，记者邵淑芬）",
+      "sourceTier": "media",
+      "tags": [
+        "保监局",
+        "刘中健",
+        "保险相连证券",
+        "ILS",
+        "巨灾债券",
+        "侧挂车",
+        "受保护单元公司",
+        "气候保险实验室",
+        "大公报"
+      ],
+      "themes": [
+        "climate",
+        "ils",
+        "pcc",
+        "catastrophe"
+      ],
+      "publishedAt": "2026-12-27T04:21:00+08:00",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://epaper.tkww.hk/a/202612/27/AP6b3021e3e4b0c7e15e21bdae.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 2,
+        "cross": 1
+      }
+    },
     {
       "id": "cnfund-20261226-chen-haolian-hk-finance-roadmap",
       "title": "财库局副局长陈浩濂专访：上半年毛保费升约三成半、自保公司 9 家　家办 3,384 家两年增 25%　三年再引 220 家单一家办",
@@ -208,71 +351,36 @@
       }
     },
     {
-      "id": "eeo-20261223-cyber-insurance-pqc-migration-underwriting",
-      "title": "网络保险兜得住吗：保险业初步估算约 10 万人资料外泄　加密险商指续保已开始追问「后量子密码迁移」进度、短期只作核保筛选",
-      "summary": "北京商报（经济观察网 12 月 23 日 23:26 载）梳理：12 月以来本港金融业密集遭网络安全事件，保险业初步估算受影响人数约 10 万人，同期间金管局成立量子金融专家小组并把 PQC 工具包开放授权予保险公司及经纪行。文章指出主流网络安全保险围绕「第一方损失（数据恢复、营业中断、勒索、应急处置）」与「第三方责任（客户索赔、监管罚款、法律与公关）」构建；因攻击已穿透至个人账户，个人端产品仍多限于支付账户盗损与信息泄露维权。加密险商 Relm 指保险机构已开始询问企业的后量子密码迁移计划，预计续保或新投保时「董事会是否讨论过迁移、有无可追踪进度」会成为审核敏感项；但业内认为迁移期风险短期更适合作为核保筛选与治理要求，而非独立承保标的。",
-      "why": "给企业的网络安全保险讨论提供了一个可引用的框架：保什么（第一方／第三方）、不保什么（受害人主动转账被骗通常除外）、以及核保端最新的问法（董事会层面 PQC 迁移有无进度）。对前线更像「企业风险/员工福利」话题的弹药，而不是个人保单卖点；引用时务必把「约 10 万人」标注为媒体估算的初步数字。",
-      "sourceLabel": "北京商报〈黑客攻击在前，量子解密在后，保险能兜住哪些损失〉（记者胡永新、李秀梅）；经济观察网 2026-12-23 23:26 转载",
-      "sourceTier": "media",
+      "id": "ia-cyber-testing-incident-notification-20261218",
+      "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
+      "summary": "12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。",
+      "why": "这是11月20日《强化网络韧性》通函的下一步：上一份讲「对照GL20逐项自查」，这一份直接给出时限与频次——24小时通报、14天根因报告、高危险企每周扫描。对经纪的含义是保司的问询与安全评估会更快更硬，第三方接口与系统供应商的资料要求也会加码。",
+      "sourceLabel": "保监局规管通函 2026-12-18",
+      "sourceTier": "official",
       "tags": [
-        "网络安全保险",
-        "后量子密码",
-        "PQC",
-        "资料外泄",
-        "核保",
-        "金管局"
+        "网络保安",
+        "渗透测试",
+        "事故通报",
+        "漏洞扫描",
+        "GL20",
+        "CRAF"
       ],
       "themes": [
+        "reg",
         "cyber",
-        "insurtech",
-        "hong-kong",
-        "pricing"
-      ],
-      "publishedAt": "2026-12-23T23:26:00+08:00",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://www.eeo.com.cn/2026/1223/1137515.shtml",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=eeo-20261223-cyber-insurance-pqc-migration-underwriting",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "stheadline-20261223-generali-hk-bravo-unauthorized-access",
-      "title": "香港忠意保险网上平台遭未经授权存取　BRAVO 及 GenBRAVO 暂停　已通报监管并报警　未交代受影响人数与资料类别",
-      "summary": "香港忠意保险（Generali Hong Kong）12 月 23 日公布，近日发现一宗涉及网上平台的资讯安全事件，部分人士的客户资料曾被未经授权存取。公司称已立即采取措施控制事件、阻止进一步存取并加强受影响系统保安；为审慎起见，部分平台（包括 BRAVO 及 GenBRAVO）已暂时停用。公司已按相关规定通报监管机构，并向香港警务处报案，正联络受影响人士告知情况及可采取的预防措施。公司强调业务及保单服务运作如常、现有保单权益及保障不受影响，且不会透过电话、短讯或电邮要求客户提供密码或一次性密码。香港资讯科技商会荣誉会长方保侨认为停用平台有助控制风险，但通告未交代受影响人数及资料类别，建议调查有进展后尽快补充并逐一通知客户。",
-      "why": "本周第三家披露同类事件（另见保联培训平台、美亚保险）。对前线最实用的三句官方口径：已通报监管与警方、公司不会索要密码或 OTP、保单权益与服务不受影响。同时要提醒客户：圣诞假期正是「假冒保险公司」诈骗高峰，凡要求点链接、补证件、付款的一律走官方热线核实。",
-      "sourceLabel": "星岛头条（2026-12-23 16:58）〈香港忠意保险遭未经授权存取 部分平台暂时停用〉；引香港忠意保险通告",
-      "sourceTier": "media",
-      "tags": [
-        "忠意保险",
-        "Generali",
-        "资料外泄",
-        "BRAVO",
-        "GenBRAVO",
-        "网络安全事件",
-        "平台停用"
-      ],
-      "themes": [
-        "cyber",
-        "firm",
-        "data",
+        "compliance",
         "hong-kong"
       ],
-      "publishedAt": "2026-12-23T16:58:00+08:00",
+      "publishedAt": "2026-12-18T09:00:00+08:00",
       "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://www.stheadline.com/society/3651200/%E9%A6%99%E6%B8%AF%E5%BF%A0%E6%84%8F%E4%BF%9D%E9%9A%AA%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E9%83%A8%E5%88%86%E5%B9%B3%E5%8F%B0%E6%9A%AB%E6%99%82%E5%81%9C%E7%94%A8",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=stheadline-20261223-generali-hk-bravo-unauthorized-access",
+      "score": 92,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cyber-testing-incident-notification-20261218",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
-        "midback": 2,
-        "lead": 1,
+        "midback": 3,
+        "lead": 3,
         "cross": 1
       }
     },
@@ -309,75 +417,6 @@
         "midback": 3,
         "lead": 3,
         "cross": 2
-      }
-    },
-    {
-      "id": "881903-20261223-hkfi-training-platform-breach",
-      "title": "保险业联会网上培训登记平台遭未经授权存取　涉参加者姓名、电邮、职衔　或含少量身份证纪录　已停服并通报三线",
-      "summary": "保险业联会（保联）12 月 23 日表示，本月月中旬侦测到有人未经授权存取保联的网上培训登记平台；调查显示培训参加者的纪录曾被未经授权存取，可能包括姓名、电邮地址、职衔及公司名称，亦可能涉及小量载有香港身份证资料的纪录。联会已暂时停止平台服务，并委聘网络安全专家作全面调查及加强防护；目前未发现任何证据显示相关个人资料遭滥用。联会将通知所有培训参加者，并已就事故向保险业监管局、个人资料私隐专员公署及警方通报。",
-      "why": "这条对中介特别贴身——涉事的是「培训登记平台」，也就是大家报 CPD 时留下的资料（姓名、电邮、职衔、公司，甚至少量身份证号）。别当成别人的新闻：若近日收到声称来自保联或培训机构的「补交资料」电邮，先经官方渠道核对。它也印证监管口中的「第三方服务提供者」风险，会落在行业协会自己身上。",
-      "sourceLabel": "商业电台 881903（2026-12-23 15:17）〈保联网上培训登记平台泄参加者资料 已暂停服务及加强防护〉；引保险业联会通告",
-      "sourceTier": "media",
-      "tags": [
-        "保险业联会",
-        "保联",
-        "资料外泄",
-        "培训平台",
-        "CPD",
-        "网络安全",
-        "身份证"
-      ],
-      "themes": [
-        "cyber",
-        "data",
-        "regulation",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-23T15:17:00+08:00",
-      "effectiveAt": "",
-      "score": 68,
-      "originalUrl": "https://www.881903.com/news/finance/2665729",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=881903-20261223-hkfi-training-platform-breach",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 1,
-        "cross": 0
-      }
-    },
-    {
-      "id": "ia-cyber-testing-incident-notification-20261218",
-      "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
-      "summary": "12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。",
-      "why": "这是11月20日《强化网络韧性》通函的下一步：上一份讲「对照GL20逐项自查」，这一份直接给出时限与频次——24小时通报、14天根因报告、高危险企每周扫描。对经纪的含义是保司的问询与安全评估会更快更硬，第三方接口与系统供应商的资料要求也会加码。",
-      "sourceLabel": "保监局规管通函 2026-12-18",
-      "sourceTier": "official",
-      "tags": [
-        "网络保安",
-        "渗透测试",
-        "事故通报",
-        "漏洞扫描",
-        "GL20",
-        "CRAF"
-      ],
-      "themes": [
-        "reg",
-        "cyber",
-        "compliance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-18T09:00:00+08:00",
-      "effectiveAt": "",
-      "score": 92,
-      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cyber-testing-incident-notification-20261218",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 3,
-        "lead": 3,
-        "cross": 1
       }
     },
     {
@@ -652,41 +691,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 2
-      }
-    },
-    {
-      "id": "aia-20261222-ant-health-ai-health-concierge",
-      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
-      "summary": "友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。",
-      "why": "本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。",
-      "sourceLabel": "友邦香港新闻稿（Media OutReach 转发，2026-12-22 14:25）；另见星岛头条、The Standard 同日报道",
-      "sourceTier": "insurer",
-      "tags": [
-        "友邦香港",
-        "蚂蚁健康",
-        "AI 健康管家",
-        "团体保险",
-        "AIA+",
-        "跨境医疗",
-        "增值服务"
-      ],
-      "themes": [
-        "ai",
-        "health",
-        "digital",
-        "gba"
-      ],
-      "publishedAt": "2026-12-22T14:25:00+08:00",
-      "effectiveAt": "",
-      "score": 82,
-      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 2,
-        "cross": 1
       }
     }
   ]
