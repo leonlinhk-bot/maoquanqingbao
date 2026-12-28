@@ -1,9 +1,37 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-28T10:12:37Z",
-  "itemCount": 1977,
+  "generatedAt": "2026-12-28T13:11:30Z",
+  "itemCount": 1979,
   "items": [
+    {
+      "id": "hk01-20261228-aia-mpf-full-portability-strategies",
+      "title": "友邦抢攻强积金「全自由行」：三大策略＋两大加码　本月再下调部分 MPF 基金管理费　MindAid 开放给强积金成员　三年半自由行净转入高 30%",
+      "sourceTier": "media",
+      "themes": [
+        "mpf",
+        "retirement",
+        "distribution"
+      ],
+      "publishedAt": "2026-12-28T18:15:00+08:00",
+      "score": 60,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hk01-20261228-aia-mpf-full-portability-strategies",
+      "originalUrl": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424300/%E6%90%B6%E6%94%BB%E5%BC%B7%E7%A9%8D%E9%87%91%E5%85%A8%E8%87%AA%E7%94%B1%E8%A1%8C%E6%96%B0%E6%A9%9F%E9%81%87-aia%E4%B8%89%E5%A4%A7%E7%AD%96%E7%95%A5-%E5%85%A9%E5%A4%A7%E5%8A%A0%E7%A2%BC%E9%9D%A9%E6%96%B0%E9%80%80%E4%BC%91%E7%AE%A1%E7%90%86"
+    },
+    {
+      "id": "sina-20261228-mingya-prudential-pag-broker-stake",
+      "title": "明亚保险经纪控股权或第三次易主：太盟与香港保诚集团洽售　创始人杨臣公开反对「保司控股中介」　内地与香港保险加速交融",
+      "sourceTier": "media",
+      "themes": [
+        "ma",
+        "broker-channel",
+        "cross-border"
+      ],
+      "publishedAt": "2026-12-28T17:19:00+08:00",
+      "score": 62,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=sina-20261228-mingya-prudential-pag-broker-stake",
+      "originalUrl": "https://cj.sina.com.cn/articles/view/5884858542/15ec3d0ae00101glla"
+    },
     {
       "id": "10jqka-20261228-manulife-supra-national-bond-fund",
       "title": "宏利投资在港推「超国家债券基金」　指定派息类别年化 6% 每月派息（不保证）　2027 年 1 月 14 日起恒生独家分销三个月",
