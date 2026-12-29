@@ -1,8 +1,8 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-28T14:13:26Z",
-  "itemCount": 1979,
+  "generatedAt": "2026-12-29T10:13:06Z",
+  "itemCount": 1980,
   "items": [
     {
       "id": "hk01-20261228-aia-mpf-full-portability-strategies",
@@ -89,6 +89,20 @@
       "score": 70,
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
       "originalUrl": "https://epaper.tkww.hk/a/202612/27/AP6b3021e3e4b0c7e15e21bdae.html"
+    },
+    {
+      "id": "caixin-20261224-harbour-family-office-fake-deposit",
+      "title": "香港「港湾家族办公室」涉「假存单」兑付危机　警方接 143 人报案、案件暂列欺诈　涉案传逾 7 亿港元　近 200 名内地投资者",
+      "sourceTier": "media",
+      "themes": [
+        "family-office",
+        "cross-border",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-24T09:52:00+08:00",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=caixin-20261224-harbour-family-office-fake-deposit",
+      "originalUrl": "https://finance.caixin.com/2026-12-24/102518447.html"
     },
     {
       "id": "taoyuen-arta-techfin-family-office-20261214",
