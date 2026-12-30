@@ -1,10 +1,10 @@
 {
  "source": "insuranceasianews",
  "source_label": "InsuranceAsia News · 香港",
- "fetched_at": "2026-12-29T18:00:23.879008+08:00",
+ "fetched_at": "2026-12-30T18:00:58.072434+08:00",
  "feed_url": "https://insuranceasianews.com/country/hong-kong/feed/",
- "feed_window": 10,
- "entries_fingerprint": "sha256:bd231f5d29549c6e85d8732e7caa6783",
+ "feed_window": 50,
+ "entries_fingerprint": "sha256:b13b58dc75036f667b2d9cd1a6fefc3a",
  "new_count": 0,
  "filtered_out": 0,
  "items": []

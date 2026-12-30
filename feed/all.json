@@ -1,9 +1,39 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2026-12-29T10:13:06Z",
-  "itemCount": 1980,
+  "generatedAt": "2026-12-30T10:12:32Z",
+  "itemCount": 1982,
   "items": [
+    {
+      "id": "hkma-20261230-ai-driven-cyber-risks-task-force",
+      "title": "金管局牵头「AI 驱动网络风险专责小组」发布实务指引与「AI 对抗 AI」网络防卫用例集　保险及强积金界别同被点名参与",
+      "sourceTier": "official",
+      "themes": [
+        "ai",
+        "cyber",
+        "insurtech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-30T11:00:00+08:00",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261230-ai-driven-cyber-risks-task-force",
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/"
+    },
+    {
+      "id": "ia-gl8-digital-channels-tech-ai-guideline-20261230",
+      "title": "保监局发修订版 GL8《数码渠道及科技应用指引》　新增科技风险管理框架＋保险公司 AI 应用附属指引　2027 年 4 月 1 日生效",
+      "sourceTier": "official",
+      "themes": [
+        "reg",
+        "ai",
+        "compliance",
+        "insurtech"
+      ],
+      "publishedAt": "2026-12-30T09:00:00+08:00",
+      "score": 92,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-gl8-digital-channels-tech-ai-guideline-20261230",
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Cir_dd_30.12.2026_GL8.pdf"
+    },
     {
       "id": "hk01-20261228-aia-mpf-full-portability-strategies",
       "title": "友邦抢攻强积金「全自由行」：三大策略＋两大加码　本月再下调部分 MPF 基金管理费　MindAid 开放给强积金成员　三年半自由行净转入高 30%",

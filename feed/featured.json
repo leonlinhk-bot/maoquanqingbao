@@ -1,9 +1,79 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-29T10:13:06Z",
+  "generatedAt": "2026-12-30T10:12:32Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "hkma-20261230-ai-driven-cyber-risks-task-force",
+      "title": "金管局牵头「AI 驱动网络风险专责小组」发布实务指引与「AI 对抗 AI」网络防卫用例集　保险及强积金界别同被点名参与",
+      "summary": "金管局 12 月 30 日与「AI 驱动网络风险专责小组」发布两份免费公开文件：《应对人工智能相关网络风险的实务指引》整理金融机构可在网络风险全生命周期采用的稳健做法；《A.I. 网络防卫用例集》阐述如何以「AI 对抗 AI」策略做网络防御，潜力用例可申请纳入 GenA.I. 沙盒++ 新增的「网络安全轨道」于 2027 年实测。小组自 6 月首次会议以来办研讨系列，累计逾 6,000 人参与、覆盖约 500 间来自银行、资本市场、保险及强积金界别的机构；成员包括 4 间金融监管机构、相关政府部门及业界、学术界网络安全专家。",
+      "why": "保险被点名参与（11–12 月多家险企资料外泄是背景），但这是金管局牵头的跨金融业资源，不是保险业新规——对外引用要说清是金管局与专责小组的文件。实用价值两点：① 一份「AI 攻防」官方清单，可当客户或合作保司问「你们如何防 AI 攻击」时的应答依据；② GenA.I. 沙盒++ 2027 年新增「网络安全轨道」是申报入口，做诈骗侦测、深度伪造识别类工具的团队值得留意。",
+      "sourceLabel": "香港金管局新闻稿 2026-12-30",
+      "sourceTier": "official",
+      "tags": [
+        "金管局",
+        "AI 网络风险",
+        "专责小组",
+        "网络防卫",
+        "GenA.I. 沙盒",
+        "深度伪造"
+      ],
+      "themes": [
+        "ai",
+        "cyber",
+        "insurtech",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-30T11:00:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261230-ai-driven-cyber-risks-task-force",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "ia-gl8-digital-channels-tech-ai-guideline-20261230",
+      "title": "保监局发修订版 GL8《数码渠道及科技应用指引》　新增科技风险管理框架＋保险公司 AI 应用附属指引　2027 年 4 月 1 日生效",
+      "summary": "12 月 30 日通函（Ref INS/TEC/10/48）致所有获授权保险公司行政总裁及持牌保险经纪公司／代理机构负责人员：修订版《指引8》已按《保险业条例》第 133 条发布，2027 年 4 月 1 日生效并取代旧版。数码渠道定义扩至网站、社交媒体、手机应用与小程序（内部系统、电邮／短讯不计）。Part B 行为标准适用于险企与持牌中介：身分与牌照标示、跨境招揽风险、销售资料、第三方数码渠道、通讯方式。Part C 设科技风险管理（TRM）框架，仅适用于保险公司（董事会最终责任、风险胃纳、第三方尽职审查与退出安排）。附件《保险公司应用人工智能系统附属指引》亦仅适用险企：AI 战略须董事会批准、设 AI 系统清单、划分高风险用例、人手监督与压力测试。",
+      "why": "这是 11/2 金融科技周张云正预告「12 月发布修订版指引8」的落地，也是香港保险业第一份正式的 AI 治理指引。三个对中介最要紧的判断：① Part B（数码渠道行为标准）直接管持牌经纪公司——官网、FB／IG、微信／小红书、小程序都要显示公司全名、牌照／授权状况、办公地址与联络，跨境客户要做属地声明；② TRM 框架与 AI 附属指引只约束获授权保险公司，但压力一定传导到中介与科技供应商（问卷、系统评估、供应商条款）；③ 2027-04-01 生效，距今约三个月。",
+      "sourceLabel": "保监局规管通函 2026-12-30",
+      "sourceTier": "official",
+      "tags": [
+        "保监局",
+        "GL8",
+        "指引8",
+        "数码渠道",
+        "人工智能管治",
+        "科技风险管理",
+        "小程序",
+        "2027"
+      ],
+      "themes": [
+        "reg",
+        "ai",
+        "compliance",
+        "insurtech"
+      ],
+      "publishedAt": "2026-12-30T09:00:00+08:00",
+      "effectiveAt": "",
+      "score": 92,
+      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Cir_dd_30.12.2026_GL8.pdf",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-gl8-digital-channels-tech-ai-guideline-20261230",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 3,
+        "lead": 3,
+        "cross": 2
+      }
+    },
     {
       "id": "hk01-20261228-aia-mpf-full-portability-strategies",
       "title": "友邦抢攻强积金「全自由行」：三大策略＋两大加码　本月再下调部分 MPF 基金管理费　MindAid 开放给强积金成员　三年半自由行净转入高 30%",
@@ -289,74 +359,6 @@
       }
     },
     {
-      "id": "thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
-      "title": "友邦香港否认客户资料被暗网放售　经调查无证据支持「300 万条客户记录出售」指控　已向警方备案　私隐公署未接外泄通报但将主动联络 [EN原文]",
-      "summary": "友邦保险（香港）12 月 25 日发表声明，称经调查后未有发现任何证据支持近日网上声称其客户资料在暗网被出售的说法。事件源于网上流传一张截图，指有暗网卖家出售 300 万条属友邦香港的客户记录，据称包括客户姓名、电邮地址、出生日期、保单详情及账单资料。友邦香港确认知悉有关传言，强调经持续调查未发现证据支持指控，已就事件向警方备案并继续密切监察。个人资料私隐专员公署回覆称至今未接获涉事机构的资料外泄通报，但已知悉网上流传截图，会主动联络相关机构了解；公署并提醒市民若怀疑个人资料外泄，应即时联络相关机构及向公署查询。",
-      "why": "本周资料外泄主题的又一宗，但性质不同：AIG（12/23）、忠意（12/23）、HKFI 平台（12/23）是「已通报／已确认」的外泄，这条是「网传截图 → 公司否认」的未证实传言。前线口径要点：一是公司官方立场是「无证据支持」，别说成「已外泄」；二是私隐公署尚未接获外泄通报，处理流程仍是「主动联络了解」；三是对客户一律提示钓鱼风险（冒充保单核对的来电短讯走官方渠道），并把「外泄传言 vs 已确认外泄」分清楚，避免把苏黎世、AIG 的确认案例套到友邦头上。",
-      "sourceLabel": "The Standard（2026-12-25）〈AIA Hong Kong finds no evidence of customer data sale on dark web〉[EN原文]；中文转载：香港财商日报 wcn.com.hk（12-25 19:51）",
-      "sourceTier": "media",
-      "tags": [
-        "友邦保险",
-        "AIA 香港",
-        "资料外泄",
-        "暗网",
-        "私隐专员公署",
-        "网络保安",
-        "防钓鱼"
-      ],
-      "themes": [
-        "cyber",
-        "firm",
-        "data",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-25T19:51:00+08:00",
-      "effectiveAt": "",
-      "score": 66,
-      "originalUrl": "https://www.thestandard.com.hk/news/article/352333/AIA-Hong-Kong-finds-no-evidence-of-customer-data-sale-on-dark-web",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=thestandard-20261225-aia-hk-denies-customer-data-darkweb-sale",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "hkma-20261224-anti-scam-campaign-precision-fraud",
-      "title": "金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下",
-      "summary": "金管局 12 月 24 日 19:45 宣布推出新一轮预防「精准诈骗」公众教育：因应 11 月底以来连串资料外泄事件，即日起在雷霆 881 及叱咤 903 播出全新电台宣传声带（郑裕玲演绎如何识破冒客服、「撳 link」骗局），并推出以原创骗徒角色「嗱喳蕉」为主角的即时通讯节日贴图，同时在 Facebook、Instagram、LinkedIn 持续发放帖文。局方 12 月起已推出三集《如果世界》防骗短片，围绕精准诈骗（用外泄的姓名、会员纪录、户口资料度身订造骗局）、零信任（凡涉金钱均须循官方渠道核实）、网络安全纪律（独立密码、多重认证、核实软件来源）三大主题；重申遇可疑信息切记「唔撳、唔講、唔過數」，即使来电者能说出姓名及资料亦不代表身份属实。",
-      "why": "外泄事件密集期的官方防骗口径更新，直接对应前线最常见的场景：客户收到自称保险公司或银行的来电、短讯。三个可复述的要点是「唔撳、唔講、唔過數」、「凡涉金钱一律零信任」、改走官方渠道核实。注意这是金管局（银行监管方）的公众教育，不是保监局的新监管要求——保险业的官方口径仍是 12/2 四监管机构联合呼吁与 12/23 保监局「保持高度警觉」声明；对外引用时要说清是哪一家监管机构发出的。",
-      "sourceLabel": "香港金融管理局新闻公报〈金管局节日推出新一轮防骗宣传　多管齐下提醒市民慎防「精准诈骗」〉（2026-12-24 19:45，政府新闻公报代发）",
-      "sourceTier": "official",
-      "tags": [
-        "金管局",
-        "精准诈骗",
-        "防骗宣传",
-        "资料外泄",
-        "零信任",
-        "网络安全"
-      ],
-      "themes": [
-        "cyber",
-        "fraud",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-24T19:45:00+08:00",
-      "effectiveAt": "",
-      "score": 85,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261224-anti-scam-campaign-precision-fraud",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
       "id": "ia-cyber-testing-incident-notification-20261218",
       "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
       "summary": "12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。",
@@ -452,74 +454,6 @@
       "score": 88,
       "originalUrl": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261221-pdpo-amendment-six-proposals-legco-panel",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 3,
-        "lead": 3,
-        "cross": 2
-      }
-    },
-    {
-      "id": "govhk-20261216-hkmca-lok-sin-tong-retirement-education",
-      "title": "香港年金公司×乐善堂合办公众教育：逾千人参与、设「湾区安老院舍参观日」　推大湾区跨境养老与退休理财资讯",
-      "summary": "香港按揭证券公司全资拥有的香港年金公司与九龙乐善堂自2026年初起合办公众教育及外展活动，累计参与逾1,000人次：年金公司持牌年金顾问在乐善堂长者邻舍中心两场讲座拆解「香港年金计划」迷思，乐善堂分享两间广州安老院舍及大湾区医疗配套，并介绍社会福利署「广东院舍照顾服务计划」；另为年金客户安排「湾区安老院舍参观日」实地参观广州院舍。行政总裁梁灵智称要传递终身年金及长寿风险管理的重要性，双方将继续探索合作。",
-      "why": "公营年金在做「跨境养老」的渠道教育：不是卖产品，而是把院舍、医疗配套、社署资助计划一起讲。对前线最有用的是「广东院舍照顾服务计划」这条官方路径——客户问「退休后住内地靠什么」，现在有一个可核实的制度答案，而不只是保险产品。",
-      "sourceLabel": "香港政府新闻公报（代香港金融管理局发出），2026-12-16 12:15",
-      "sourceTier": "official",
-      "tags": [
-        "香港年金公司",
-        "乐善堂",
-        "退休规划",
-        "跨境养老",
-        "广东院舍照顾服务计划",
-        "终身年金"
-      ],
-      "themes": [
-        "annuity",
-        "retirement",
-        "cross-border",
-        "gba"
-      ],
-      "publishedAt": "2026-12-16T12:15:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.info.gov.hk/gia/general/202612/16/P2026121600246.htm",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261216-hkmca-lok-sin-tong-retirement-education",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "govhk-privacy-bill-48h-breach-notification-20261216",
-      "title": "政府拟修《私隐条例》：个人资料外泄须48小时内通报　违反强制通报最高罚800万元或本地营业额10%　12月21日政制事务委员会讨论",
-      "summary": "政制及内地事务局与个人资料私隐专员公署12月16日向立法会政制事务委员会提交文件（CB(2)1837/2026(01)，12月21日会议讨论），建议《私隐条例》六个修订方向：①设强制个人资料外泄通报，资料使用者须在察觉后48小时内通报私隐专员并通知受影响当事人（低于欧盟72小时；门槛参照加拿大「重大损害的实际风险」，涉大量当事人、金融或健康等敏感资料、起因未明且外泄持续者须通报），资料处理者（外判供应商）亦须纳入；②订个人资料保留时限政策；③直接规管资料处理者；④引入行政罚款：违反强制通报或保障资料原则最高罚800万港元，本地年营业额逾8,000万者最高罚营业额10%，并检讨刑事罚则；⑤规管自动化决策（含AI，须事前告知并做私隐影响评估）；⑥釐清「个人资料」定义涵盖可识别身份资料。文件指2026年至11月底公署接获345宗外泄通报（按年+53%），10至11月128宗占37%，涉航空、保险、零售、医疗等行业；政府11月30日公布18项强化网安措施，私隐专员公署2027年第一季发布《实务指引》。",
-      "why": "由「自愿通报」转「强制＋罚款」，并且明文直接规管第三方资料处理者——经纪、保司的外判 IT、云端、客服系统全在射程内。48小时对前线最直接：公司一旦出事，客户会问「有没有报」，口径须统一；对自家运营来说，是要提前算清一年 4,300+ 宗通报背后的合规成本。仍是建议方向，须经立法会讨论与草拟，生效时间未定。",
-      "sourceLabel": "立法会政制事务委员会文件 CB(2)1837/2026(01)（政制及内地事务局／私隐专员公署，2026年12月）",
-      "sourceTier": "official",
-      "tags": [
-        "私隐条例",
-        "48小时通报",
-        "行政罚款",
-        "第三方处理者",
-        "自动化决策",
-        "个人资料外泄"
-      ],
-      "themes": [
-        "reg",
-        "compliance",
-        "cyber",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-16T14:28:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.legco.gov.hk/yr2026/chinese/panels/ca/papers/ca20261221cb2-1837-1-c.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-privacy-bill-48h-breach-notification-20261216",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 2,
@@ -695,6 +629,74 @@
       "rolesImpact": {
         "front": 1,
         "midback": 1,
+        "lead": 2,
+        "cross": 1
+      }
+    },
+    {
+      "id": "hkma-20261224-anti-scam-campaign-precision-fraud",
+      "title": "金管局圣诞推新一轮防骗宣传　针对外泄资料「精准诈骗」　电台声带、节日贴图、社媒帖文三管齐下",
+      "summary": "金管局 12 月 24 日 19:45 宣布推出新一轮预防「精准诈骗」公众教育：因应 11 月底以来连串资料外泄事件，即日起在雷霆 881 及叱咤 903 播出全新电台宣传声带（郑裕玲演绎如何识破冒客服、「撳 link」骗局），并推出以原创骗徒角色「嗱喳蕉」为主角的即时通讯节日贴图，同时在 Facebook、Instagram、LinkedIn 持续发放帖文。局方 12 月起已推出三集《如果世界》防骗短片，围绕精准诈骗（用外泄的姓名、会员纪录、户口资料度身订造骗局）、零信任（凡涉金钱均须循官方渠道核实）、网络安全纪律（独立密码、多重认证、核实软件来源）三大主题；重申遇可疑信息切记「唔撳、唔講、唔過數」，即使来电者能说出姓名及资料亦不代表身份属实。",
+      "why": "外泄事件密集期的官方防骗口径更新，直接对应前线最常见的场景：客户收到自称保险公司或银行的来电、短讯。三个可复述的要点是「唔撳、唔講、唔過數」、「凡涉金钱一律零信任」、改走官方渠道核实。注意这是金管局（银行监管方）的公众教育，不是保监局的新监管要求——保险业的官方口径仍是 12/2 四监管机构联合呼吁与 12/23 保监局「保持高度警觉」声明；对外引用时要说清是哪一家监管机构发出的。",
+      "sourceLabel": "香港金融管理局新闻公报〈金管局节日推出新一轮防骗宣传　多管齐下提醒市民慎防「精准诈骗」〉（2026-12-24 19:45，政府新闻公报代发）",
+      "sourceTier": "official",
+      "tags": [
+        "金管局",
+        "精准诈骗",
+        "防骗宣传",
+        "资料外泄",
+        "零信任",
+        "网络安全"
+      ],
+      "themes": [
+        "cyber",
+        "fraud",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-24T19:45:00+08:00",
+      "effectiveAt": "",
+      "score": 85,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkma-20261224-anti-scam-campaign-precision-fraud",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
+    {
+      "id": "aia-20261222-ant-health-ai-health-concierge",
+      "title": "友邦香港伙蚂蚁健康推 AI 健康管家　自称香港首间提供 AI 健康管理服务的保险公司　先惠及团体保险成员、支援内地预约就诊",
+      "summary": "友邦香港 12 月 22 日宣布与蚂蚁集团旗下数码医疗健康服务平台「蚂蚁健康」合作，推出 AI 健康管家（AI Health Concierge）及中国内地医疗支援服务，自称成为香港首间提供 AI 健康管理服务的保险公司。新服务率先惠及指定团体保险成员，并与现有团体保险 AI 助理、MindAid 线上心理健康平台及 Health Explorer 职场健康活动整合，透过 AIA+ 手机应用程序使用。AI 健康管家提供三项功能：AI 健康及保健咨询、AI 皮肤相片分析、AI 健康报告助手（协助理解体检报告）；内地支援包括经蚂蚁健康平台预约指定诊所及医院医生的线下面诊，以及身在内地时预约一对一线上诊症。新闻稿备注：上述均属非保证增值服务、不构成团体保单的合约权益；AI 生成回应仅供参考，不构成医疗意见或诊断。",
+      "why": "本周第二条「保司 × 内地医疗平台」合作（前一条是 12/21 安盛 × 平安健康险）。团体医疗的战场已从「赔多少」移到「平时怎么管」；对 HR 与企业客户，AI 健康管家＋内地预约是有感知的卖点。口径边界要记牢：只限指定团体保单成员、属增值服务、不是保险给付，也不能说成「AI 医生」。",
+      "sourceLabel": "友邦香港新闻稿（Media OutReach 转发，2026-12-22 14:25）；另见星岛头条、The Standard 同日报道",
+      "sourceTier": "insurer",
+      "tags": [
+        "友邦香港",
+        "蚂蚁健康",
+        "AI 健康管家",
+        "团体保险",
+        "AIA+",
+        "跨境医疗",
+        "增值服务"
+      ],
+      "themes": [
+        "ai",
+        "health",
+        "digital",
+        "gba"
+      ],
+      "publishedAt": "2026-12-22T14:25:00+08:00",
+      "effectiveAt": "",
+      "score": 82,
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/22/2022805/aia-hong-kong-champions-active-health-management-with-the-integration-of-insurance-and-healthcare-services/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-20261222-ant-health-ai-health-concierge",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
         "lead": 2,
         "cross": 1
       }
