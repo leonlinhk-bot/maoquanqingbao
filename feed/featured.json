@@ -1,9 +1,43 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2027-01-01T10:12:17Z",
+  "generatedAt": "2027-01-01T13:15:13Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "scmp-20270101-hnwi-offshore-allocation-survey",
+      "title": "南华早报：华人高净值境外资产占比三年内由 18.3% 升至 22.5%　香港首选（56%）　保险与离岸存款、股票并列前三大持有",
+      "summary": "南华早报 1 月 1 日报道中信保诚人寿、保诚集团与胡润上月发布的报告（2026 年 8–9 月访问内地、香港、新加坡、印尼、马来西亚、泰国 550 名华人高净值人士，其中内地 250、香港 50、新加坡 100、其余各 50）：受访者境外／跨境资产平均占可投资资产 18.3%，预计三年内升至 22.5%；境外配置以离岸存款及现金产品（近三年 95% 受访者持有）、股票、保险为主；香港以 56% 排首选目的地，其次美国、新加坡。选地主要看资产安全与私隐、监管稳定、税务清晰。过半数已做或准备跨境资产传承安排，最常用工具为寿险／年金、保险信托及遗嘱；逾八成受访者希望一站式跨境金融服务，痛点是各地规则不同、文件繁多、税务居民身份不清。",
+      "why": "这是 2027 开年最实用的一组数字：高净值客户的境外配置还在加码（三年 +4.2 个百分点），而香港拿走 56% 的首选份额，保险稳居境外三大持有之一、且是跨境传承的首选工具（寿险／年金、保险信托）。对 IFA 的含义：客户的理由不是「收益」，是资产安全、私隐、监管稳定与税务清晰——话术重心应放在架构与隔离，而非回报；同时「逾八成想要一站式、痛点在税务居民身份」说明跨市场合规与文件统筹本身就是可收费的服务内容。",
+      "sourceLabel": "South China Morning Post（2027-01-01 10:00）",
+      "sourceTier": "media",
+      "tags": [
+        "高净值",
+        "跨境资产配置",
+        "家族办公室",
+        "香港首选",
+        "保险信托",
+        "胡润",
+        "保诚"
+      ],
+      "themes": [
+        "wealth-management",
+        "family-office",
+        "cross-border"
+      ],
+      "publishedAt": "2027-01-01T10:00:00+08:00",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20270101-hnwi-offshore-allocation-survey",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 1
+      }
+    },
     {
       "id": "hkia-hkma-product-naming-phase2-20270101",
       "title": "储蓄保险产品命名新规 1 月 1 日起进入第二阶段　扩大适用范围　中文名须含「保险」、英文名须含 Insurance",
@@ -39,6 +73,41 @@
       }
     },
     {
+      "id": "hk-care365-cancer-drug-plan-20261231",
+      "title": "「港惠保 Care365」面世：年保费 365 港元　港／内地指定癌症药物共用每年 200 万限额　内地 CAR-T 150 万　北上就医交通津贴 1.8 万",
+      "summary": "香港文汇报 12 月 31 日晚报道：华润保险顾问联合柏盛健康 12 月 30 日举行「港惠保 Care365」产品发布会，由 Avo 保险承保，华润保险顾问与柏泰保险经纪合作销售。年保费统一 365 港元（折每日 1 元），面向香港居民，四项保障：① 香港及内地指定癌症药物费用，两地共用每年 200 万港元赔偿限额；② 内地指定 CAR-T 疗法药物，年限额 150 万；③ 内用药相关费用，年限额 50 万；④ 北上就医交通津贴，年限额 1.8 万（观点网报道：覆盖 73 项指定药物、6 款 CAR-T，首批 16 家指定医疗机构在深圳、广州、佛山）。不设最高投保年龄、长幼同价；个人投保只须回答一条健康申报（无癌症病史）。经协调在內地治疗用药的赔付比例高于本地购药，指定机构提供免垫付。",
+      "why": "香港公营医疗收费改革设了每年 1 万元上限，但自费药与医疗器械不在保障内——这是一块结构缺口。港惠保的解法是「低保费＋两地药价差」：用内地药价压成本，把年保费压到 365 元。值得留意两点：① 这是中资（华润）＋内地医疗服务商（新风天域/柏盛）＋本地承保（Avo）的组合模式，若跑通会被同业快速复制；② 属于「补充型」保险、非自愿医保认可，核保只问一条，客户容易误以为「代替医保／VHIS」，话术要划清界线。",
+      "sourceLabel": "香港文汇报（2026-12-31 22:30）＋观点网（2026-12-31 13:16）",
+      "sourceTier": "media",
+      "tags": [
+        "港惠保",
+        "Care365",
+        "华润保险顾问",
+        "柏盛健康",
+        "Avo保险",
+        "癌症药物保障",
+        "CAR-T",
+        "跨境就医"
+      ],
+      "themes": [
+        "health-insurance",
+        "cross-border-medical",
+        "product-launch"
+      ],
+      "publishedAt": "2026-12-31T22:30:00+08:00",
+      "effectiveAt": "",
+      "score": 72,
+      "originalUrl": "https://www.wenweipo.com/a/202612/31/AP6b366705e4b0ab208cde4faa.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hk-care365-cancer-drug-plan-20261231",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 1,
+        "cross": 0
+      }
+    },
+    {
       "id": "scmp-20261231-eight-regulators-terms-expire-2027",
       "title": "南华早报：2027 年八名金融监管机构首长任期届满　保监局主席 Stephen Yiu 12 月到期、已达六年上限　预期将委任继任人",
       "summary": "南华早报 12 月 31 日报道：2027 年将有 8 名香港金融监管机构首长（4 名 CEO、4 名主席）现任任期届满。保监局主席 Stephen Yiu 的任期 2027 年 12 月结束，因已达六年上限，除非政府再作例外，预期将委任继任人（刚于 2026 年 8 月获续任至 2029 年 8 月的行政总监张云正不在其列）。其余：AFRC 行政总裁 Janey Lai（4 月）、积金局董事总经理郑恩赐（6 月）、证监会行政总裁梁凤仪（12 月底）、积金局主席刘麦嘉轩（3 月）、港交所主席唐家成（4/5 月股东会）、证监会主席黄天祐（10 月）；港交所行政总裁陈翊庭已获续任三年。报道引述消息指多名首长因年届 67 或任期安排，过渡存在变数，但业界认为继任规划充足。",
@@ -62,6 +131,39 @@
       "score": 68,
       "originalUrl": "https://www.scmp.com/business/banking-finance/article/3379820/all-change-hong-kong-faces-upheaval-8-head-regulators-due-finish-terms-2027",
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261231-eight-regulators-terms-expire-2027",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 0,
+        "midback": 0,
+        "lead": 2,
+        "cross": 0
+      }
+    },
+    {
+      "id": "nfra-insurance-amc-rating-measures-20261231",
+      "title": "金融监管总局发布《保险资产管理公司监管评级办法》：五模块权重 20/29/29/12/10　评级 1–6 级、S 级直接列高风险　覆盖 38 家保险资管公司",
+      "summary": "国家金融监督管理总局 12 月 31 日发布《保险资产管理公司监管评级办法》（2026 年 11 月 17 日印发、自印发之日起施行，废止 2021 年《暂行办法》），共五章二十六条，适用于境内开业满一个完整会计年度的保险资管公司（现共 38 家）。评级满分 100 分，设公司治理 20、资产管理 29、风险管理 29、受托履职 12、信息科技 10 五个模块，评 1–6 级（90 分以上 1 级、35 分以下 6 级），重组／被接管／市场退出的公司直接列 S 级；3 级以上为良好、5 级以下为高风险。分类监管：2 级以上以非现场监管为主并可支持创新试点，4 级以下实施「有限牌照」限制高风险业务，6 级研究启动风险处置、接管或市场退出；评级结果仅供监管内部使用，不得用于宣传。",
+      "why": "这是内地保险资金运用链条的「体检表」：把资产管理（29）与风险防控（29）列为最重，明显把资源压向主动管理能力和「长钱长投」；受托履职单列模块＋4 级以下「有限牌照」，意味着同业（含把资金委托给保险资管的内地险企）受托资格将和评级挂钩。与香港当下的 RBC 优化／资产密集型再保监管（修订指引 2027 年生效）放在一起看：两地都在把「谁有资格管长钱」制度化。对香港 IFA 不直接适用，但内地险资是香港市场重要资金来源，评级分化会影响委外与跨境配置节奏。",
+      "sourceLabel": "国家金融监督管理总局（2026-12-31 19:20 发布；新浪财经转载官方全文）",
+      "sourceTier": "official",
+      "tags": [
+        "金融监管总局",
+        "保险资管公司",
+        "监管评级",
+        "分类监管",
+        "保险资金",
+        "内地监管"
+      ],
+      "themes": [
+        "regulation",
+        "mainland-link",
+        "asset-management"
+      ],
+      "publishedAt": "2026-12-31T19:20:00+08:00",
+      "effectiveAt": "",
+      "score": 86,
+      "originalUrl": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-31/doc-inkfzqie0379310.shtml",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=nfra-insurance-amc-rating-measures-20261231",
       "verifyStatus": "verified",
       "rolesImpact": {
         "front": 0,
@@ -276,73 +378,6 @@
         "midback": 3,
         "lead": 3,
         "cross": 2
-      }
-    },
-    {
-      "id": "peak-re-cio-bing-gu-20270104",
-      "title": "鼎睿再保险（Peak Re）委任 Bing Gu 为首席投资官　1 月 4 日生效　此前任 KKR 亚洲北亚信贷董事总经理",
-      "summary": "总部在香港的全球再保险集团鼎睿再保险（Peak Re）宣布委任 Bing Gu 为首席投资官，2027 年 1 月 4 日生效。Gu 有逾二十年投资经验，此前在 KKR Asia Limited 任董事总经理（北亚信贷），主导北亚信贷团队并推动大中华、韩国及日本的私募信贷业务；更早任职 Bain Capital Credit（亚洲）董事（亚洲及全球特殊机会），以及 Pro Capital、CarVal Investors 等投资岗位。Peak Re 指其负责为投资活动提供战略领导，重点把投资策略与公司业务目标对齐、强化组合管理与投资风险管理，并在既定投资治理框架内追求经风险调整的可持续回报。",
-      "why": "香港再保/特殊风险的资本管理能力在补强：Peak Re 从私募信贷（KKR/Bain Credit）招 CIO，反映香港再保资金正往非标、私募债权类资产配置——与 2026 年香港 RBC 优化、ILS/PCC 生态、基建资本优惠（12-31 生效）搭起来看是同一张棋盘。对前线不直接相关，但对「香港做区域风险管理中心」的叙事有用。",
-      "sourceLabel": "Reinsurance News（2026-12-30）／InsuranceAsia News（2026-12-31）",
-      "sourceTier": "media",
-      "tags": [
-        "鼎睿再保险",
-        "Peak Re",
-        "首席投资官",
-        "Bing Gu",
-        "KKR",
-        "人事任命",
-        "香港再保险"
-      ],
-      "themes": [
-        "people",
-        "reinsurance"
-      ],
-      "publishedAt": "2026-12-30",
-      "effectiveAt": "",
-      "score": 68,
-      "originalUrl": "https://www.reinsurancene.ws/bing-gu-joins-peak-re-as-chief-investment-officer/",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=peak-re-cio-bing-gu-20270104",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 0,
-        "midback": 0,
-        "lead": 1,
-        "cross": 0
-      }
-    },
-    {
-      "id": "picc-pc-reinsurance-framework-picc-hk-20261229",
-      "title": "中国财险与人保香港、人保再保签 2027–2029 三年再保框架协议　分出保费年上限 14 亿元、分入 35 亿元　扩中国海外利益业务承保合力",
-      "summary": "中国财险（2328.HK）12 月 29 日公告，与人保香港签署 2027 年 1 月 1 日至 2029 年 12 月 31 日三年再保业务合作框架协议：分出保费年度上限人民币 14 亿元（手续费上限 6.3 亿元、费率不高于 45%），分入保费年度上限 35 亿元（手续费上限 14 亿元、费率不高于 40%），分出比例 0.1%–80%、分入比例 0.1%–100%；2026 年前 11 个月向人保香港分出保费 7.83 亿元、从人保香港分入 7.35 亿元。公司称中国海外利益业务需求超出人保香港承保能力，故加大分入以支持中资客户「走出去」。同日另与人保再保签署同类三年期框架协议（每项分出比例 0.1%–80%、费率不高于 45%）。两项均为持续关连交易，获豁免独立股东批准。",
-      "why": "分入保费上限从个位数亿翻到 35 亿元/年，是「内地母体分出 → 香港承保」这条通道变粗的明确数字信号，对应财库局一直在推的专属自保/PCC/一带一路风险中心。对香港市场：人保香港（2025 年香港非寿险第 8、市占约 3.8%）靠承接中资海外利益做大，会继续挤压本地中資出海的经纪与再保安排空间——这是中资经纪（ZUU 一类的对标）可以切入的业务池。",
-      "sourceLabel": "中国财险公告（2026-12-29，港交所披露易；AAStocks 转载全文）",
-      "sourceTier": "insurer",
-      "tags": [
-        "中国财险",
-        "人保香港",
-        "人保再保",
-        "再保框架协议",
-        "海外利益",
-        "一带一路",
-        "关连交易"
-      ],
-      "themes": [
-        "reinsurance",
-        "related-party-transaction",
-        "mainland-link"
-      ],
-      "publishedAt": "2026-12-29T17:30:00+08:00",
-      "effectiveAt": "",
-      "score": 74,
-      "originalUrl": "https://iis.aastocks.com/20261229/12468667-0.PDF",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=picc-pc-reinsurance-framework-picc-hk-20261229",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 0,
-        "midback": 0,
-        "lead": 2,
-        "cross": 1
       }
     },
     {
@@ -656,40 +691,6 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
-      }
-    },
-    {
-      "id": "szgov-20261224-crossborder-medical-insurance-alliance",
-      "title": "深圳成立跨境医疗商保联盟：52 家机构（20 家医院、18 家商保、7 家跨境平台、3 家金融机构）　推预授权、直付结算、全病程随访",
-      "summary": "深圳市卫健委 12 月 24 日发文：12 月 12 日「2026 年医疗质量提升与医院高质量发展研讨会暨第二届前海医学大讲堂」上，跨境医疗商保联盟正式发布并启动。联盟由南方医科大学深圳医院牵头，联合 52 家机构——20 家医疗机构（深圳市人民医院、市儿童医院、市妇幼保健院等）、18 家商业保险机构、7 家跨境医疗平台、3 家金融机构，并邀高校与学术组织任观察员。联盟推动六方协同：医院提供规范诊疗与全病程管理；商保机构参与保障识别、预授权、直付结算与快速理赔；跨境平台做服务衔接但不得实施医疗行为；金融机构探索合规跨境支付。合作坚持「一项目一方案、一项目一协议、一项目一审批」，守业务、数据、信息三条安全底线，防止联盟平台商业化。",
-      "why": "大湾区跨境医疗的「保险直付」一直卡在碎片化：医院不知道哪家商保能直付，客户不知道哪家医院能用。联盟把 20 家医院与 18 家商保拉到同一张网，若走通，香港保单客户北上就医的预授权、直付、理赔会明显顺。注意定位：不是新医疗机构、不代替监管、不代替理赔决策，且强调防商业化——现阶段是协同机制，不是新政策，更不是跨境保险销售的放开。",
-      "sourceLabel": "深圳政府在线（深圳市卫生健康委员会，2026-12-24 09:46）",
-      "sourceTier": "official",
-      "tags": [
-        "跨境医疗",
-        "商业保险",
-        "深圳",
-        "前海",
-        "保险直付",
-        "大湾区"
-      ],
-      "themes": [
-        "cross-border",
-        "health",
-        "distribution",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-24T09:46:00+08:00",
-      "effectiveAt": "",
-      "score": 82,
-      "originalUrl": "https://www.sz.gov.cn/hdjl/ywzsk/wsj/xzsx/content/post_13127484.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=szgov-20261224-crossborder-medical-insurance-alliance",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 2,
-        "lead": 1,
-        "cross": 2
       }
     }
   ]

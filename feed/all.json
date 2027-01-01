@@ -1,9 +1,23 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2027-01-01T10:12:17Z",
-  "itemCount": 1997,
+  "generatedAt": "2027-01-01T13:15:13Z",
+  "itemCount": 2000,
   "items": [
+    {
+      "id": "scmp-20270101-hnwi-offshore-allocation-survey",
+      "title": "南华早报：华人高净值境外资产占比三年内由 18.3% 升至 22.5%　香港首选（56%）　保险与离岸存款、股票并列前三大持有",
+      "sourceTier": "media",
+      "themes": [
+        "wealth-management",
+        "family-office",
+        "cross-border"
+      ],
+      "publishedAt": "2027-01-01T10:00:00+08:00",
+      "score": 70,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20270101-hnwi-offshore-allocation-survey",
+      "originalUrl": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report"
+    },
     {
       "id": "hkia-hkma-product-naming-phase2-20270101",
       "title": "储蓄保险产品命名新规 1 月 1 日起进入第二阶段　扩大适用范围　中文名须含「保险」、英文名须含 Insurance",
@@ -19,6 +33,20 @@
       "originalUrl": "https://www.tkww.hk/epaper/view/newsDetail/2138715759633895424.html"
     },
     {
+      "id": "hk-care365-cancer-drug-plan-20261231",
+      "title": "「港惠保 Care365」面世：年保费 365 港元　港／内地指定癌症药物共用每年 200 万限额　内地 CAR-T 150 万　北上就医交通津贴 1.8 万",
+      "sourceTier": "media",
+      "themes": [
+        "health-insurance",
+        "cross-border-medical",
+        "product-launch"
+      ],
+      "publishedAt": "2026-12-31T22:30:00+08:00",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hk-care365-cancer-drug-plan-20261231",
+      "originalUrl": "https://www.wenweipo.com/a/202612/31/AP6b366705e4b0ab208cde4faa.html"
+    },
+    {
       "id": "scmp-20261231-eight-regulators-terms-expire-2027",
       "title": "南华早报：2027 年八名金融监管机构首长任期届满　保监局主席 Stephen Yiu 12 月到期、已达六年上限　预期将委任继任人",
       "sourceTier": "media",
@@ -30,6 +58,20 @@
       "score": 68,
       "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261231-eight-regulators-terms-expire-2027",
       "originalUrl": "https://www.scmp.com/business/banking-finance/article/3379820/all-change-hong-kong-faces-upheaval-8-head-regulators-due-finish-terms-2027"
+    },
+    {
+      "id": "nfra-insurance-amc-rating-measures-20261231",
+      "title": "金融监管总局发布《保险资产管理公司监管评级办法》：五模块权重 20/29/29/12/10　评级 1–6 级、S 级直接列高风险　覆盖 38 家保险资管公司",
+      "sourceTier": "official",
+      "themes": [
+        "regulation",
+        "mainland-link",
+        "asset-management"
+      ],
+      "publishedAt": "2026-12-31T19:20:00+08:00",
+      "score": 86,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=nfra-insurance-amc-rating-measures-20261231",
+      "originalUrl": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-31/doc-inkfzqie0379310.shtml"
     },
     {
       "id": "china-life-overseas-outpatient-day-surgery-direct-billing-20261231",
