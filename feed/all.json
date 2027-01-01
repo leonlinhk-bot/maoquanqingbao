@@ -1,9 +1,91 @@
 {
   "feed": "all",
   "title": "猫圈儿港险情报站 · 全部动态索引",
-  "generatedAt": "2027-01-01T04:03:10Z",
-  "itemCount": 1991,
+  "generatedAt": "2027-01-01T10:12:17Z",
+  "itemCount": 1997,
   "items": [
+    {
+      "id": "hkia-hkma-product-naming-phase2-20270101",
+      "title": "储蓄保险产品命名新规 1 月 1 日起进入第二阶段　扩大适用范围　中文名须含「保险」、英文名须含 Insurance",
+      "sourceTier": "media",
+      "themes": [
+        "regulation",
+        "product-naming",
+        "consumer-protection"
+      ],
+      "publishedAt": "2027-01-01",
+      "score": 72,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=hkia-hkma-product-naming-phase2-20270101",
+      "originalUrl": "https://www.tkww.hk/epaper/view/newsDetail/2138715759633895424.html"
+    },
+    {
+      "id": "scmp-20261231-eight-regulators-terms-expire-2027",
+      "title": "南华早报：2027 年八名金融监管机构首长任期届满　保监局主席 Stephen Yiu 12 月到期、已达六年上限　预期将委任继任人",
+      "sourceTier": "media",
+      "themes": [
+        "regulation",
+        "appointments"
+      ],
+      "publishedAt": "2026-12-31T19:37:00+08:00",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=scmp-20261231-eight-regulators-terms-expire-2027",
+      "originalUrl": "https://www.scmp.com/business/banking-finance/article/3379820/all-change-hong-kong-faces-upheaval-8-head-regulators-due-finish-terms-2027"
+    },
+    {
+      "id": "china-life-overseas-outpatient-day-surgery-direct-billing-20261231",
+      "title": "中国人寿（海外）拓展门诊手术／日间手术「直付预批核」　覆盖养和、中大医院、港怡五大医疗中心　个人及团体医疗均适用",
+      "sourceTier": "insurer",
+      "themes": [
+        "health-insurance",
+        "direct-billing",
+        "customer-experience"
+      ],
+      "publishedAt": "2026-12-31T15:35:00+08:00",
+      "score": 76,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=china-life-overseas-outpatient-day-surgery-direct-billing-20261231",
+      "originalUrl": "https://www.chinalife.com.hk/zh-hk/about-us/news-center/china-life-overseas-partners-hksh-cuhk-medical-centre-and-gleneagles-hospital"
+    },
+    {
+      "id": "ia-prp-2025-annual-report-20261231",
+      "title": "保监局程序覆检委员会发表 2025 年报：覆检 22 宗个案　建议订牌照申请退回次数上限、引入风险评分、研究用 AI 加快审批",
+      "sourceTier": "official",
+      "themes": [
+        "regulation",
+        "licensing",
+        "enforcement"
+      ],
+      "publishedAt": "2026-12-31T11:00:00+08:00",
+      "score": 88,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-prp-2025-annual-report-20261231",
+      "originalUrl": "https://www.ia.org.hk/en/infocenter/press_releases/20261231.html"
+    },
+    {
+      "id": "peak-re-cio-bing-gu-20270104",
+      "title": "鼎睿再保险（Peak Re）委任 Bing Gu 为首席投资官　1 月 4 日生效　此前任 KKR 亚洲北亚信贷董事总经理",
+      "sourceTier": "media",
+      "themes": [
+        "people",
+        "reinsurance"
+      ],
+      "publishedAt": "2026-12-30",
+      "score": 68,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=peak-re-cio-bing-gu-20270104",
+      "originalUrl": "https://www.reinsurancene.ws/bing-gu-joins-peak-re-as-chief-investment-officer/"
+    },
+    {
+      "id": "picc-pc-reinsurance-framework-picc-hk-20261229",
+      "title": "中国财险与人保香港、人保再保签 2027–2029 三年再保框架协议　分出保费年上限 14 亿元、分入 35 亿元　扩中国海外利益业务承保合力",
+      "sourceTier": "insurer",
+      "themes": [
+        "reinsurance",
+        "related-party-transaction",
+        "mainland-link"
+      ],
+      "publishedAt": "2026-12-29T17:30:00+08:00",
+      "score": 74,
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=picc-pc-reinsurance-framework-picc-hk-20261229",
+      "originalUrl": "https://iis.aastocks.com/20261229/12468667-0.PDF"
+    },
     {
       "id": "superdial-series-b-38-5m-20261217",
       "title": "AI 代理通话平台 SuperDial 完成 3,850 万美元 B 轮　替医疗机构致电保险公司查核保障、预授权跟进、理赔查询　近三成已可「代理对代理」",
