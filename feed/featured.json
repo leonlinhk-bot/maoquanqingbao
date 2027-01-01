@@ -1,9 +1,45 @@
 {
   "feed": "featured",
   "title": "猫圈儿港险情报站 · 精选",
-  "generatedAt": "2026-12-30T10:12:32Z",
+  "generatedAt": "2027-01-01T04:03:10Z",
   "itemCount": 20,
   "items": [
+    {
+      "id": "fstb-ird-20261231-ctc-tax-concession-consultation-conclusions",
+      "title": "财库局与税务局发表优化企业财资中心税务优惠咨询总结　两级制：预审门槛降至 4 间相联法团　利息扣除受 EBITDA 30% 上限规限但可无限期结转　修订 DIPN 52 同日发布",
+      "summary": "财库局与税务局 12 月 31 日就优化香港企业财资中心（CTC）税务优惠制度联合发表咨询总结，税务局同日发布修订版《税务条例释义及执行指引第 52 号》，以行政安排先行落实第一级优化。为期六星期、9 月初结束的公众咨询收到 22 份意见书，多数支持引入更具竞争力的分级制度。两级制下：第一级完善并扩展现行制度（澄清「应税条件」适用性、实质活动要求、集团内部融资业务基准、企业财资交易定义等）；第二级增设预审机制，获预先批准的 CTC 及其相联法团可在五年有效期内享有额外税务优惠与弹性。政府采纳意见调整三点：预审门槛由每年至少 6 间相联法团（其中至少 1 间在境外）下调至 4 间；获预审的香港相联法团不受「防止税款套利规则」规限，可全数扣除付予获预审 CTC 的开支，惟利息扣除受该法团 EBITDA 30% 上限规限，超额利息与未动用额度可不设年限结转；获预审 CTC 可就财资及非财资业务分别提交经董事核证的管理账目，无须独立审计。目标 2027 年上半年向立法会提交法例修订建议。",
+      "why": "这是 12-21 立法会《专题快讯》预告的「财资中心两级制」落地：第一级已用修订版 DIPN 52 即时生效（税务明确性先行），第二级预审机制要等 2027 上半年条例草案。对家办与高客的意义：① 家族企业集团把区域财资／资金池放在香港，合规弹性实质增加（门槛 6→4 间相联法团、管理账目无须独立审计）；② 预审制允许「先问税务局再落架构」，是 2027 年架构设计的时间窗口；③ 但利息扣除 30% EBITDA 上限仍在，跨境融资要单独测算。对外表述要分清：DIPN 52 是税务局指引层面的澄清，两级制的法例修订仍待立法会。",
+      "sourceLabel": "香港政府新闻公报（财库局／税务局，2026-12-31 17:00）；税务局新闻稿 26123101",
+      "sourceTier": "official",
+      "tags": [
+        "企业财资中心",
+        "税务优惠",
+        "咨询总结",
+        "DIPN 52",
+        "两级制",
+        "预审机制",
+        "财库局",
+        "税务局"
+      ],
+      "themes": [
+        "family-office",
+        "taxation",
+        "hong-kong",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-31T17:00:00+08:00",
+      "effectiveAt": "",
+      "score": 90,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/31/P2026123100449.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=fstb-ird-20261231-ctc-tax-concession-consultation-conclusions",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 3,
+        "lead": 2,
+        "cross": 2
+      }
+    },
     {
       "id": "hkma-20261230-ai-driven-cyber-risks-task-force",
       "title": "金管局牵头「AI 驱动网络风险专责小组」发布实务指引与「AI 对抗 AI」网络防卫用例集　保险及强积金界别同被点名参与",
@@ -36,6 +72,39 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
+      }
+    },
+    {
+      "id": "govhk-20261230-gba-mediators-roster-2026",
+      "title": "粤港澳三地法律部门发布《粤港澳大湾区调解员名册（2026年）》　282 名调解员　同日修订评审标准、专业操守最佳准则及跨境争议调解示范规则",
+      "summary": "律政司、广东省司法厅与澳门行政法务司 12 月 30 日共同发布《粤港澳大湾区调解员名册（2026年）》，载列来自香港、广东及澳门的 282 名调解员；同日发布经修订的《粤港澳大湾区调解员资格资历评审标准》《粤港澳大湾区调解员专业操守最佳准则》及《粤港澳大湾区跨境争议调解示范规则》。名册经粤港澳大湾区法律部门联席会议审议确定，是落实《粤港澳大湾区法治建设行动纲领》的重要举措，旨在促进三地争议解决人才对接、推动大湾区更广泛运用调解，并加强跨境争议调解的共同程序基准。",
+      "why": "内地与香港同时持有资产的家庭，跨境家事、继承与股权争议成本高、周期长。三地共同认可的名册（282 人）＋跨境争议调解示范规则，给了这类争议一条比诉讼便宜、比私下协调正式的出口。对家办／高客团队：谈家族治理与股东协议时可把「先调解后诉讼」写进条款。引用时要说清：这是三地法律部门共同发布的名册与示范规则，不是香港单方规则，也不是裁决制度，调解结果的执行仍须看内地／港澳各自的程序法。",
+      "sourceLabel": "香港政府新闻公报（律政司，2026-12-30 10:30）",
+      "sourceTier": "official",
+      "tags": [
+        "大湾区",
+        "调解员名册",
+        "跨境争议调解",
+        "律政司",
+        "法治建设行动纲领",
+        "2026"
+      ],
+      "themes": [
+        "cross-border",
+        "hong-kong",
+        "regulation"
+      ],
+      "publishedAt": "2026-12-30T10:30:00+08:00",
+      "effectiveAt": "",
+      "score": 84,
+      "originalUrl": "https://www.info.gov.hk/gia/general/202612/30/P2026122900539.htm",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=govhk-20261230-gba-mediators-roster-2026",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 1,
+        "midback": 1,
+        "lead": 1,
+        "cross": 2
       }
     },
     {
@@ -72,6 +141,40 @@
         "midback": 3,
         "lead": 3,
         "cross": 2
+      }
+    },
+    {
+      "id": "coforge-agentic-state-product-rollout-20261229",
+      "title": "Coforge 推「代理式州份与产品上线」方案　用 Agentic AI 做 P&C／ Specialty 保司的新州注册与新产品上线　监管知识图谱＋可溯源审批",
+      "summary": "Coforge（NSE: COFORGE）12 月 29 日发布「agentic state and product rollout」方案，面向财产险（P&C）与 Specialty 保险公司，用 Agentic AI 加速进入新州份及推出新产品、降低每次上线的成本，并强调「全程监管可控」。方案由两层组成：Coforge Nuuron AI 操作系统提供受治理的底座，让 AI 代理在保司自己的规则与控制内运作；NEXA 保险 Agentic AI 平台提供行业知识（保险知识图谱），结合监管与行业来源及公司二十多年保险交付经验。所有输出可溯源至来源、并由保司自己的专家审批；方案与保司现有核心平台兼容，由 Coforge 的前沿部署工程师（FDE）与客户团队共同交付。",
+      "why": "Agentic AI 在保险的落地路径正在从「理赔／客服」扩到「产品与合规上线」这类重监管流程：卖点不是全自动，而是「知识图谱可溯源＋保司专家审批」。对香港的启示：新产品的监管申报与条款核对，是最适合「AI 起草、人签发」的场景；但与核保／理赔决定不同，它触碰的是产品合规，出错代价更高，必须先有可审计的审批链。",
+      "sourceLabel": "Coforge 新闻稿（2026-12-29，美国新泽西／印度大诺伊达）",
+      "sourceTier": "pro",
+      "tags": [
+        "Coforge",
+        "NEXA",
+        "Agentic AI",
+        "产品上线",
+        "监管合规",
+        "保险科技",
+        "知识图谱"
+      ],
+      "themes": [
+        "agentic-ai",
+        "insurtech",
+        "compliance"
+      ],
+      "publishedAt": "2026-12-29",
+      "effectiveAt": "",
+      "score": 70,
+      "originalUrl": "https://news.coforge.com/newsroom/press-release/coforge-launches-agentic-state-and-product-rollout-to-help-insurers-turn-new-markets-into-revenue-faster",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=coforge-agentic-state-product-rollout-20261229",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 0,
+        "midback": 2,
+        "lead": 2,
+        "cross": 1
       }
     },
     {
@@ -254,145 +357,6 @@
       }
     },
     {
-      "id": "tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
-      "title": "大公报专访保监局刘中健：亚洲九成灾害损失未受保　香港以 ILS、气候建模与 PCC 建「区域气候风险定价枢纽」　已促成 8 宗 ILS 发行",
-      "summary": "《大公报》12 月 27 日（A22 经济）刊出保监局执行董事（政策及法规）刘中健专访（记者邵淑芬）：内地自然灾害直接经济损失达 2,416 亿元人民币，单靠公共财政承担灾后复原不可持续。可用的工具包括保险相连证券（ILS）生态圈、海事保险、2025 年成立的航运专项风险池、即将营运的香港船东互保协会，以及推动内地企业在港设专属自保公司。自 2021 年专属规管制度与资助先导计划以来，香港已促成 8 宗 ILS 发行，今年 10 月迎来人保财险首宗「侧挂车」（1,200 万美元，承保内地海上风电保险业务）；当局正研究引入「受保护单元公司」（PCC）降低发行成本，并检视合资格投资者定义，资助计划延长至 2028 年。气候保险实验室与保联、科大合作，以两场超强台风的本地理赔数据搭建风险平台与灾害地图。刘中健亦指 ILS 承保风险目前集中于欧美，亚洲巨灾产品空间大。",
-      "why": "这条是「未来几年香港保险增量在哪」的监管口径：ILS＋专属自保＋PCC＋气候风险池，全部挂在「国际风险管理中心」定位上。同一日财库局局长网志也写了 PCC（见本批第 1 条）——两处对读，可以确认这是政府跨局的一致方向，不是单次表态。可对高净值／企业客户讲「香港除了卖保单还在建风险转移基础设施」。避坑：PCC、合资格投资者定义均属研究阶段，时间表未定，不要向客户承诺。",
-      "sourceLabel": "《大公报》A22 经济〈恶劣天气趋频密 经济损失巨大　亚洲九成灾害未受保　港拓绿色融资机遇大〉（2026-12-27 04:21，记者邵淑芬）",
-      "sourceTier": "media",
-      "tags": [
-        "保监局",
-        "刘中健",
-        "保险相连证券",
-        "ILS",
-        "巨灾债券",
-        "侧挂车",
-        "受保护单元公司",
-        "气候保险实验室",
-        "大公报"
-      ],
-      "themes": [
-        "climate",
-        "ils",
-        "pcc",
-        "catastrophe"
-      ],
-      "publishedAt": "2026-12-27T04:21:00+08:00",
-      "effectiveAt": "",
-      "score": 70,
-      "originalUrl": "https://epaper.tkww.hk/a/202612/27/AP6b3021e3e4b0c7e15e21bdae.html",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=tkww-20261227-liu-zhongjian-climate-risk-ils-pcc",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "cnfund-20261226-chen-haolian-hk-finance-roadmap",
-      "title": "财库局副局长陈浩濂专访：上半年毛保费升约三成半、自保公司 9 家　家办 3,384 家两年增 25%　三年再引 220 家单一家办",
-      "summary": "中国基金报 12 月 26 日刊出财经事务及库务局副局长陈浩濂专访，总结香港金融 2027 年路线图。保险相关：今年上半年保险业毛保费总额按年增长约三成半；政府为专属自保保险提供 50% 利得税优惠，目前全港共 9 家自保公司；保监局配合「港车北上」推出「等效先认」，车主在港购买合规格保险即无须另投内地交强险，并已与保险业沟通丰富大宗商品相关保险产品。家办与资管：截至去年年底全港 3,384 家家族办公室、两年增 25%，投资推广署目标 2026 至 2028 年再带动 220 家单一家办在港设立或扩展；今年 12 月立法会通过税务修订条例（扩大基金及家族投资控权工具优惠、放宽附带权益宽免）；企业财资中心税务优惠已完成咨询，2027 年上半年提交立法会。另提黄金中央清算及结算系统明年首季全面运作、本港处理全球约 75% 离岸人民币支付。",
-      "why": "财库局对 2027 年路线图的一次性总结，把「国际风险管理中心」三条腿讲清楚了：自保（9 家、50% 利得税优惠）、家办（3,384 家、再引 220 家）、大宗商品与黄金配套保险。对前线最实用的是「港车北上等效先认」（客户高频提问）与自保公司数目（企业客户风险自留的入口）。注意数字属官员受访口径，家办数为 2025 年底数字，引用时必须标时间点，不要当最新季度数据。",
-      "sourceLabel": "中国基金报专访〈香港财库局副局长陈浩濂详解香港金融发展的路线图〉（2026-12-26 14:38，同花顺财经转载）",
-      "sourceTier": "media",
-      "tags": [
-        "陈浩濂",
-        "财库局",
-        "家族办公室",
-        "自保公司",
-        "港车北上",
-        "风险管理中心",
-        "税务优惠"
-      ],
-      "themes": [
-        "family-office",
-        "risk-management-hub",
-        "policy"
-      ],
-      "publishedAt": "2026-12-26T14:38:00+08:00",
-      "effectiveAt": "",
-      "score": 63,
-      "originalUrl": "http://news.10jqka.com.cn/20261226/c683303518.shtml",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=cnfund-20261226-chen-haolian-hk-finance-roadmap",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 1,
-        "lead": 2,
-        "cross": 1
-      }
-    },
-    {
-      "id": "eastweek-20261226-cyber-insurance-self-protection-guide",
-      "title": "东周刊专题：私隐公署首 11 个月接 339 宗外泄通报、黑客入侵翻倍至 165 宗　拆解个人网络安全保险保额上限",
-      "summary": "《东周刊》12 月 26 日专题：私隐专员公署今年首 11 个月接获资料外泄通报 339 宗，较去年同期增逾五成，其中黑客入侵个案翻倍至 165 宗；保监局披露截至 12 月初至少 7 家保险公司发生外泄，包括一个医疗表格提交应用程式被未经授权存取（涉约 6.8 万名客户及 6,500 名经纪），另一家有约 7,200 名客户的姓名、身份证号码、健康及索偿资料外泄。报道拆解市面个人网络安全保险：苏黎世「网络同行」月费低至 47 元，网络欺诈及网络社交工程每事故各 5,000 元，网络勒索／数据修复／身份盗用处理／法律费用上限 1 万至 2 万元，每受保人年度限额 2 万元；安联结构类似，经授权与未授权欺诈交易上限各 1 万元、网购保障仅 2,000 元。业界指保额普遍偏低（文中个案损失 150 万元），且「经授权」与「未授权」交易界定易生争议，索偿须截图、报案并取得金融机构未全额赔付证明。蓝十字回复称拟明年上半年推出商业网络保险。",
-      "why": "这是客户会主动问上门的题目：外泄事件未完，「被骗了有没有保险赔」会成常见问题。三个可复述的事实：① 个人网络安全保险确实存在，但年度限额一般只有 1 至 2 万元，与动辄上百万的骗案损失差两三个数量级；② 按骗徒指示自行操作，在条款上可能被视作「经授权」交易，索偿有解释空间；③ 索偿门槛是截图、报案、金融机构未全额赔付证明三件套。对客户讲保额前必须以保单条款为准，谈产品不得承诺赔付——报道内的保额属媒体整理。",
-      "sourceLabel": "《东周刊》专题〈个人资料外泄连环爆　网络安全自「保」攻略〉（2026-12-26 12:00）",
-      "sourceTier": "media",
-      "tags": [
-        "东周刊",
-        "资料外泄",
-        "网络安全保险",
-        "私隐专员公署",
-        "精准诈骗",
-        "苏黎世",
-        "安联"
-      ],
-      "themes": [
-        "cyber",
-        "data-breach",
-        "personal-lines"
-      ],
-      "publishedAt": "2026-12-26T12:00:00+08:00",
-      "effectiveAt": "",
-      "score": 62,
-      "originalUrl": "https://eastweek.stheadline.com/finance/200127/%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%80%A3%E7%92%B0%E7%88%86-%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E8%87%AA%E3%80%8C%E4%BF%9D%E3%80%8D%E6%94%BB%E7%95%A5",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=eastweek-20261226-cyber-insurance-self-protection-guide",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 1,
-        "lead": 1,
-        "cross": 1
-      }
-    },
-    {
-      "id": "ia-cyber-testing-incident-notification-20261218",
-      "title": "保监局通函（INS/TEC/10/48）：高危险企须每周漏洞扫描、每季渗透测试　事故可行时 24 小时内通报",
-      "summary": "12月18日通函致所有获授权保险公司CEO，回应近周多宗资料外泄。三项期望：①所有险企加强应用、IT基建与云端环境的漏洞扫描及渗透测试；CRAF整体固有风险「高」或过去12个月曾发生网络事故的险企，须至少每周扫描、每季渗透测试，并于通函日起一个月内向保监局报备频率与范围。②事故须尽快、可行时24小时内用附件表格通报，涉个人资料外泄须同时通报私隐专员公署；14天内交初步根因调查报告，一般三个月内交最终报告。③善用网络情报共享平台（CISP）。",
-      "why": "这是11月20日《强化网络韧性》通函的下一步：上一份讲「对照GL20逐项自查」，这一份直接给出时限与频次——24小时通报、14天根因报告、高危险企每周扫描。对经纪的含义是保司的问询与安全评估会更快更硬，第三方接口与系统供应商的资料要求也会加码。",
-      "sourceLabel": "保监局规管通函 2026-12-18",
-      "sourceTier": "official",
-      "tags": [
-        "网络保安",
-        "渗透测试",
-        "事故通报",
-        "漏洞扫描",
-        "GL20",
-        "CRAF"
-      ],
-      "themes": [
-        "reg",
-        "cyber",
-        "compliance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-18T09:00:00+08:00",
-      "effectiveAt": "",
-      "score": 92,
-      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_Expectations_on_Cybersecurity_Testing_and_Incident_Notification.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-cyber-testing-incident-notification-20261218",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 2,
-        "midback": 3,
-        "lead": 3,
-        "cross": 1
-      }
-    },
-    {
       "id": "ia-20261223-vigilance-cybersecurity-stakeholders",
       "title": "保监局发稿敦促业界「保持高度警觉」　张云正：AI 驱动网络攻击愈趋频繁　点名 GL20 与 11/20、12/18 两份通函",
       "summary": "保险业监管局 12 月 23 日发表新闻稿，敦促所有获授权保险公司、持牌保险经纪公司及持牌保险代理机构，对日益加剧的网络安全威胁保持高度警觉。行政总监张云正表示，尽管业界已迅速应对以减轻影响，但由人工智能驱动的网络攻击正愈趋频繁和激烈；获授权保险公司及持牌保险中介人必须严格遵守指引及通函中有关内部管控、监控与测试、补救计划、事故管理和适时通报的规定。新闻稿备注明确点名三份文件：《网络安全指引》（GL20）、2026 年 11 月 20 日「加强网络韧性」通函，以及 2026 年 12 月 18 日「网络安全测试与事故通报的期望」通函（本站均已收录）。保监局称会与持份者紧密合作，并在必要时采取迅速和果断的行动，确保业界遵从监管要求。",
@@ -459,39 +423,6 @@
         "front": 2,
         "midback": 3,
         "lead": 3,
-        "cross": 2
-      }
-    },
-    {
-      "id": "ia-group-liquidity-gl32-casi-20261218",
-      "title": "保监局发 GL32 集团流动性风险管理配套文件　更新 CASI 模板与压力情景，2027 年 7 月起适用",
-      "summary": "12月18日致指定保险控股公司（DIHC）行政总裁通函：随函发出《集团流动性风险管理良好做法》附件1（Base/Stressed LCR 计算、多时间跨度监测、自设风险情景与反向压力测试、应急资金计划CFP演练、第二道防线意见、内控测试）；更新流动性相关CASI模板（季报QR03a/b/c、年报AR05）及保监局指定压力情景（利率+130基点、股楼-20%、信用息差+90基点、15%保单即时退保、新单-30%）。新模板自2027年7月1日起适用：季报首个报告日2027-09-30（11-30截止）、年报2027-12-31（2028-03-31截止）；可自2026-12-31起提前采用；须于2027-04-30前提交FY2026流动性压力测试结果。",
-      "why": "对象是指定保险控股公司（DIHC），不是经纪，对前线无直接动作。但这是集团层面流动性监管口径的定型：Stressed LCR、CFP 与指定压力情景（含15%即时退保）会逐层传导到集团的资本、派息与分红策略，高客做集团财务规划时值得知道监管怎么对集团「上压力」。",
-      "sourceLabel": "保监局规管通函 2026-12-18（致DIHC）",
-      "sourceTier": "official",
-      "tags": [
-        "GL32",
-        "集团监管",
-        "流动性风险",
-        "CASI",
-        "压力测试"
-      ],
-      "themes": [
-        "reg",
-        "capital",
-        "compliance",
-        "hong-kong"
-      ],
-      "publishedAt": "2026-12-18T09:00:00+08:00",
-      "effectiveAt": "",
-      "score": 86,
-      "originalUrl": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_18122026.pdf",
-      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=ia-group-liquidity-gl32-casi-20261218",
-      "verifyStatus": "verified",
-      "rolesImpact": {
-        "front": 1,
-        "midback": 2,
-        "lead": 2,
         "cross": 2
       }
     },
@@ -699,6 +630,74 @@
         "midback": 2,
         "lead": 2,
         "cross": 1
+      }
+    },
+    {
+      "id": "szgov-20261224-crossborder-medical-insurance-alliance",
+      "title": "深圳成立跨境医疗商保联盟：52 家机构（20 家医院、18 家商保、7 家跨境平台、3 家金融机构）　推预授权、直付结算、全病程随访",
+      "summary": "深圳市卫健委 12 月 24 日发文：12 月 12 日「2026 年医疗质量提升与医院高质量发展研讨会暨第二届前海医学大讲堂」上，跨境医疗商保联盟正式发布并启动。联盟由南方医科大学深圳医院牵头，联合 52 家机构——20 家医疗机构（深圳市人民医院、市儿童医院、市妇幼保健院等）、18 家商业保险机构、7 家跨境医疗平台、3 家金融机构，并邀高校与学术组织任观察员。联盟推动六方协同：医院提供规范诊疗与全病程管理；商保机构参与保障识别、预授权、直付结算与快速理赔；跨境平台做服务衔接但不得实施医疗行为；金融机构探索合规跨境支付。合作坚持「一项目一方案、一项目一协议、一项目一审批」，守业务、数据、信息三条安全底线，防止联盟平台商业化。",
+      "why": "大湾区跨境医疗的「保险直付」一直卡在碎片化：医院不知道哪家商保能直付，客户不知道哪家医院能用。联盟把 20 家医院与 18 家商保拉到同一张网，若走通，香港保单客户北上就医的预授权、直付、理赔会明显顺。注意定位：不是新医疗机构、不代替监管、不代替理赔决策，且强调防商业化——现阶段是协同机制，不是新政策，更不是跨境保险销售的放开。",
+      "sourceLabel": "深圳政府在线（深圳市卫生健康委员会，2026-12-24 09:46）",
+      "sourceTier": "official",
+      "tags": [
+        "跨境医疗",
+        "商业保险",
+        "深圳",
+        "前海",
+        "保险直付",
+        "大湾区"
+      ],
+      "themes": [
+        "cross-border",
+        "health",
+        "distribution",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-24T09:46:00+08:00",
+      "effectiveAt": "",
+      "score": 82,
+      "originalUrl": "https://www.sz.gov.cn/hdjl/ywzsk/wsj/xzsx/content/post_13127484.html",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=szgov-20261224-crossborder-medical-insurance-alliance",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 2,
+        "lead": 1,
+        "cross": 2
+      }
+    },
+    {
+      "id": "aia-alta-family-longevity-office-opens-20261218",
+      "title": "友邦峻宇家族健康管理办公室开幕　伙新加坡 Chi Longevity 香港独家合作　高净值「极臻长寿指数」认知74分、准备度仅54分",
+      "summary": "友邦香港及澳门旗下高净值客户品牌「友邦峻宇」（AIA Alta）12月18日宣布，友邦峻宇家族健康管理办公室（AIA Alta Family Longevity Office）正式开幕，设于中环友邦金融中心11楼，自称市场首创、以实证为本的健康长寿统筹平台。设两个专属空间：Longevity Laborium（精准诊断、身体及认知评估、关键生物年龄指标与特定生物标记）与 Longevity Explorium（体能及认知训练、体验与工作坊）；透过与新加坡 Chi Longevity（Andrea B. Maier 教授共同创立）在香港的独家合作，配专属健康教练，按「评估、解读、个人化、追踪及优化」四步走。同日引用「友邦峻宇高净值极臻长寿指数」（香港及内地328名受访者，其中201名可投资资产100万美元以上）：认知度74分、准备度54分。友邦网页显示服务自2027年1月4日起提供。",
+      "why": "高净值客户的议题正从「买什么产品」扩到「长寿＋健康＋财富」打包服务；保司把服务做成实体中心（生物年龄评估、专属健康教练），是家办／高客经营概念的一次升级，也与10月8日宣布合作是同一条线的落地。谈传承与长期照护时可作开场，但服务属健康管理、非保险给付，不要说成理赔或收益承诺。",
+      "sourceLabel": "友邦新闻稿（Media OutReach 转发）2026-12-18；友邦香港官网 AIA Alta 专页",
+      "sourceTier": "insurer",
+      "tags": [
+        "友邦峻宇",
+        "AIA Alta",
+        "健康长寿",
+        "Chi Longevity",
+        "高净值",
+        "家族办公室"
+      ],
+      "themes": [
+        "hnw",
+        "firm",
+        "product",
+        "hong-kong"
+      ],
+      "publishedAt": "2026-12-18T23:58:00+08:00",
+      "effectiveAt": "",
+      "score": 80,
+      "originalUrl": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/18/2020191/%E5%8F%8B%E9%82%A6%E5%B3%BB%E5%AE%87%E5%AE%B6%E6%97%8F%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%AD%A3%E5%BC%8F%E9%96%8B%E5%B9%95-%E5%8A%A9%E9%AB%98%E6%B7%A8%E5%80%BC%E5%AE%B6/",
+      "canonicalUrl": "https://hkmaoquanqingbao.com/#item=aia-alta-family-longevity-office-opens-20261218",
+      "verifyStatus": "verified",
+      "rolesImpact": {
+        "front": 2,
+        "midback": 1,
+        "lead": 2,
+        "cross": 2
       }
     }
   ]

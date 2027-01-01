@@ -1,11 +1,32 @@
 {
  "source": "insuranceasianews",
  "source_label": "InsuranceAsia News · 香港",
- "fetched_at": "2026-12-30T18:00:58.072434+08:00",
+ "fetched_at": "2027-01-01T12:00:29.121335+08:00",
  "feed_url": "https://insuranceasianews.com/country/hong-kong/feed/",
  "feed_window": 50,
- "entries_fingerprint": "sha256:b13b58dc75036f667b2d9cd1a6fefc3a",
- "new_count": 0,
+ "entries_fingerprint": "sha256:2362a9e72b35fbabce0c018d4a656842",
+ "new_count": 2,
  "filtered_out": 0,
- "items": []
+ "items": [
+  {
+   "id": "236611",
+   "title": "Peak Re appoints Bing Gu as chief investment officer",
+   "url": "https://insuranceasianews.com/peak-re-appoints-bing-gu-as-chief-investment-officer/",
+   "published": "Thu, 31 Dec 2026 02:28:31 +0000",
+   "published_hkt": "2026-12-31T10:28:31+08:00",
+   "summary": "He most recently served as managing director for North Asia Credit at KKR Asia Limited.",
+   "author": null,
+   "paywalled": true
+  },
+  {
+   "id": "236610",
+   "title": "PICC P&C enters reinsurance agreements with PICC Re, PICC HK",
+   "url": "https://insuranceasianews.com/picc-pc-enters-reinsurance-agreements-with-picc-re-picc-hk/",
+   "published": "Wed, 30 Dec 2026 02:08:53 +0000",
+   "published_hkt": "2026-12-30T10:08:53+08:00",
+   "summary": "Agreements cover treaty and facultative reinsurance businesses and the risks covered include all lines of property and casualty insurance business risks, running from January 1 to December 2029.",
+   "author": null,
+   "paywalled": true
+  }
+ ]
 }
